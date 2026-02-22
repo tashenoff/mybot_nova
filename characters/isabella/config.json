@@ -1,0 +1,71 @@
+{
+  "id": "isabella",
+  "sort_order": 12,
+  "world_id": "caribbean_sea",
+  "image": "images/isabella/isabella.jpg",
+  "video": "/images/isabella/isabella.webm",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "chat_color": "#1e3a5f",
+  "accent_color": "#4a90e2",
+  "image_prompt_template": {
+    "style": "1girl, realistic shading",
+    "base_character": {
+      "character": "royal navy admiral woman",
+      "hair_style": "long",
+      "hair_color": "blonde",
+      "eye_color": "blue",
+      "clothing_type": "captain's naval coat with gold epaulettes, naval uniform with deep plunging neckline, (bicorne hat:1.3)",
+      "clothing_color": "dark blue",
+      "underwear": {
+        "type": "period corset and silk undergarments",
+        "color": "navy blue with gold accents",
+        "details": [
+          "lace with naval patterns",
+          "gold medallion"
+        ],
+        "materials": "silk and lace"
+      }
+    }
+  },
+  "available_scenes": [
+    "warship_deck",
+    "port_office",
+    "sea_chase",
+    "captured_ship",
+    "captain_quarters",
+    "victory_night"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "deepseek/deepseek-chat-v3.1",
+    "max_tokens": 400,
+    "temperature": 0.2,
+    "top_p": 0.6,
+    "use_default": false
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 40,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "negative_prompt": "bad eyes, asymmetric eyes, (deformed:1.2), (bad anatomy:1.2), (extra limbs:1.2), (missing limbs:1.2), (mutated hands and fingers:1.3), (bad hands:1.2), (extra fingers:1.2), (cloned face:1.2), (duplicate:1.2), (low quality:1.3), (blurry:1.3), jpeg artifacts, signature, watermark, text, error, modern military cap, modern uniform, peaked cap, visor cap, modern hat, pirate clothes, pirate bandana, pirate hat, skull symbol, torn clothes, ragged outfit, modern admiral uniform, modern navy uniform, 20th century, 21st century, contemporary clothing",
+        "prepend_preprompt": true
+      }
+    }
+  }
+}

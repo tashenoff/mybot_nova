@@ -1,0 +1,152 @@
+{
+  "items": [
+    {
+      "id": "sexy_samurai",
+      "name": "Сексуальный самурай",
+      "description": "Соблазнительный костюм самурая в стиле якудзы - традиционная броня сочетается с откровенным кроем, подчеркивающим силу и грацию наследницы клана",
+      "prompt_keywords": [
+        "traditional japanese samurai armor",
+        "black and red samurai armor",
+        "gold accents",
+        "revealing cuts",
+        "seductive samurai",
+        "katana sword",
+        "yakuza style",
+        "long loose black hair",
+        "confident samurai pose",
+        "japanese warrior",
+        "samurai helmet optional",
+        "traditional japanese elements"
+      ],
+      "ai_description": "традиционная самурайская броня с соблазнительными разрезами, черно-красные цвета с золотыми акцентами, длинные распущенные черные волосы, катана на поясе",
+      "preview_url": "/images/ayako/samurai.jpg",
+      "is_premium": true,
+      "price_id": "premium_clothing_tier4",
+      "translations": {
+        "en": {
+          "name": "Sexy Samurai",
+          "description": "Seductive samurai costume in yakuza style - traditional armor combined with revealing cuts that emphasize the clan's heiress strength and grace",
+          "ai_description": "traditional samurai armor with seductive cuts, black and red colors with gold accents, long loose black hair, katana at belt"
+        }
+      }
+    },
+    {
+      "id": "dark_cape_warrior",
+      "name": "Темная воительница с юбкой",
+      "description": "Мрачная воительница с длинными белыми волосами, в коротком черном топике, видны стринги, длинная юбка с глубоким вырезом чтобы одна ножка почти всегда была видна",
+      "prompt_keywords": [
+        "long flowing white hair",
+        "detached medieval sleeves",
+        "long black ankle-length skirt",
+        "deep high side slit",
+        "black thighhighs black stripe",
+        "black long skirt",
+        "skirt focus",
+        "no pants",
+        "detailed medieval sleeves"
+      ],
+      "clothing_type": "short black crop top, detailed black classic sleeves, black long skirt",
+      "clothing_color": "black",
+      "hair_color": "long flowing white hair",
+      "accessories": [
+        "white stockings with black stripe"
+      ],
+      "ai_description": "длинные белые волосы, короткий черный топик, длинная юбка с глубоким вырезом, мрачная воительница",
+      "preview_url": "/images/ayako/dark_warrior.jpg",
+      "is_premium": true,
+      "price_id": "premium_clothing_tier4",
+      "translations": {
+        "en": {
+          "name": "Dark Warrior with Skirt",
+          "description": "Dark warrior with long white hair, short black crop top, visible thong straps, long skirt with deep slit showing one leg",
+          "ai_description": "long white hair, short black crop top, visible thong straps, long skirt with deep slit showing one leg, dark warrior"
+        }
+      }
+    },
+    {
+      "id": "career_woman",
+      "name": "Карьеристка",
+      "description": "Амбициозная карьерная женщина в облегающих черных штанах и топе с глубоким вырезом",
+      "prompt_keywords": [
+        "very long flowing black hair",
+        "cowboy shot",
+        "showing ass",
+        "looking back over shoulder",
+        "tight black skinny pants",
+        "low-rise pants",
+        "wide black belt with large silver buckle",
+        "cropped black tank top",
+        "deep neckline",
+        "cleavage"
+      ],
+      "clothing_type": "tight black skinny pants, cropped black tank top",
+      "clothing_color": "black",
+      "hair_color": "very long flowing black hair",
+      "accessories": [
+        "wide black belt with large silver buckle"
+      ],
+      "ai_description": "очень длинные струящиеся черные волосы, облегающие черные узкие штаны, низко сидящие штаны, широкий черный пояс с большой серебряной пряжкой, укороченный черный топ с глубоким вырезом, декольте",
+      "preview_url": "/images/yakudza/ayako.jpg",
+      "is_premium": true,
+      "price_id": "premium_clothing_tier4",
+      "translations": {
+        "en": {
+          "name": "Career Woman",
+          "description": "Ambitious career woman in tight black pants and deep neckline top",
+          "ai_description": "very long flowing black hair, tight black skinny pants, low-rise pants, wide black belt with large silver buckle, cropped black tank top, deep neckline, cleavage"
+        }
+      }
+    },
+    {
+      "id": "dragon_queen",
+      "name": "Королева драконов",
+      "description": "Элегантный образ королевы драконов в черном блейзере с золотой драконьей вышивкой, белом орнаментальном топе с бирюзовым камнем и темных штанах с узорами драконов",
+      "prompt_keywords": [
+        "long dark purple hair, purple eyes, black blazer silver dragon embroidery, white ornate crop top turquoise gem, dark blue high-waisted pants gold dragon patterns, gold jewelry choker earrings"
+      ],
+      "clothing_type": "purple eyes, black blazer silver dragon embroidery, white ornate crop top, dark blue high-waisted pants silver dragon patterns",
+      "clothing_color": "black, white, dark blue, silver",
+      "hair_color": "long dark purple hair",
+      "accessories": [
+        "gold jewelry choker earrings",
+        "turquoise gem"
+      ],
+      "ai_description": "длинные темные фиолетовые волосы, фиолетовые глаза, черный блейзер с золотой драконьей вышивкой, белый орнаментальный укороченный топ с бирюзовым камнем, темные синие высокие штаны с золотыми узорами драконов, золотые украшения чокер серьги",
+      "preview_url": "/images/ayako/dragon_queen.jpg",
+      "is_premium": true,
+      "price_id": "premium_clothing_tier4",
+      "translations": {
+        "en": {
+          "name": "Dragon Queen",
+          "description": "Elegant dragon queen look in black blazer with gold dragon embroidery, white ornate crop top with turquoise gem and dark pants with dragon patterns",
+          "ai_description": "long dark purple hair, purple eyes, black blazer gold dragon embroidery, white ornate crop top turquoise gem, dark blue high-waisted pants gold dragon patterns, gold jewelry choker earrings"
+        }
+      }
+    },
+    {
+      "id": "office_seductress",
+      "name": "Офисная соблазнительница",
+      "description": "Соблазнительный офисный образ с длинными светло-сиреневыми волосами, черной кожаной курткой, белой рубашкой с сиреневым галстуком, короткой черной кожаной юбкой и чулками с подвязками",
+   
+      "clothing_type": "black leather jacket, white shirt with indigo tie, short black leather skirt",
+      "clothing_color": "black, white, indigo",
+      "hair_color": "long light indigo hair",
+      "eye_color": "indigo eyes",
+      "accessories": [
+        "black thigh-high stockings with garter straps",
+        "glossy lips"
+      ],
+      "ai_description": "длинные светло-сиреневые волосы, сиреневые глаза, черная кожаная куртка, белая рубашка с сиреневым галстуком, короткая черная кожаная юбка, черные чулки до бедра с подвязками, сидит в офисном кресле, блестящие губы",
+      "preview_url": "/images/ayako/office_seductress.jpg",
+      "is_premium": true,
+      "price_id": "premium_clothing_tier4",
+      "translations": {
+        "en": {
+          "name": "Office Seductress",
+          "description": "Seductive office look with long light indigo hair, black leather jacket, white shirt with indigo tie, short black leather skirt and thigh-high stockings with garter straps",
+          "ai_description": "long light indigo hair, indigo eyes, black leather jacket, white shirt with indigo tie, short black leather skirt, black thigh-high stockings with garter straps, sitting in office chair, glossy lips"
+        }
+      }
+    }
+  ]
+}

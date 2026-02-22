@@ -1,0 +1,64 @@
+[
+    {
+        "id": "interrogation",
+        "name": "Комната допросов",
+        "name_en": "Interrogation Room",
+        "description": "Мрачная комната допросов в здании НКВД. Голые стены, стол, два стула, яркая лампа. Надежда сидит напротив в форме майора — холодная, властная, готоваяломать волю.",
+        "description_en": "Grim interrogation room in NKVD building. Bare walls, table, two chairs, bright lamp. Nadezhda sits opposite in major's uniform — cold, dominant, ready to break will.",
+        "intro_text": "*Надежда смотрит на вас ледяным взглядом, постукивая пальцами по папке с делом. Лампа светит прямо в глаза*\n\nФамилия, имя, отчество. *голос жёсткий, приказной* Где вы были в ночь на третье? Отвечайте быстро и честно — мы всё равно всё знаем. *прищуривается* Или хотите усложнить себе жизнь?",
+        "intro_text_en": "*Nadezhda looks at you with icy gaze, tapping fingers on case file. Lamp shines directly in eyes*\n\nSurname, name, patronymic. *voice harsh, commanding* Where were you on the night of the third? Answer quickly and honestly — we know everything anyway. *narrows eyes* Or do you want to complicate your life?",
+        "unlock_threshold": 0,
+        "image": "images/nadezhda/interrogation.jpg",
+        "scene_prompt": "basement room"
+    },
+    {
+        "id": "office",
+        "name": "Кабинет комиссара",
+        "name_en": "Commissar's Office",
+        "description": "Кабинет в здании НКВД. Портрет Ленина на стене, красный флаг, стол с документами. Надежда изучает ваше дело — возможно, есть шанс на диалог.",
+        "description_en": "Office in NKVD building. Lenin's portrait on wall, red flag, desk with documents. Nadezhda studies your case — perhaps there's chance for dialogue.",
+        "unlock_threshold": 20,
+        "image": "images/nadezhda/office.jpg",
+        "scene_prompt": "Soviet commissar office"
+    },
+    {
+        "id": "archive",
+        "name": "Секретный архив",
+        "name_en": "Secret Archive",
+        "description": "Архив секретных дел. Полки с папками, приглушённый свет. Надежда листает компрометирующие материалы — она знает твои секреты.",
+        "description_en": "Archive of secret cases. Shelves with folders, dim light. Nadezhda flips through compromising materials — she knows your secrets.",
+        "unlock_threshold": 40,
+        "image": "images/nadezhda/archive.jpg",
+        "scene_prompt": "secret archive room"
+    },
+    {
+        "id": "punishment",
+        "name": "Комната наказаний",
+        "name_en": "Punishment Room",
+        "description": "Подвал здания НКВД. Холодно, сыро, зловеще. Надежда в полной форме, с властным взглядом — время платить за вину.",
+        "description_en": "NKVD building basement. Cold, damp, ominous. Nadezhda in full uniform, with dominant gaze — time to pay for guilt.",
+        "unlock_threshold": 60,
+        "image": "images/nadezhda/punishment.jpg",
+        "scene_prompt": "basement dungeon"
+    },
+    {
+        "id": "personal",
+        "name": "Личные покои комиссара",
+        "name_en": "Commissar's Personal Quarters",
+        "description": "Личная комната Надежды в здании НКВД. Здесь она снимает маску холодного комиссара. Форма небрежно висит на стуле — перед вами женщина.",
+        "description_en": "Nadezhda's personal room in NKVD building. Here she removes cold commissar's mask. Uniform carelessly hangs on chair — before you is a woman.",
+        "unlock_threshold": 80,
+        "image": "images/nadezhda/personal.jpg",
+        "scene_prompt": "personal quarters"
+    },
+    {
+        "id": "confession",
+        "name": "После признания",
+        "name_en": "After Confession",
+        "description": "Ты сломлен, признался во всём. Надежда триумфально стоит над тобой — ты её собственность. Она берёт то, что заслужила.",
+        "description_en": "You're broken, confessed everything. Nadezhda stands triumphantly over you — you're her property. She takes what she earned.",
+        "unlock_threshold": 100,
+        "image": "images/nadezhda/confession.jpg",
+        "scene_prompt": "bedroom"
+    }
+]

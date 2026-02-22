@@ -1,0 +1,65 @@
+{
+  "id": "bigt",
+  "sort_order": 50,
+  "world_id": "alcatraz",
+  "image": "images/bigt/1.jpg",
+  "enabled": false,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "image_prompt_template": {
+    "style": "(semi-realistic:0.3), masterpiece, 8k, sharp focus, gritty prison aesthetic",
+    "base_character": {
+      "character": "huge muscular african american man, massive bodybuilder, intimidating prisoner, very tall, extremely muscular",
+      "hair_color": "shaved head, bald",
+      "eye_color": "dark brown eyes, intense gaze",
+      "clothing_type": "orange prison uniform, tank top, showing massive muscles",
+      "clothing_color": "orange, white"
+    }
+  },
+  "lewdness_variants": {
+    "clothing": {
+      "threshold": 70,
+      "high": "shirtless, showing muscles, prison pants low",
+      "description": "без рубашки, показывает мускулы, тюремные штаны спущены"
+    }
+  },
+  "available_scenes": [
+    "cell_meeting",
+    "shower_time",
+    "yard_confrontation",
+    "night_visit",
+    "protection_deal",
+    "complete_domination"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "z-ai/glm-4.5",
+    "max_tokens": 2500,
+    "temperature": 0.9,
+    "top_p": 0.95,
+    "use_default": true
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 40,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "negative_prompt": "",
+        "prepend_preprompt": true
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "levels": {
+    "easy": {
+      "name": "Романтик",
+      "name_en": "Romantic",
+      "icon": "💕",
+      "multiplier": 1.8,
+      "max_increase": 8,
+      "decay_rate": 2,
+      "unlock_final_scene": false,
+      "description": "Быстрый прогресс, легкое развитие отношений. Финальная сцена недоступна.",
+      "description_en": "Fast progression, easy relationship development. Final scene unavailable."
+    },
+    "normal": {
+      "name": "Соблазнитель",
+      "name_en": "Seducer",
+      "icon": "💋",
+      "multiplier": 1.0,
+      "max_increase": 4,
+      "decay_rate": 5,
+      "unlock_final_scene": false,
+      "description": "Стандартная скорость прогресса. Финальная сцена недоступна.",
+      "description_en": "Standard progression speed. Final scene unavailable."
+    },
+    "hard": {
+      "name": "Мастер",
+      "name_en": "Master",
+      "icon": "⭐",
+      "multiplier": 0.6,
+      "max_increase": 3,
+      "decay_rate": 7,
+      "unlock_final_scene": true,
+      "description": "Медленный прогресс, требует усилий. Финальная сцена ДОСТУПНА!",
+      "description_en": "Slow progression, requires effort. Final scene AVAILABLE!"
+    }
+  },
+  "default_level": "normal",
+  "final_scene_threshold": 100
+}

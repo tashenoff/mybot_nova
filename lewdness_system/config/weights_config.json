@@ -1,0 +1,61 @@
+{
+  "analyzer_weights": {
+    "text_analyzer": 0.60,
+    "behavior_analyzer": 0.10,
+    "scene_analyzer": 0.10,
+    "character_preference_analyzer": 0.20
+  },
+  "behavior_factors": {
+    "scene_selection": {
+      "weight": 0.25,
+      "adult_scenes_multiplier": 2.0,
+      "premium_scenes_multiplier": 1.5
+    },
+    "engagement": {
+      "weight": 0.25,
+      "positive_response_bonus": 5,
+      "negative_response_penalty": -10,
+      "ignore_penalty": -3
+    },
+    "session_metrics": {
+      "weight": 0.2,
+      "long_session_bonus": 10,
+      "short_session_penalty": -5,
+      "time_threshold_minutes": 5
+    },
+    "character_familiarity": {
+      "weight": 0.15,
+      "visit_count_multiplier": 2,
+      "max_familiarity_bonus": 15
+    },
+    "image_preferences": {
+      "weight": 0.15,
+      "intimate_poses_multiplier": 3.0,
+      "adult_content_multiplier": 2.0
+    }
+  },
+  "scene_factors": {
+    "adult_content_present": 20,
+    "premium_required": 15,
+    "intimate_setting": 10,
+    "public_setting": -5
+  },
+  "trust_factors": {
+    "base_trust_per_message": 1,
+    "positive_interaction_bonus": 3,
+    "character_specific_multiplier": 1.2,
+    "max_trust_per_session": 20
+  },
+  "limits": {
+    "max_single_boost": 25,
+    "max_single_penalty": -15,
+    "session_lewdness_cap": 80,
+    "trust_required_for_max": 50
+  },
+  "decay_weights": {
+    "time_based": 0.7,
+    "interaction_based": 0.3,
+    "minimum_decay_rate": 0.5,
+    "maximum_decay_rate": 10.0
+  }
+}

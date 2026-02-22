@@ -1,0 +1,71 @@
+{
+  "id": "aiyana",
+  "sort_order": 21,
+  "world_id": "wild_west",
+  "image": "images/aiyana/aiyana.jpg",
+  "video": "/images/aiyana/aiyana.webm",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "image_prompt_template": {
+    "style": "1girl, realistic shading",
+    "base_character": {
+      "character": "toned body",
+      "hair_style": "long flowing black hair with feathers",
+      "hair_color": "raven black",
+      "eye_color": "deep brown, alluring",
+      "clothing_type": "minimal fringed leather top and short skirt, bare shoulders",
+      "clothing_color": "tan leather with turquoise beads",
+      "underwear": {
+        "type": "minimal tribal lingerie, skimpy beaded leather",
+        "color": "tan leather with turquoise",
+        "details": [
+          "beaded straps",
+          "revealing cut",
+          "turquoise stones",
+          "feathers"
+        ],
+        "materials": "soft leather, minimal coverage"
+      }
+    }
+  },
+  "available_scenes": [
+    "tipi",
+    "sacred_spring",
+    "plains",
+    "ritual",
+    "hunting_ground",
+    "stargazing"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "deepseek/deepseek-chat-v3.1",
+    "max_tokens": 400,
+    "temperature": 0.2,
+    "top_p": 0.6,
+    "use_default": false
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 40,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "negative_prompt": "",
+        "prepend_preprompt": true
+      }
+    }
+  }
+}

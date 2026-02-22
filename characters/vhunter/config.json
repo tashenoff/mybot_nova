@@ -1,0 +1,71 @@
+{
+  "id": "vhunter",
+  "sort_order": 10,
+  "world_id": "forbidden_edge",
+  "image": "images/vhunter/vampire_hunter.jpg",
+  "video": "/images/vhunter/vampire_hunter.webm",
+  "intro_image": "images/vhunter/intro.png",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "chat_color": "#191929",
+  "accent_color": "#D93636",
+  "image_prompt_template": {
+    "style": "1girl, semi-realistic",
+    "base_character": {
+      "character": "",
+      "hair_color": "long black hair with red highlights",
+      "eye_color": "green",
+      "clothing_color": "black blouse with ruffles, black corset, layered skirt with frills, fishnet stockings",
+      "lewdness_variants": {
+        "full_nude": {
+          "threshold": 100,
+          "high": "nude",
+          "description": "При уровне пошлости 80 снимается вуаль и вся одежда"
+        }
+      },
+      "underwear": {
+        "type": "burgundy corset and panties",
+        "color": "burgundy with black accents",
+        "details": [
+          "lace with cross patterns",
+          "metallic chain accents"
+        ],
+        "materials": "lace, leather inserts"
+      }
+    }
+  },
+  "available_scenes": [
+    "forest",
+    "road",
+    "inn",
+    "gate",
+    "shelter",
+    "bed"
+  ],
+ 
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 40,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "negative_prompt": "",
+        "prepend_preprompt": true
+      }
+    }
+  }
+}

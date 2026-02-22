@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Просмотр чатов</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        h1, h2, h3 {
+            color: #333;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            background: white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+        tr:hover {
+            background-color: #f1f1f1;
+        }
+        tr {
+            cursor: pointer;
+        }
+        .chat-details {
+            margin-top: 20px;
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 15px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            display: none;
+        }
+        .message {
+            margin: 10px 0;
+            padding: 10px;
+            border-left: 4px solid #ccc;
+            background: #fafafa;
+        }
+        .user {
+            border-left-color: #2196F3;
+            background: #e3f2fd;
+        }
+        .assistant {
+            border-left-color: #FF9800;
+            background: #fff3e0;
+        }
+        .user-name, .character-name {
+            font-weight: bold;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+    <h1>Список чатов</h1>
+    <table id="chatsTable">
+        <thead>
+            <tr>
+                <th>Chat ID</th>
+                <th>Персонаж</th>
+                <th>Последнее сообщение (дата/время)</th>
+                <th>Количество сообщений</th>
+            </tr>
+        </thead>
+        <tbody id="chatsTbody"></tbody>
+    </table>
+
+    <div id="chatDetails" class="chat-details">
+        <h2 id="chatTitle"></h2>
+        <div id="chatInfo"></div>
+        <h3>Сообщения:</h3>
+        <div id="messagesList"></div>
+    </div>
+
+    <script>
+        const API_BASE = '/api';
+        const tbody = document.getElementById('chatsTbody');
+
+        async function loadChats() {
+            try {
+                const response = await fetch(`${API_BASE}/chats`);
+                if (!response.ok) throw new Error('Failed to fetch chats');
+                const chats = await response.json();
+                tbody.innerHTML = '';
+                chats.forEach(chat => {
+                    const row = document.createElement('tr');
+                    row.innerHTML = `
+                        <td>${chat.chat_id}</td>
+                        <td>${chat.active_character || 'Нет активного персонажа'}</td>
+                        <td>${chat.last_timestamp ? new Date(chat.last_timestamp).toLocaleString('ru-RU') : 'N/A'}</td>
+                        <td>${chat.message_count}</td>
+                    `;
+                    row.addEventListener('click', () => loadChat(chat.chat_id));
+                    tbody.appendChild(row);
+                });
+            } catch (error) {
+                console.error('Error loading chats:', error);
+                tbody.innerHTML = '<tr><td colspan="4">Ошибка загрузки чатов</td></tr>';
+            }
+        }
+
+        async function loadChat(chatId) {
+            try {
+                const response = await fetch(`${API_BASE}/chats/${chatId}`);
+                if (!response.ok) throw new Error('Failed to fetch chat');
+                const data = await response.json();
+                
+                document.getElementById('chatTitle').textContent = `Chat ${chatId}`;
+                const infoDiv = document.getElementById('chatInfo');
+                infoDiv.innerHTML = '';
+                if (data.active_character) {
+                    const charDiv = document.createElement('div');
+                    charDiv.innerHTML = `<span class="character-name">Персонаж:</span> ${data.active_character.name || 'Unknown'}`;
+                    infoDiv.appendChild(charDiv);
+                }
+                if (data.user_name) {
+                    const userDiv = document.createElement('div');
+                    userDiv.innerHTML = `<span class="user-name">Пользователь:</span> ${data.user_name}`;
+                    infoDiv.appendChild(userDiv);
+                }
+                
+                const messagesList = document.getElementById('messagesList');
+                messagesList.innerHTML = '';
+                data.messages.forEach(msg => {
+                    const msgDiv = document.createElement('div');
+                    msgDiv.className = `message ${msg.role}`;
+                    const time = msg.timestamp ? new Date(msg.timestamp).toLocaleString('ru-RU') : 'N/A';
+                    msgDiv.innerHTML = `
+                        <strong>${msg.role.toUpperCase()} (${time}):</strong>
+                        <div style="margin-top: 5px;">${msg.content.replace(/\n/g, '<br>')}</div>
+                    `;
+                    messagesList.appendChild(msgDiv);
+                });
+                
+                document.getElementById('chatDetails').style.display = 'block';
+            } catch (error) {
+                console.error('Error loading chat:', error);
+                alert('Ошибка загрузки чата');
+            }
+        }
+
+        // Initial load
+        loadChats();
+    </script>
+</body>
+</html>

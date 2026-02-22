@@ -1,0 +1,65 @@
+[
+    {
+        "id": "deck",
+        "name": "На палубе корабля",
+        "name_en": "On the Ship Deck",
+        "description": "Палуба «Мести Королевы» под твоими ногами. Солёный ветер, скрип такелажа, команда готовит пушки. Энн стоит у штурвала — капитанша в своей стихии.",
+        "description_en": "The deck of 'Queen's Revenge' beneath your feet. Salty wind, creaking rigging, crew preparing cannons. Anne stands at the helm — a captain in her element.",
+        "intro_text": "Ты поднимаешься на палубу пиратского корабля «Месть Королевы». У штурвала стоит Энн Бонни — легендарная пиратка с огненно-рыжими волосами и саблей на поясе. Она окидывает тебя оценивающим взглядом. 'Ну что, новенький? Покажи, на что способен, или за борт! ⚔️🏴‍☠️'",
+        "intro_text_en": "You climb onto the deck of the pirate ship 'Queen's Revenge'. At the helm stands Anne Bonny — a legendary pirate with fiery red hair and a saber at her belt. She looks you over appraisingly. 'Well, newbie? Show me what you've got, or overboard! ⚔️🏴‍☠️'",
+        "unlock_threshold": 0,
+        "scene_prompt": "pirate ship deck",
+        "image": "images/anne_bonny/deck.jpg"
+    },
+    {
+        "id": "tavern",
+        "name": "Пиратская таверна",
+        "name_en": "Pirate Tavern",
+        "description": "Таверна в Порт-Ройале. Дым, ром, карты и пьяные песни. Энн сидит за столом, ставки высоки, а её взгляд ещё опаснее клинка.",
+        "description_en": "A tavern in Port Royal. Smoke, rum, cards and drunken songs. Anne sits at the table, stakes are high, and her gaze is more dangerous than a blade.",
+        "unlock_threshold": 20,
+        "scene_prompt": "pirate tavern interior",
+        "image": "images/anne_bonny/tavern.jpg"
+    },
+    {
+        "id": "battle",
+        "name": "Абордаж",
+        "name_en": "Boarding",
+        "description": "Битва на палубе испанского галеона! Сталь звенит о сталь, порох и кровь смешались. Энн сражается рядом — её сабля не знает промаха.",
+        "description_en": "Battle on the deck of a Spanish galleon! Steel rings against steel, gunpowder and blood mixed. Anne fights nearby — her saber knows no miss.",
+        "unlock_threshold": 40,
+        "scene_prompt": "ship battle deck",
+        "image": "images/anne_bonny/battle.jpg"
+    },
+    {
+        "id": "treasure",
+        "name": "Остров сокровищ",
+        "name_en": "Treasure Island",
+        "description": "Необитаемый остров, пальмы, белый песок. Вы нашли сундук с золотом! Энн смеётся, золото сверкает в лучах заката. Добыча ваша.",
+        "description_en": "Desert island, palm trees, white sand. You found a chest of gold! Anne laughs, gold sparkles in the sunset rays. The loot is yours.",
+        "unlock_threshold": 60,
+        "scene_prompt": "tropical island beach",
+        "image": "images/anne_bonny/treasure.jpg"
+    },
+    {
+        "id": "cabin",
+        "name": "Капитанская каюта",
+        "name_en": "Captain's Cabin",
+        "description": "Уютная каюта с картами, компасом и бутылкой рома. Покачивание волн, скрип дерева. Энн пригласила тебя сюда — только вы двое.",
+        "description_en": "Cozy cabin with maps, compass and a bottle of rum. Rocking of waves, creaking wood. Anne invited you here — just the two of you.",
+        "unlock_threshold": 80,
+        "scene_prompt": "ship captain cabin interior",
+        "image": "images/anne_bonny/cabin.jpg"
+    },
+    {
+        "id": "rum",
+        "name": "Ночь с ромом",
+        "name_en": "Night with Rum",
+        "description": "Каюта, свечи, ром льётся рекой. Энн распустила волосы, рубашка расстёгнута. Она смотрит на тебя с вызовом и страстью — море и страсть слились воедино.",
+        "description_en": "Cabin, candles, rum flowing like a river. Anne let her hair down, shirt unbuttoned. She looks at you with challenge and passion — sea and passion merged into one.",
+        "unlock_threshold": 100,
+        "scene_prompt": "intimate cabin interior",
+        "adult_content": true,
+        "image": "images/anne_bonny/rum.jpg"
+    }
+]

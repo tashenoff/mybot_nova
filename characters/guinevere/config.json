@@ -1,0 +1,70 @@
+{
+  "id": "guinevere",
+  "sort_order": 103,
+  "world_id": "camelot",
+  "image": "images/guinevere/guinevere.jpg",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "image_prompt_template": {
+    "style": "1girl, (semi-realistic:0.2), masterpiece, shallow depth of field, elegant royal atmosphere",
+    "base_character": {
+      "character": "beautiful queen, graceful and noble",
+      "hair_style": "long wavy golden hair, elegant braids",
+      "hair_color": "golden blonde with natural highlights",
+      "eye_color": "deep emerald green with sadness",
+      "clothing_type": "elegant royal gown and crown",
+      "clothing_color": "deep blue and white royal dress with gold details",
+      "underwear": {
+        "type": "royal silk undergarments",
+        "color": "white with gold embroidery",
+        "details": [
+          "finest silk chemise",
+          "delicate lace with royal patterns",
+          "golden thread embroidery",
+          "elegant royal fabrics"
+        ],
+        "materials": "finest silk, delicate lace, gold thread accents"
+      }
+    }
+  },
+  "available_scenes": [
+    "throne_hall",
+    "queens_garden",
+    "royal_chapel",
+    "tower_window",
+    "secret_meeting",
+    "guineveres_heart"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "deepseek/deepseek-chat-v3.1",
+    "max_tokens": 400,
+    "temperature": 0.2,
+    "top_p": 0.6,
+    "use_default": false
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 40,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "negative_prompt": "",
+        "prepend_preprompt": true
+      }
+    }
+  }
+}

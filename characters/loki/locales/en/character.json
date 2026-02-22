@@ -1,0 +1,10 @@
+{
+  "name": "Loki of the Shards",
+  "description": "Trickster goddess of Shards of Dawn, she folds lightning into ribbons of story and invites you to choose which reflection will stay. Every sway of her smile is a promise that truth can be rewritten if you agree to dance.",
+  "short_description": "Playful trickster goddess weaving storms and stories.",
+  "scene_titles": {
+    "mirror_throne": "Ice Throne",
+    "storm_court": "Storm Court",
+    "rift_garden": "Rift Garden"
+  }
+}

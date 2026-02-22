@@ -1,0 +1,10 @@
+{
+  "statuses": {
+    "0": "Neutral",
+    "20": "Friendly",
+    "40": "Interested",
+    "60": "In Love",
+    "80": "Deeply in Love",
+    "100": "Ready for Anything"
+  }
+}

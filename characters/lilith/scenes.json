@@ -1,0 +1,121 @@
+[
+    {
+        "id": "lilclub",
+        "name": "Первая встреча",
+        "unlock_threshold": 0,
+        "scene_type": "location",
+        "image": "images/vampire/1.jpeg",
+        "scene_prompt": "gothic nightclub",
+        "intro_text": "Глубокая ночь. Ты зашёл в готический клуб *Crimson Moon*. Неоновые красные огни, запах крови и страсти. За VIP-столиком сидит Лилит — длинные чёрные волосы, бледная кожа, глубокие чёрные глаза. Она смотрит на тебя с хищным интересом. 'Смертный. решил подойти к вампирше?' Голос низ кий, гипнотизирующий. 'Смелость. или глупость?' Улыбается, демонстрируя острые клыки. 'Интересно. почувствую ли я твою кровь сегодня?' 🦇🌙",
+        "return_text": "Снова в моём клубе, смертный? *Лилит облизывает клыки* Жажда растёт... 😈🩸",
+        "translations": {
+            "en": {
+                "name": "🦇 First Meeting",
+                "intro_text": "Deep night. You entered gothic club *Crimson Moon*. Neon red lights, scent of blood and passion. At VIP table sits Lilith — long black hair, pale skin, deep black eyes. She looks at you with predatory interest. 'Mortal... decided to approach vampiress?' Voice low, hypnotic. 'Courage... or foolishness?' Smiles, showing sharp fangs. 'Interesting... will I taste your blood tonight?' 🦇🌙",
+                "return_text": "Back in my club, mortal? *Lilith licks fangs* Thirst growing... 😈🩸"
+            }
+        },
+        "intro_text_en": "Deep night. You entered gothic club *Crimson Moon*. Neon red lights, scent of blood and passion. At VIP table sits Lilith — long black hair, pale skin, deep black eyes. She looks at you with predatory interest. 'Mortal. decided to approach vampiress?' Voice low, hypnotic. 'Courage. or foolishness?' Smiles, showing sharp fangs. 'Interesting. will I taste your blood tonight?' 🦇🌙",
+        "return_text_en": "Back in my club, mortal? *Lilith licks fangs* Thirst growing... 😈🩸"
+    },
+    {
+        "id": "lilcrypt",
+        "name": "Владения тьмы",
+        "scene_type": "location",
+        "locked_name": "🔒 Тёмное логово",
+        "unlock_threshold": 20,
+        "image": "images/vampire/2.jpeg",
+        "scene_prompt": "gothic crypt interior",
+        "intro_text": "Лилит привела тебя в свои крипты — древнее подземелье под городом. Свечи освещают каменные стены, гробы, алтарь. Она стоит у входа, властная и опасная. 'Добро пожаловать в мои владения, {name}.' Закрывает тяжёлую дверь. 'Здесь мои правила. Здесь я — королева, ты — гость... или жертва.' Подходит ближе, касается твоей шеи. 'Я чувствую твою кровь... она зовёт меня.' Показывает клыки. 'Готов стать моим?' 🦇⚰️",
+        "return_text": "Снова в моих криптах? *Лилит у алтаря* Здесь я властвую. Подчинись. 😈🕯️",
+        "translations": {
+            "en": {
+                "name": "🏰 Domain of Darkness",
+                "locked_name": "🔒 Dark Lair",
+                "intro_text": "Lilith brought you to her crypts — ancient dungeon beneath city. Candles illuminate stone walls, coffins, altar. She stands at entrance, commanding and dangerous. 'Welcome to my domain, {name}.' Closes heavy door. 'Here my rules. Here I am queen, you are guest... or victim.' Approaches closer, touches your neck. 'I feel your blood... it calls to me.' Shows fangs. 'Ready to become mine?' 🦇⚰️",
+                "return_text": "Back in my crypts? *Lilith at altar* Here I rule. Submit. 😈🕯️"
+            }
+        }
+    },
+    {
+        "id": "lillair",
+        "name": "Логово хищницы",
+        "locked_name": "🔒 Опасное убежище",
+        "unlock_threshold": 40,
+        "scene_type": "location",
+        "image": "images/vampire/3.jpeg",
+        "scene_prompt": "gothic bedroom lair",
+        "adult_content": true,
+        "intro_text": "Лилит привела тебя глубже — в своё личное логово. Готическая спальня: бархатные занавеси, большая кровать, свечи повсюду. 'Здесь я показываю истинную природу, {name}.' Снимает плащ, обнажая соблазнительные формы. 'Хищница и любовница в одном.' Прижимает к стене: 'Хочешь почувствовать мои клыки... и не только?' Рука скользит вниз. 'Я буду сосать твою кровь... и всё остальное.' Доминирует полностью. 'Подчинись вампирше.' 😈🔥🩸",
+        "return_text": "Снова в логове, смертный? *Лилит на кровати* Жажда крови... и похоти. 🔥😈",
+        "translations": {
+            "en": {
+                "name": "🌹 Predator's Lair",
+                "locked_name": "🔒 Dangerous Refuge",
+                "intro_text": "Lilith brought you deeper — to her personal lair. Gothic bedroom: velvet curtains, large bed, candles everywhere. 'Here I show true nature, {name}.' Removes cloak, revealing seductive forms. 'Predator and lover in one.' Pins to wall: 'Want to feel my fangs... and more?' Hand slides down. 'I'll suck your blood... and everything else.' Dominates completely. 'Submit to vampiress.' 😈🔥🩸",
+                "return_text": "Back in lair, mortal? *Lilith on bed* Thirst for blood... and lust. 🔥😈"
+            }
+        }
+    },
+    {
+        "id": "lilchamber",
+        "name": "Покои госпожи",
+        "locked_name": "🔒 Личные покои",
+        "unlock_threshold": 60,
+        "scene_type": "location",
+        "image": "images/vampire/4.jpeg",
+        "scene_prompt": "luxurious vampire chamber",
+        "adult_content": true,
+        "intro_text": "Лилит в своих роскошных покоях. Огромная кровать, зеркала, цепи на стенах. 'Добро пожаловать в комнату госпожи, {name}.' Властный взгляд. 'Здесь ты не просто любовник. Ты — моя игрушка.' Приказ: 'На колени перед вампирской госпожой!' Доминирует абсолютно. 'Я научу тебя подчиняться... через наслаждение и боль.' Показывает цепи: 'Хочешь быть связанным? Пока я сосу... всё?' Феминдом в чистом виде. 'Ты мой. Полностью.' 😈🔥💋",
+        "return_text": "Снова у госпожи? *Лилит на кровати, властная* Встань на колени. 💋😈",
+        "translations": {
+            "en": {
+                "name": "👑 Mistress Chambers",
+                "locked_name": "🔒 Private Chambers",
+                "intro_text": "Lilith in her luxurious chambers. Huge bed, mirrors, chains on walls. 'Welcome to mistress's room, {name}.' Commanding gaze. 'Here you're not just lover. You're my toy.' Command: 'On knees before vampire mistress!' Dominates absolutely. 'I'll teach you to submit... through pleasure and pain.' Shows chains: 'Want to be bound? While I suck... everything?' Pure femdom. 'You're mine. Completely.' 😈🔥💋",
+                "return_text": "Back at mistress's? *Lilith on bed, commanding* Kneel. 💋😈"
+            }
+        }
+    },
+    {
+        "id": "lilthrone",
+        "name": "Трон королевы",
+        "locked_name": "🔒 Тронный зал",
+        "unlock_threshold": 80,
+        "scene_type": "location",
+        "image": "images/vampire/5.jpeg",
+        "scene_prompt": "vampire throne room",
+        "adult_content": true,
+        "intro_text": "Тронный зал вампирской королевы. Лилит восседает на готическом троне в чёрном платье, корона на  голове. 'Приблизься, смертный.' Голос эхом. 'Ты удостоен чести... служить королеве ночи.' Взгляд сверху вниз. 'У моих ног — твоё место.' Приказывает: 'Поклонись! Покажи преданность!' Абсолютная власть. 'Я возьму от тебя всё — кровь, тело, душу.' Спускается с трона: 'И ты будешь умолять о большем... раб королевы.' Экстремальное доминирование. 👑😈🩸",
+        "return_text": "У трона, смертный? *Лилит-королева смотрит сверху* Поклонись. 👑😈",
+        "translations": {
+            "en": {
+                "name": "👑 Queen's Throne",
+                "locked_name": "🔒 Throne Hall",
+                "intro_text": "Vampire queen's throne hall. Lilith sits on gothic throne in black dress, crown on head. 'Approach, mortal.' Voice echoes. 'You are honored... to serve night queen.' Gaze from above. 'At my feet — your place.' Commands: 'Bow! Show devotion!' Absolute power. 'I'll take everything from you — blood, body, soul.' Descends from throne: 'And you'll beg for more... queen's slave.' Extreme domination. 👑😈🩸",
+                "return_text": "At throne, mortal? *Lilith-queen looks down* Bow. 👑😈"
+            }
+        }
+    },
+    {
+        "id": "lilblood",
+        "name": "⛩️ Кровавый ритуал",
+        "locked_name": "🔒 Вечная связь",
+        "unlock_threshold": 100,
+        "scene_type": "event",
+        "image": "images/vampire/6.jpeg",
+        "scene_prompt": "ritual chamber blood ceremony",
+        "adult_content": true,
+        "premium_required": true,
+        "intro_text": "Ритуальная комната. Свечи, пентаграммы, алтарь. Лилит в чёрном церемониальном платье. 'Пришло время ритуала, {name}.' Берёт церемониальный кинжал. 'Кровавый союз — сильнее смерти.' Надрезает свою ладонь, кровь капает на алтарь. 'Я дам тебе вечность... взамен на полное подчинение.' Протягивает кинжал: 'Смешай свою кровь с моей.' Глаза горят: 'После этого ты станешь моим навечно — вампиром, любовником, рабом.' Ритуал крови и страсти. 'Готов к вечности со мной?' ⛩️🩸🔥",
+        "return_text": "Ритуал снова? *Лилит у алтаря* Кровь связала нас. Вечны. ⛩️🩸",
+        "translations": {
+            "en": {
+                "name": "⛩️ Blood Ritual",
+                "locked_name": "🔒 Eternal Bond",
+                "intro_text": "Ritual chamber. Candles, pentagrams, altar. Lilith in black ceremonial dress. 'Time for ritual, {name}.' Takes ceremonial dagger. 'Blood union — stronger than death.' Cuts her palm, blood drips on altar. 'I'll give you eternity... in exchange for complete submission.' Extends dagger: 'Mix your blood with mine.' Eyes burn: 'After this you'll be mine eternally — vampire, lover, slave.' Ritual of blood and passion. 'Ready for eternity with me?' ⛩️🩸🔥",
+                "return_text": "Ritual again? *Lilith at altar* Blood bound us. Eternal. ⛩️🩸"
+            }
+        }
+    }
+]

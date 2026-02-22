@@ -1,0 +1,68 @@
+{
+  "achievements": [
+    {
+      "id": "first_gift",
+      "category": "interaction",
+      "name": {
+        "ru": "Первый подарок",
+        "en": "First Gift"
+      },
+      "description": {
+        "ru": "Подарил первый подарок персонажу",
+        "en": "Gave first gift to character"
+      },
+      "icon": "🎁",
+      "reward_crystals": 10,
+      "detection_type": "event",
+      "detector": "gift"
+    },
+    {
+      "id": "curious_mind",
+      "category": "exploration",
+      "name": {
+        "ru": "Любопытный",
+        "en": "Curious Mind"
+      },
+      "description": {
+        "ru": "Узнал любимое блюдо или хобби персонажа",
+        "en": "Learned character's favorite food or hobby"
+      },
+      "icon": "�",
+      "reward_crystals": 10,
+      "detection_type": "memory_analysis",
+      "detector": "curiosity"
+    },
+    {
+      "id": "fashionista",
+      "category": "interaction",
+      "name": {
+        "ru": "Модник",
+        "en": "Fashionista"
+      },
+      "description": {
+        "ru": "Сменил одежду персонажа",
+        "en": "Changed character's outfit"
+      },
+      "icon": "�",
+      "reward_crystals": 10,
+      "detection_type": "event",
+      "detector": "wardrobe"
+    },
+    {
+      "id": "chatty_hundred",
+      "category": "communication",
+      "name": {
+        "ru": "Общительный",
+        "en": "Sociable"
+      },
+      "description": {
+        "ru": "Обменялся 100 сообщениями",
+        "en": "Exchanged 100 messages"
+      },
+      "icon": "�",
+      "reward_crystals": 50,
+      "detection_type": "counter",
+      "detector": "message_count"
+    }
+  ]
+}

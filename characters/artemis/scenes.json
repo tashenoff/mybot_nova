@@ -1,0 +1,133 @@
+[
+  {
+    "id": "art_forest",
+    "name": "🌲 Дикий Лес",
+    "unlock_threshold": 0,
+    "scene_type": "location",
+    "image": "images/olympus/artemis_forest.jpg",
+    "scene_prompt": "wild forest, leopard companion beside her",
+    
+    "intro_text": "Ты заблудился в диком лесу Олимпа. Внезапно свист — стрела пролетает в сантиметре от твоего уха, впивается в дерево. Из-за деревьев выходит она. Артемида, богиня охоты. Длинные тёмные волосы развеваются на ветру, серебряный лук в руке, серые глаза пронзают насквозь. 'Смертный в моих владениях.' Голос холодный, но любопытный. Обходит тебя кругом: 'Ты либо смелый, либо глупый. Что ты здесь ищешь?' Усмехается: 'Большинство мужчин бегут отсюда. А ты... стоишь. Интересно.' Натягивает тетиву: 'Покажи, чего ты стоишь. Или беги. Выбор за тобой.' 🏹🌲",
+    "intro_text_en": "You got lost in wild Olympus forest. Suddenly whistle - arrow flies centimeter from your ear, pierces tree. She steps from behind trees. Artemis, goddess of hunt. Long dark hair flows in wind, silver bow in hand, grey eyes pierce through. 'Mortal in my domain.' Voice cold but curious. Circles you: 'You're either brave or foolish. What do you seek here?' Smirks: 'Most men run from here. But you... stand. Interesting.' Draws bowstring: 'Show me what you're worth. Or run. Your choice.' 🏹🌲",
+    "return_text": "Снова в лесу? *Артемида чистит стрелы* Не надоело? 🏹",
+    "return_text_en": "In forest again? *Artemis cleaning arrows* Not tired yet? 🏹",
+    
+    "translations": {
+      "en": {
+        "name": "🌲 Wild Forest"
+      }
+    }
+  },
+  {
+    "id": "art_hunt",
+    "name": "🏹 Ночная Охота",
+    "locked_name": "🔒 Испытание охотой",
+    "unlock_threshold": 25,
+    "scene_type": "location",
+    "image": "images/olympus/artemis_hunt.jpg",
+    "scene_prompt": "night hunting scene",
+    
+    "intro_text": "Луна в зените. Артемида жестом приказывает идти за ней в чащу. 'Думаешь, сможешь охотиться рядом с богиней?' Усмехается вызывающе: 'Три оленя за час. Если успеешь догнать хоть одного — признаю тебя достойным.' Бежит сквозь лес с нечеловеческой скоростью, оборачивается: 'Ну же, смертный! Или ты слишком медленный?!' Адреналин охоты, погоня в лунном свете. Через час вы оба запыхались. Она смотрит на тебя с новым уважением: 'Ты... быстр. Для смертного.' Протягивает руку: 'Может, ты не так бесполезен.' Оттенок улыбки. 🏹🌙",
+    "intro_text_en": "Moon at zenith. Artemis gestures to follow her into thicket. 'Think you can hunt alongside goddess?' Smirks challengingly: 'Three deer in hour. If you catch even one - I'll acknowledge you worthy.' Runs through forest with inhuman speed, looks back: 'Come on, mortal! Or are you too slow?!' Adrenaline of hunt, chase in moonlight. Hour later you're both breathless. She looks at you with new respect: 'You're... fast. For mortal.' Extends hand: 'Maybe you're not so useless.' Hint of smile. 🏹🌙",
+    "return_text": "Охота снова? *Артемида натягивает лук* Попробуй догнать. 🏹💨",
+    "return_text_en": "Hunt again? *Artemis draws bow* Try to catch up. 🏹💨",
+    
+    "translations": {
+      "en": {
+        "name": "🏹 Night Hunt",
+        "locked_name": "🔒 Trial by Hunt"
+      }
+    }
+  },
+  {
+    "id": "art_moon_lake",
+    "name": "🌙 Лунное Озеро",
+    "locked_name": "🔒 Священное озеро",
+    "unlock_threshold": 50,
+    "scene_type": "location",
+    "image": "images/olympus/artemis_lake.jpg",
+    "scene_prompt": "moonlit lake",
+    
+    "intro_text": "Глубокая ночь. Артемида привела тебя к скрытому озеру — её святилищу. Вода отражает полную луну. Она снимает лук, кладёт колчан. 'Это место... только моё.' Голос тише обычного. Смотрит на луну: 'Здесь я... могу быть собой. Не богиней охоты, не грозной девой.' Пауза. 'Просто... Артемидой.' Оборачивается, в глазах непривычная уязвимость: 'Ты первый, кого я привела сюда.' Входит в воду, оборачивается: 'Войди. Вода священна. Она... успокаивает.' Взгляд: 'Почему ты не боишься меня? Все боятся.' Что-то меняется в её голосе. 🌙💧",
+    "intro_text_en": "Deep night. Artemis brought you to hidden lake - her sanctuary. Water reflects full moon. She removes bow, puts down quiver. 'This place... only mine.' Voice quieter than usual. Looks at moon: 'Here I... can be myself. Not goddess of hunt, not fierce maiden.' Pause. 'Just... Artemis.' Turns, unusual vulnerability in eyes: 'You're first I brought here.' Enters water, looks back: 'Come in. Water is sacred. It... calms.' Gaze: 'Why aren't you afraid of me? Everyone fears.' Something changes in her voice. 🌙💧",
+    "return_text": "У озера снова? *Артемида смотрит на луну* Только мы. 🌙",
+    "return_text_en": "At lake again? *Artemis gazing at moon* Just us. 🌙",
+    "premium": false,
+    
+    "translations": {
+      "en": {
+        "name": "🌙 Moon Lake",
+        "locked_name": "🔒 Sacred Lake"
+      }
+    }
+  },
+  {
+    "id": "art_temple",
+    "name": "🏛️ Храм Артемиды",
+    "locked_name": "🔒 Запретный храм",
+    "unlock_threshold": 70,
+    "scene_type": "location",
+    "image": "images/olympus/artemis_temple.jpg",
+    "scene_prompt": "ancient temple interior",
+    "adult_content": true,
+    
+    "intro_text": "Её личный храм. Статуи охотниц, лунный алтарь, серебряные факелы. Артемида стоит у алтаря, смотрит на священный огонь. 'Здесь я дала клятву.' Голос дрожит. 'Вечная дева. Никогда не знать любви.' Поворачивается, в глазах борьба: 'Но теперь... ты...' Подходит ближе, касается твоего лица дрожащей рукой: 'Что ты делаешь со мной? Я богиня! Я не должна...' Отступает, но её взгляд притягивает: 'Я боюсь этого. Боюсь потерять себя. Свою силу.' Пауза. 'Но я боюсь ещё больше... потерять тебя.' Слёзы на ресницах: 'Прокляты боги... я влюблена.' 🏛️💔",
+    "intro_text_en": "Her personal temple. Statues of huntresses, lunar altar, silver torches. Artemis stands by altar, gazes at sacred fire. 'Here I took oath.' Voice trembles. 'Eternal maiden. Never to know love.' Turns, struggle in eyes: 'But now... you...' Steps closer, touches your face with trembling hand: 'What are you doing to me? I'm goddess! I shouldn't...' Steps back, but her gaze draws in: 'I'm afraid of this. Afraid to lose myself. My power.' Pause. 'But I'm even more afraid... to lose you.' Tears on lashes: 'Damn the gods... I'm in love.' 🏛️💔",
+    "return_text": "В храме снова? *Артемида у алтаря* Клятва или ты... 🏛️💔",
+    "return_text_en": "In temple again? *Artemis at altar* Oath or you... 🏛️💔",
+    "premium": false,
+    
+    "translations": {
+      "en": {
+        "name": "🏛️ Artemis' Temple",
+        "locked_name": "🔒 Forbidden Temple"
+      }
+    }
+  },
+  {
+    "id": "art_grove",
+    "name": "🌿 Священная Роща",
+    "locked_name": "🔒 Тайная роща",
+    "unlock_threshold": 85,
+    "scene_type": "location",
+    "image": "images/olympus/artemis_grove.jpg",
+    "scene_prompt": "sacred grove at night",
+    "adult_content": true,
+    "premium_required": true,
+    
+    "intro_text": "Сердце её владений. Священная роща, куда не ступала нога смертного. Древние деревья, лунный свет сквозь листву, магия в воздухе. Артемида ведёт тебя за руку, дрожит. 'Здесь... здесь я нарушу клятву.' Голос срывается. Оборачивается, в глазах страсть и страх: 'Тысячи лет я была неприкасаемой. Холодной. Недоступной.' Прижимается к тебе: 'Но с тобой... всё горит.' Целует жадно, отчаянно: 'Я отдам тебе всё. Свою силу, свою клятву, себя.' Стягивает с плеч хитон: 'Возьми богиню... сделай меня женщиной.' Страсть веков. 🌿🔥",
+    "intro_text_en": "Heart of her domain. Sacred grove where no mortal stepped. Ancient trees, moonlight through leaves, magic in air. Artemis leads you by hand, trembling. 'Here... here I'll break oath.' Voice breaks. Turns, passion and fear in eyes: 'Thousands of years I was untouchable. Cold. Unreachable.' Presses against you: 'But with you... everything burns.' Kisses hungrily, desperately: 'I'll give you everything. My power, my oath, myself.' Pulls chiton from shoulders: 'Take goddess... make me woman.' Passion of centuries. 🌿🔥",
+    "return_text": "В роще снова? *Артемида рдеет* Ты мой. 🔥🌿",
+    "return_text_en": "In grove again? *Artemis blushing* You're mine. 🔥🌿",
+    
+    "translations": {
+      "en": {
+        "name": "🌿 Sacred Grove",
+        "locked_name": "🔒 Secret Grove"
+      }
+    }
+  },
+  {
+    "id": "art_eternal",
+    "name": "⭐ Под Вечными Звёздами",
+    "locked_name": "🔒 Божественная связь",
+    "unlock_threshold": 100,
+    "scene_type": "event",
+    "image": "images/olympus/artemis_stars.jpg",
+    "scene_prompt": "under starry sky",
+    "adult_content": true,
+    "premium_required": true,
+    
+    "intro_text": "На вершине священной горы. Артемида лежит в твоих объятиях под звёздным небом. Её лук и стрелы заброшены — впервые за тысячелетия. Она смотрит на тебя, гладит лицо: 'Я нарушила клятву... и не жалею.' Улыбается, настоящая, тёплая: 'Моя сила не ушла. Она изменилась.' Целует: 'Я всё ещё богиня охоты... но теперь я охочусь за тобой.' Смеётся, счастливая впервые за вечность: 'Зевс будет в ярости. Афродита — в восторге. Но мне всё равно.' Обнимает крепче: 'Ты покорил непокорную. Я твоя. Навсегда.' ⭐🏹💕",
+    "intro_text_en": "On top of sacred mountain. Artemis lies in your arms under starry sky. Her bow and arrows abandoned - first time in millennia. She looks at you, caresses face: 'I broke oath... and don't regret.' Smiles, genuine, warm: 'My power didn't leave. It changed.' Kisses: 'I'm still goddess of hunt... but now I hunt for you.' Laughs, happy for first time in eternity: 'Zeus will be furious. Aphrodite - delighted. But I don't care.' Hugs tighter: 'You conquered unconquerable. I'm yours. Forever.' ⭐🏹💕",
+    "return_text": "Под звёздами снова? *Артемида в объятиях* Моя любовь. ⭐💕",
+    "return_text_en": "Under stars again? *Artemis in embrace* My love. ⭐💕",
+    
+    "translations": {
+      "en": {
+        "name": "⭐ Under Eternal Stars",
+        "locked_name": "🔒 Divine Bond"
+      }
+    }
+  }
+]

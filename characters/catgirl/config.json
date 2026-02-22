@@ -1,0 +1,107 @@
+{
+  "id": "catgirl",
+  "sort_order": 9,
+  "world_id": "apartment_69",
+  "image": "images/catgirl/thecat.jpg",
+  "video": "/images/catgirl/catgirl.webm",
+  "intro_image": "images/catgirl/intro.jpg",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "chat_color": "#133959",
+  "accent_color": "#cd4334",
+  "image_prompt_template": {
+    "style": "1girl, semi-realistic",
+    "base_character": {
+      "character": "cat girl",
+      "hair_color": "short snow-white",
+      "hair_style": "care",
+      "eye_color": "green",
+      "cat_features": {
+        "ears": "fluffy cat ears",
+        "tail": "long sleek tail",
+        "fangs": "small sharp"
+      },
+      "clothing_type": "crop top, short skirt",
+      "clothing_color": "black"
+    }
+  },
+  "lewdness_variants": {
+    "underwear": {
+      "threshold": 20,
+      "high": "white cotton underwear, bra",
+      "description": "При уровне пошлости 20 монашка остается в нижнем белье"
+    },
+    "full_nude": {
+      "threshold": 80,
+      "high": "nude",
+      "description": "При уровне пошлости 80 снимается вуаль и вся одежда"
+    }
+  },
+  "available_scenes": [
+    "rest",
+    "comp",
+    "tamb",
+    "night",
+    "pass",
+    "show"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "deepseek/deepseek-chat-v3.1",
+    "max_tokens": 400,
+    "temperature": 0.2,
+    "top_p": 0.6,
+    "use_default": false
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 30,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "Euler a",
+        "batch_size": 1,
+        "prepend_preprompt": true,
+        "_available_models": {
+          "_comment": "Популярные модели для Replicate API. Замени model выше на нужную:",
+          "flux_schnell": "black-forest-labs/flux-schnell - быстрая модель FLUX (рекомендуется)",
+          "flux_dev": "black-forest-labs/flux-dev - продвинутая модель FLUX",
+          "sdxl": "stability-ai/stable-diffusion-xl-base-1.0 - Stable Diffusion XL",
+          "playground_v2": "playgroundai/playground-v2-1024px-aesthetic",
+          "proteus": "dataautogpt3/proteus",
+          "deliberate": "adirik/deliberate-v5"
+        },
+        "_available_aspect_ratios": {
+          "_comment": "Доступные соотношения сторон. Замени aspect_ratio выше:",
+          "square": "1:1 - квадрат (текущий)",
+          "portrait": "9:16 - портрет",
+          "landscape": "16:9 - пейзаж",
+          "tall_portrait": "3:4 - высокий портрет",
+          "wide_landscape": "4:3 - широкий пейзаж"
+        },
+        "_parameter_info": {
+          "_comment": "Описание параметров Replicate API",
+          "model": "Версия модели для генерации (см. _available_models)",
+          "num_inference_steps": "Количество шагов деноизинга (4-50, больше = лучше качество)",
+          "guidance_scale": "Сила следования промпту (1-20, рекомендуется 3.5-7.5)",
+          "aspect_ratio": "Соотношение сторон изображения (см. _available_aspect_ratios)",
+          "output_format": "Формат файла (webp, jpg, png)",
+          "output_quality": "Качество сжатия (1-100, только для jpg/webp)",
+          "safety_tolerance": "Толерантность к контенту (1-5, выше = менее строго)",
+          "seed": "Seed для воспроизводимости (оставь пустым для случайного)"
+        }
+      }
+    }
+  }
+}

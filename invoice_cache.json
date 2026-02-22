@@ -1,0 +1,26 @@
+{
+  "crystal_crystal_pack_small_2025-10-14": {
+    "invoice_url": "https://t.me/$SWLoe9kScUtBFwAAFqvZjotqRGc",
+    "created_at": "2025-10-14T21:16:42.397563",
+    "item_type": "crystal",
+    "item_id": "crystal_pack_small"
+  },
+  "crystal_crystal_pack_medium_2025-10-14": {
+    "invoice_url": "https://t.me/$usP1GtkScUtXFwAA3yMFUZkSGqc",
+    "created_at": "2025-10-14T22:01:38.864823",
+    "item_type": "crystal",
+    "item_id": "crystal_pack_medium"
+  },
+  "crystal_crystal_pack_large_2025-10-14": {
+    "invoice_url": "https://t.me/$nL2UI9kScUtYFwAArx5b8uclz6k",
+    "created_at": "2025-10-14T22:01:40.572503",
+    "item_type": "crystal",
+    "item_id": "crystal_pack_large"
+  },
+  "crystal_crystal_pack_mega_2025-10-14": {
+    "invoice_url": "https://t.me/$SHU0AtkScUtZFwAAsCp0QHIXXw4",
+    "created_at": "2025-10-14T22:02:15.701784",
+    "item_type": "crystal",
+    "item_id": "crystal_pack_mega"
+  }
+}

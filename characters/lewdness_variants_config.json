@@ -1,0 +1,12 @@
+{
+    "description": "Глобальная конфигурация lewdness_variants для всех персонажей",
+    "version": "1.0.0",
+    "variants": {
+        "clothing": {
+            "threshold": 100,
+            "low": "",
+            "high": "nude",
+            "description": "При уровне пошлости 80 снимается вся одежда"
+        }
+    }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "bwl_student",
+  "sort_order": 30,
+  "world_id": "city_of_sin",
+  "image": "images/bwl_student/main.jpg",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "image_prompt_template": {
+    "style": "masterpiece, best quality, semi-realistic, mixed anime-realistic, semi-realistic anime style",
+    "base_character": {
+      "character": "wealthy business student, young man, masculine features",
+      "hair_style": "neat styled",
+      "hair_color": "blonde",
+      "eye_color": "blue",
+      "height": "tall",
+      "clothing_type": "expensive suit",
+      "clothing_color": "navy blue or charcoal"
+    }
+  },
+  "available_scenes": [
+    "bwl_library",
+    "bwl_cafe",
+    "bwl_lecture",
+    "bwl_office",
+    "bwl_penthouse",
+    "bwl_yacht"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "deepseek/deepseek-chat-v3.1",
+    "max_tokens": 400,
+    "temperature": 0.2,
+    "top_p": 0.6,
+    "use_default": false
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 40,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "negative_prompt": "female, girl, woman, feminine features, breasts, feminine face, feminine body, makeup, lipstick, 1girl, female clothes",
+        "prepend_preprompt": true
+      }
+    }
+  }
+}

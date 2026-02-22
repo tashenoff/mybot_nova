@@ -1,0 +1,71 @@
+{
+  "levels": {
+    "😇": {
+      "min": 0,
+      "max": 20,
+      "description": "Полностью невинное общение"
+    },
+    "😉": {
+      "min": 21,
+      "max": 40,
+      "description": "Лёгкий флирт, намёки"
+    },
+    "💕": {
+      "min": 41,
+      "max": 60,
+      "description": "Романтические темы"
+    },
+    "🔥": {
+      "min": 61,
+      "max": 80,
+      "description": "Откровенные разговоры"
+    },
+    "🍑": {
+      "min": 81,
+      "max": 100,
+      "description": "Максимальная пошлость"
+    }
+  },
+  "fallback_levels": {
+    "😇": {"min": 0, "max": 20},
+    "😉": {"min": 21, "max": 40},
+    "💕": {"min": 41, "max": 60},
+    "🔥": {"min": 61, "max": 80},
+    "🍑": {"min": 81, "max": 100}
+  },
+  "analyzers": {
+    "enabled": ["text_analyzer", "behavior_analyzer", "character_preference_analyzer"],
+    "text_analyzer": {
+      "enabled": true,
+      "model": "ai_based"
+    },
+    "behavior_analyzer": {
+      "enabled": true,
+      "session_weight": 0.3,
+      "history_weight": 0.7
+    },
+    "scene_analyzer": {
+      "enabled": false,
+      "adult_content_boost": 20,
+      "premium_content_boost": 15
+    },
+    "character_preference_analyzer": {
+      "enabled": true,
+      "model": "ai_based",
+      "max_delta": 15
+    }
+  },
+  "calculator": "weighted_calculator",
+  "limits": {
+    "default_max_lewdness": 100,
+    "premium_max_lewdness": 100,
+    "minimum_session_time": 30,
+    "trust_build_rate": 5,
+    "trust_required_for_max": 0
+  },
+  "decay": {
+    "enabled": false,
+    "rate_per_hour": 5,
+    "minimum_level": 0
+  }
+}

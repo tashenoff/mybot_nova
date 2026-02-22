@@ -1,0 +1,70 @@
+{
+  "id": "king_arthur",
+  "sort_order": 100,
+  "world_id": "camelot",
+  "image": "images/arthur/king_arthur.jpg",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "image_prompt_template": {
+    "style": "1boy, (semi-realistic:0.2), masterpiece, shallow depth of field, detailed armor",
+    "base_character": {
+      "character": "young arrogant king",
+      "hair_style": "short blonde hair",
+      "hair_color": "golden blonde",
+      "eye_color": "piercing blue",
+      "clothing_type": "royal armor and red cape",
+      "clothing_color": "silver armor with gold trim, crimson red cape",
+      "underwear": {
+        "type": "royal undergarments",
+        "color": "white with gold embroidery",
+        "details": [
+          "fine linen tunic",
+          "royal crest embroidered",
+          "noble fabrics with gold thread",
+          "leather belts with heraldic symbols"
+        ],
+        "materials": "finest linen, silk, leather with gold accents"
+      }
+    }
+  },
+  "available_scenes": [
+    "throne_room",
+    "training_grounds",
+    "round_table",
+    "royal_chambers",
+    "sacred_grove",
+    "excalibur_altar"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "deepseek/deepseek-chat-v3.1",
+    "max_tokens": 400,
+    "temperature": 0.2,
+    "top_p": 0.6,
+    "use_default": false
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 40,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "negative_prompt": "",
+        "prepend_preprompt": true
+      }
+    }
+  }
+}

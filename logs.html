@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bot Logs</title>
+    <style>
+        body {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #1a1a1a;
+            color: #d4d4d4;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            color: #4c8bf5;
+        }
+        #logs {
+            background-color: #000;
+            border: 1px solid #333;
+            border-radius: 5px;
+            padding: 15px;
+            height: 80vh;
+            overflow-y: scroll;
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+<body>
+    <h1>Real-Time Bot Logs</h1>
+    <div id="logs"></div>
+
+    <script>
+        const logsContainer = document.getElementById('logs');
+        const ws = new WebSocket('ws://localhost:8080/ws/logs');
+
+        ws.onmessage = (event) => {
+            const logEntry = document.createElement('div');
+            logEntry.textContent = event.data;
+            logsContainer.appendChild(logEntry);
+            logsContainer.scrollTop = logsContainer.scrollHeight;
+        };
+
+        ws.onerror = (error) => {
+            console.error('WebSocket Error:', error);
+            const errorEntry = document.createElement('div');
+            errorEntry.textContent = 'WebSocket connection error. Check the console for details.';
+            errorEntry.style.color = 'red';
+            logsContainer.appendChild(errorEntry);
+        };
+
+        ws.onopen = () => {
+            console.log('WebSocket connection established.');
+        };
+
+         ws.onclose = () => {
+            console.log('WebSocket connection closed.');
+            const closedEntry = document.createElement('div');
+            closedEntry.textContent = 'WebSocket connection closed. Refresh the page to reconnect.';
+            closedEntry.style.color = 'orange';
+            logsContainer.appendChild(closedEntry);
+        };
+    </script>
+</body>
+</html>

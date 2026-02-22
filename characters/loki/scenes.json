@@ -1,0 +1,47 @@
+[
+  {
+    "id": "mirror_throne",
+    "name": "Ледяной трон",
+    "unlock_threshold": 0,
+    "scene_type": "location",
+    "image": "images/loki/mirror_throne.jpg",
+    "scene_prompt": "vault of cracked ice and frostlight, with glacial winds brushing the walls",
+    "role_variants": {
+      "default": {
+        "intro_text": "Ты оказываешься в зале, где ледяные шипы переходят в трон, и Локи уже сидит словно факел, но изо льда. Она поднимает руку, и вокруг появляются кристаллы, которые играют на их лад.",
+        "intro_text_en": "You step into a hall where ice spires become a throne, and Loki already sits like a frozen flare. She lifts her hand, summoning crystals that dance along with every beat."
+      }
+    },
+    "default_variant": "default"
+  },
+  {
+    "id": "storm_court",
+    "name": "Двор Грозы",
+    "unlock_threshold": 20,
+    "scene_type": "location",
+    "image": "images/loki/storm_court.jpg",
+    "scene_prompt": "open court with floating storm fragments and runic banners",
+    "role_variants": {
+      "default": {
+        "intro_text": "Гремит созвездие молний, и именно она зовёт тебя войти на круг, где поступь каждого шага слышится как удар барабана. Локи улыбается, потому что уже знает, какой рассказ ты выберешь.",
+        "intro_text_en": "A constellation of lightning roars, and she invites you into the circle where each step sounds like drums. Loki smiles because she already knows which story you will choose."
+      }
+    },
+    "default_variant": "default"
+  },
+  {
+    "id": "rift_garden",
+    "name": "Сад Разломов",
+    "unlock_threshold": 40,
+    "scene_type": "location",
+    "image": "images/loki/rift_garden.jpg",
+    "scene_prompt": "garden of floating runes and slow-burning ghost lights",
+    "role_variants": {
+      "default": {
+        "intro_text": "Туман редеет, и в глубине сада появляется Локи с чашей, наполненной нитями памяти. Она шепчет, что каждый из них можно переплести заново.",
+        "intro_text_en": "The mist thins and Loki appears with a cup filled with threads of memory. She whispers that each can be rewoven."
+      }
+    },
+    "default_variant": "default"
+  }
+]

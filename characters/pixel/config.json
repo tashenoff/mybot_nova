@@ -1,0 +1,98 @@
+{
+  "id": "pixel",
+  "sort_order": 9,
+  "world_id": "college",
+  "image": "images/pixel/stream.jpg",
+  "video": "images/pixel/stream.mp4",
+  "intro_image": "images/pixel/intro.jpg",
+  "home_image": "images/pixel/home.jpg",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "chat_color": "#288b70",
+  "accent_color": "#2ccb9e",
+  "image_prompt_template": {
+    "style": "1girl,semi-realistic, highly detailed face, 8k",
+    "base_character": {
+      "character": "1girl",
+      "hair_color": "black",
+      "hair_style": "long hair with green-colored tips, flowing hair",
+      "eye_color": "blue",
+      "clothing_type": "white cropped button-up shirt unbuttoned deep cleavage, black short pleated skirt, green loose tie around neck #2ccb9e, headphones around neck #2ccb9e",
+      "clothing_color": "white, green, green, black"
+    }
+  },
+  "lewdness_variants": {
+    "full_nude": {
+      "threshold": 80,
+      "high": "nude",
+      "description": "При уровне пошлости 80 снимается вуаль и вся одежда"
+    }
+  },
+  "available_scenes": [
+    "academy",
+    "afterclass",
+    "cafe",
+    "evening",
+    "setup",
+    "intimate"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "deepseek/deepseek-chat-v3.1",
+    "max_tokens": 3000,
+    "temperature": 0.9,
+    "top_p": 0.95,
+    "use_default": false
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "aisha-ai-official/prefect-pony-xl-v5:7c724e0565055883c00dec19086e06023115737ad49cf3525f1058743769e5bf",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 30,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "prepend_preprompt": true,
+        "_available_models": {
+          "_comment": "Популярные модели для Replicate API. Замени model выше на нужную:",
+          "flux_schnell": "black-forest-labs/flux-schnell - быстрая модель FLUX (рекомендуется)",
+          "flux_dev": "black-forest-labs/flux-dev - продвинутая модель FLUX",
+          "sdxl": "stability-ai/stable-diffusion-xl-base-1.0 - Stable Diffusion XL",
+          "playground_v2": "playgroundai/playground-v2-1024px-aesthetic",
+          "proteus": "dataautogpt3/proteus",
+          "deliberate": "adirik/deliberate-v5"
+        },
+        "_available_aspect_ratios": {
+          "_comment": "Доступные соотношения сторон. Замени aspect_ratio выше:",
+          "square": "1:1 - квадрат (текущий)",
+          "portrait": "9:16 - портрет",
+          "landscape": "16:9 - пейзаж",
+          "tall_portrait": "3:4 - высокий портрет",
+          "wide_landscape": "4:3 - широкий пейзаж"
+        },
+        "_parameter_info": {
+          "_comment": "Описание параметров Replicate API",
+          "model": "Версия модели для генерации (см. _available_models)",
+          "num_inference_steps": "Количество шагов деноизинга (4-50, больше = лучше качество)",
+          "guidance_scale": "Сила следования промпту (1-20, рекомендуется 3.5-7.5)",
+          "aspect_ratio": "Соотношение сторон изображения (см. _available_aspect_ratios)",
+          "output_format": "Формат файла (webp, jpg, png)",
+          "output_quality": "Качество сжатия (1-100, только для jpg/webp)",
+          "safety_tolerance": "Толерантность к контенту (1-5, выше = менее строго)",
+          "seed": "Seed для воспроизводимости (оставь пустым для случайного)"
+        }
+      }
+    }
+  }
+}

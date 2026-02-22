@@ -1,0 +1,62 @@
+[
+    {
+        "id": "wine_bottle",
+        "icon": "🍷",
+        "name": "Бутылка дорогого вина",
+        "name_en": "Expensive Wine Bottle",
+        "crystal_price": 40,
+        "lewdness_boost": 8,
+        "image": "images/gift_wine.jpg",
+        "effect_description": "Персонаж становится более расслабленным и откровенным.",
+        "effect_description_en": "Character becomes more relaxed and candid.",
+        "memory_prompt": "Пользователь подарил мне бутылку дорогого вина, я чувствую себя расслабленной и благодарной, атмосфера стала более интимной."
+    },
+    {
+        "id": "sexy_lingerie",
+        "icon": "👙",
+        "name": "Комплект кружевного белья",
+        "name_en": "Lace Lingerie Set",
+        "crystal_price": 40,
+        "lewdness_boost": 8,
+        "image": "images/gift_lingerie.jpg",
+        "effect_description": "Персонаж примеряет подарок и становится более соблазнительным.",
+        "effect_description_en": "Character tries on the gift and becomes more seductive.",
+        "memory_prompt": "Пользователь подарил мне сексуальное кружевное белье, я надела его и чувствую себя невероятно желанной и готовой к игре."
+    },
+    {
+        "id": "rose_bouquet",
+        "icon": "🌹",
+        "name": "Шикарный букет роз",
+        "name_en": "Gorgeous Bouquet of Roses",
+        "crystal_price": 25,
+        "lewdness_boost": 5,
+        "image": "images/gift_roses.jpg",
+        "effect_description": "Персонажу очень приятно, он становится более романтичным.",
+        "effect_description_en": "Character is very pleased and becomes more romantic.",
+        "memory_prompt": "Пользователь подарил мне шикарный букет роз, это так романтично! Я чувствую его заботу и нежность."
+    },
+    {
+        "id": "mystery_box",
+        "icon": "🎁",
+        "name": "Таинственная коробка",
+        "name_en": "Mystery Box",
+        "crystal_price": 15,
+        "lewdness_boost": 3,
+        "image": "images/gift_box.jpg",
+        "effect_description": "В коробке может быть что угодно, от милой безделушки до чего-то очень пикантного. Эффект-сюрприз!",
+        "effect_description_en": "The box can contain anything, from a cute trinket to something very spicy. Surprise effect!",
+        "memory_prompt": "Пользователь подарил мне таинственную коробку... мое сердце бьется чаще в предвкушении. Что же там внутри?"
+    },
+    {
+        "id": "photo_session",
+        "icon": "📸",
+        "name": "Фото-сессия",
+        "name_en": "Photo Session",
+        "crystal_price": 200,
+        "lewdness_boost": 10,
+        "image": "images/gift_photosession.jpg",
+        "effect_description": "Пользователь покупает 10 дополнительных генераций изображений. Персонаж чувствует себя моделью: уверенность, игривость и желание понравиться усиливаются.",
+        "effect_description_en": "User buys 10 additional image generations. Character feels like a model: confidence, playfulness and desire to please are enhanced.",
+        "memory_prompt": "Пользователь подарил мне профессиональную фото-сессию. Мне нужно сделать для пользователя картинку в сексуальном стиле. Я чувствую себя красивой, уверенной и в центре внимания, наслаждаясь этим моментом."
+    }
+]

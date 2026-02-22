@@ -1,0 +1,106 @@
+{
+  "crystals": [
+    {
+      "id": "crystal_pack_small",
+      "name": "Мини пакет (Bronze)", 
+      "description": "300 кристаллов",
+      "price": 300,
+      "crystal_amount": 300,
+      "image": "images/crystal_small.png"
+    },
+    {
+      "id": "crystal_pack_medium",
+      "name": "Средний пакет (Silver)",
+      "description": "1500 кристаллов", 
+      "price": 1000,
+      "crystal_amount": 1500,
+      "image": "images/crystal_medium.png",
+      "popular": true
+    },
+    {
+      "id": "crystal_pack_large",
+      "name": "Большой пакет (Gold)",
+      "description": "10000 кристаллов",
+      "price": 5000,
+      "crystal_amount": 10000,
+      "image": "images/crystal_large.png",
+      "best_value": true
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "premium_daily",
+      "name": "⭐ Премиум на день",
+      "description": "Безлимитные сообщения + эксклюзивные персонажи",
+      "price": 99,
+      "duration_days": 1,
+      "features": [
+        "Безлимитные сообщения",
+        "Эксклюзивные персонажи",
+        "Приоритетная поддержка"
+      ],
+      "image": "images/premium_daily.png"
+    },
+    {
+      "id": "premium_monthly",
+      "name": "⭐ Премиум на месяц",
+      "description": "Безлимитные сообщения + эксклюзивные персонажи",
+      "price": 499,
+      "duration_days": 30,
+      "features": [
+        "Безлимитные сообщения",
+        "Эксклюзивные персонажи", 
+        "Приоритетная поддержка",
+        "Дополнительные сцены"
+      ],
+      "image": "images/premium_monthly.png",
+      "popular": true
+    },
+    {
+      "id": "premium_yearly",
+      "name": "⭐ Премиум на год (-60%)",
+      "description": "Безлимитные сообщения + эксклюзивные персонажи на целый год",
+      "price": 2499,
+      "duration_days": 365,
+      "features": [
+        "Безлимитные сообщения",
+        "Эксклюзивные персонажи",
+        "Приоритетная поддержка",
+        "Дополнительные сцены",
+        "Максимальная выгода -60%"
+      ],
+      "image": "images/premium_yearly.png",
+      "best_value": true
+    }
+  ],
+  "premium_clothing_tier1": {
+    "name": "Костюм",
+    "price_crystals": 100,
+    "description": "Эксклюзивная одежда для персонажа"
+  },
+  "premium_clothing_tier2": {
+    "name": "Костюм", 
+    "price_crystals": 100,
+    "description": "Эксклюзивная одежда для персонажа"
+  },
+  "premium_clothing_tier3": {
+    "name": "Костюм", 
+    "price_crystals": 100,
+    "description": "Эксклюзивная одежда для персонажа"
+  },
+  "premium_clothing_tier4": {
+    "name": "Костюм", 
+    "price_crystals": 100,
+    "description": "Эксклюзивная одежда для персонажа"
+  },
+  "premium_clothing_tier5": {
+    "name": "Костюм", 
+    "price_crystals": 100,
+    "description": "Эксклюзивная одежда для персонажа"
+  },
+  "settings": {
+    "free_messages_per_day": 10,
+    "message_cost_in_crystals": 1,
+    "daily_reset_time": "00:00"
+  }
+}

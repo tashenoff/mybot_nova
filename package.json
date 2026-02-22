@@ -1,0 +1,10 @@
+{
+  "pose_bed_side_fixed": {
+    "description": "Поза на коленях",
+    "prompt": "from below, kneeling, looking up at viewer, mouth slightly open, fully nude, , , bare breasts, intimate pose, soft lighting, cinematic angle, detailed eyes, expressive face",
+    "negative_prompt": "bad anatomy, lowres, deformed, extra limbs, watermark, text",
+    "seed": 2149989201,
+    "width": 832,
+    "height": 1216
+  }
+}

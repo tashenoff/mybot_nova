@@ -1,0 +1,59 @@
+{
+  "id": "mizuki",
+  "sort_order": 15,
+  "world_id": "city_of_sin",
+  "image": "images/mizuki/mizuki.jpg",
+  "intro_image": "images/mizuki/intro.png",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "image_prompt_template": {
+    "style": "(semi-realistic:0.2), masterpiece, shallow depth of field",
+    "base_character": {
+      "character": "mature woman police commissioner",
+      "hair_color": "long black hair in bun",
+      "eye_color": "sharp gray-blue eyes",
+      "clothing_type": "tight blouse with deep cleavage, short pencil skirt, black stockings",
+      "clothing_color": "black, white"
+    }
+  },
+  "available_scenes": [
+    "office",
+    "crime",
+    "bar",
+    "home",
+    "danger",
+    "surrender"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "deepseek/deepseek-chat-v3.1",
+    "max_tokens": 400,
+    "temperature": 0.2,
+    "top_p": 0.6,
+    "use_default": false
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 40,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "negative_prompt": "",
+        "prepend_preprompt": true
+      }
+    }
+  }
+}

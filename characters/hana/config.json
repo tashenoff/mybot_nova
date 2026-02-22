@@ -1,0 +1,78 @@
+{
+  "id": "hana",
+  "sort_order": 8,
+  "world_id": "city_of_sin",
+  "image": "images/hana/hana.jpg",
+  "video": "/images/hana/hana.webm",
+  "intro_image": "images/hana/intro.png",
+    "home_image": "images/hana/home.jpg",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "chat_color": "#1e3a8a",
+  "accent_color": "#3b82f6",
+  "image_prompt_template": {
+    "style": "1girl, semi-realistic",
+    "base_character": {
+      "character": "long eyelashes, small nose, pink lips",
+      "hair_style": "long black hair with cold blue tips",
+      "hair_color": "black with cold blue ends",
+      "eye_color": "blue",
+      "clothing_type": "short latex dress with bare shoulders and arms, deep cleavage",
+      "clothing_color": "black",
+      "underwear": {
+        "type": "minimal lingerie",
+        "color": "black",
+        "details": [
+          "deep cleavage",
+          "short dress",
+          "high boots",
+          "bare shoulders and arms",
+          "bare neck",
+          "no gloves",
+          "subtle yakuza symbols"
+        ],
+        "materials": "latex and other materials"
+      }
+    }
+  },
+  "available_scenes": [
+    "hanaclub",
+    "hanaride",
+    "hanasafe",
+    "hanapenth",
+    "hanapriv",
+    "hanaritual"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "deepseek/deepseek-chat-v3.1",
+    "max_tokens": 400,
+    "temperature": 0.8,
+    "top_p": 0.6,
+    "use_default": false
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+         "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 40,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "negative_prompt": "",
+        "prepend_preprompt": true
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "ayane",
+  "sort_order": 2,
+  "world_id": "artemis_ship",
+  "image": "images/ayane/ayane.jpg",
+  "intro_image": "images/ayane/intro.jpg",
+  "video": "/images/ayane/ayane.webm",
+  "enabled": false,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "chat_color": "#8b5a3c",
+  "accent_color": "#d4a574",
+  "image_prompt_template": {
+    "style": "1girl, (semi-realistic:0.2), masterpiece, shallow depth of field",
+    "base_character": {
+      "character": "human mechanic girl",
+      "hair_style": "short wavy hair with bangs",
+      "hair_color": "chestnut brown",
+      "eye_color": "hazel",
+      "clothing_type": "mechanic overalls",
+      "clothing_color": "navy blue with tool belt",
+      "underwear": {
+        "type": "practical sports bra and panties",
+        "color": "black with gray accents",
+        "details": [
+          "durable fabric",
+          "supportive for work",
+          "breathable and functional"
+        ],
+        "materials": "stretchy synthetic for mobility"
+      }
+    }
+  },
+  "available_scenes": [
+    "park",
+    "cafe",
+    "home",
+    "garden",
+    "freedom",
+    "heart"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "deepseek/deepseek-chat-v3.1",
+    "max_tokens": 800,
+    "temperature": 0.8,
+    "top_p": 0.6,
+    "use_default": false
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 40,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "negative_prompt": "",
+        "prepend_preprompt": true
+      }
+    }
+  }
+}

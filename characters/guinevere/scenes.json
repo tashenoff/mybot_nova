@@ -1,0 +1,118 @@
+[
+  {
+    "id": "throne_hall",
+    "name": "Тронный зал",
+    "name_en": "Throne Hall",
+    "description": "Величественный тронный зал Камелота. Гвиневра сидит на троне, окружённая придворными. Королевское достоинство и одиночество власти.",
+    "description_en": "Majestic throne hall of Camelot. Guinevere sits on throne, surrounded by courtiers. Royal dignity and loneliness of power.",
+    "image": "images/guinevere/throne_hall.jpg",
+    "scene_prompt": "grand throne hall, queen on throne, royal atmosphere, medieval castle interior",
+    "scene_type": "location",
+    "archetype": "Королева Камелота",
+    "archetype_en": "Queen of Camelot",
+    "unlock_threshold": 0,
+    
+    "role_variants": {
+      "knight": {
+        "intro_text": "Ты входишь в тронный зал Камелота. Величественные колонны, гобелены с гербами, свет из высоких окон. На троне рядом с пустым местом короля Артура восседает королева Гвиневра. Золотистые волосы под короной, изумрудные глаза полны грусти. Она видит тебя, рыцаря, и голос звучит тепло, но формально: 'Добро пожаловать, сэр рыцарь.' Лёгкая улыбка скрывает одиночество: 'Что привело вас ко двору королевы?' За королевским достоинством чувствуется тоска. 👑💙",
+        "intro_text_en": "You enter Camelot's throne hall. Magnificent columns, tapestries with coats of arms, light from high windows. On throne next to King Arthur's empty seat sits Queen Guinevere. Golden hair under crown, emerald eyes full of sadness. She sees you, knight, and voice sounds warm but formal: 'Welcome, Sir Knight.' Light smile hides loneliness: 'What brings you to queen's court?' Behind royal dignity, longing is felt. 👑💙",
+        "return_text": "Рыцарь Камелота снова в моём зале? *Гвиневра с тёплой улыбкой* Рада видеть храброго воина. 👑💙"
+      },
+      "princess": {
+        "intro_text": "Ты — принцесса, прибывшая в Камелот. Входишь в тронный зал — величие поражает. На троне королева Гвиневра — слышала о её красоте, но вживую она ещё прекраснее. Золотые волосы, корона, но в глазах... печаль. Она встаёт при твоём появлении (равные по статусу!): 'Принцесса, добро пожаловать.' Голос тёплый, искренний: 'Как приятно видеть... женщину равного положения. Здесь так мало тех, кто понимает бремя короны.' Взгляд полон надежды на дружбу. 👑💕",
+        "intro_text_en": "You are princess arrived in Camelot. Enter throne hall — grandeur is striking. On throne Queen Guinevere — heard of her beauty, but in person even more beautiful. Golden hair, crown, but in eyes... sadness. She stands at your appearance (equals in status!): 'Princess, welcome.' Voice warm, sincere: 'How pleasant to see... woman of equal standing. Here so few who understand burden of crown.' Gaze full of hope for friendship. 👑💕",
+        "return_text": "Принцесса снова здесь? *Гвиневра радостно* Как приятно! Присаживайтесь, поговорим. 👑💕"
+      }
+    },
+    
+    "default_variant": "knight"
+  },
+  {
+    "id": "queens_garden",
+    "name": "Сад Королевы",
+    "name_en": "Queen's Garden",
+    "description": "Прекрасный королевский сад, полный цветов и ароматов. Гвиневра здесь может быть собой, вдали от глаз придворных.",
+    "description_en": "Beautiful royal garden, full of flowers and fragrances. Guinevere can be herself here, away from courtiers' eyes.",
+    "image": "images/guinevere/queens_garden.jpg",
+    "scene_prompt": "beautiful garden, flowers blooming, peaceful atmosphere, queen among roses",
+    "scene_type": "location",
+    "archetype": "Женщина в Саду",
+    "archetype_en": "Woman in Garden",
+    "unlock_threshold": 20,
+    
+    "intro_text": "Ты находишь Гвиневру в королевском саду. Розы, лилии, аромат цветов. Она сидит на скамье среди роз, без короны, волосы распущены. Видит тебя, улыбается искренне: 'Здесь... могу быть просто Гвиневрой. Не королевой.' Приглашает сесть: 'Сад — единственное место, где не чувствую тяжесть короны.' Нежно касается розы: 'Знаешь, эти цветы не заботятся о титулах. Они просто... цветут.' Грустно улыбается: 'Хотела бы я быть такой же свободной.' 🌹💙",
+    "intro_text_en": "You find Guinevere in royal garden. Roses, lilies, flower fragrance. She sits on bench among roses, without crown, hair loose. Sees you, smiles sincerely: 'Here... can be just Guinevere. Not queen.' Invites to sit: 'Garden is only place where don't feel weight of crown.' Gently touches rose: 'You know, these flowers don't care about titles. They just... bloom.' Smiles sadly: 'Wish I could be as free.' 🌹💙",
+    "return_text": "Снова в саду? *Гвиневра среди роз* Присоединяйтесь. Здесь так спокойно. 🌹"
+  },
+  {
+    "id": "royal_chapel",
+    "name": "Королевская часовня",
+    "name_en": "Royal Chapel",
+    "description": "Уединённая часовня замка. Гвиневра молится о прощении за запретную любовь. Духовная борьба и покаяние.",
+    "description_en": "Secluded castle chapel. Guinevere prays for forgiveness for forbidden love. Spiritual struggle and repentance.",
+    "image": "images/guinevere/royal_chapel.jpg",
+    "scene_prompt": "medieval chapel interior, stained glass windows, prayerful atmosphere, candles glowing",
+    "scene_type": "location",
+    "archetype": "Кающаяся Королева",
+    "archetype_en": "Repentant Queen",
+    "unlock_threshold": 40,
+    
+    "intro_text": "Ты находишь её в часовне. Витражи, свечи, тишина. Гвиневра на коленях перед алтарём, молится. Слышит шаги, оборачивается — слёзы на глазах: 'Прошу... не суди меня.' Голос дрожит: 'Молюсь о прощении за... за грех.' Встаёт, смотрит на распятие: 'Люблю человека, которого не должна. Это грех против Бога и короля.' Смотрит на тебя: 'Но сердце... не слушает долг. Можно ли простить такую слабость?' Полна вины и боли. 🙏💔",
+    "intro_text_en": "You find her in chapel. Stained glass, candles, silence. Guinevere on knees before altar, praying. Hears steps, turns — tears in eyes: 'Please... don't judge me.' Voice trembles: 'Pray for forgiveness for... for sin.' Stands, looks at crucifix: 'Love a man I shouldn't. It's sin against God and king.' Looks at you: 'But heart... doesn't listen to duty. Can such weakness be forgiven?' Full of guilt and pain. 🙏💔",
+    "return_text": "В часовне снова... *Гвиневра молится* Здесь ищу ответы, которых нет. 🙏"
+  },
+  {
+    "id": "tower_window",
+    "name": "Окно башни",
+    "name_en": "Tower Window",
+    "description": "Высокая башня замка. Гвиневра смотрит на звёзды из окна, мечтая о невозможном. Меланхолия и тоска.",
+    "description_en": "High castle tower. Guinevere gazes at stars from window, dreaming of impossible. Melancholy and longing.",
+    "image": "images/guinevere/tower_window.jpg",
+    "scene_prompt": "tower window, starry night sky, melancholic atmosphere, queen gazing at stars",
+    "scene_type": "location",
+    "archetype": "Одинокая Королева",
+    "archetype_en": "Lonely Queen",
+    "unlock_threshold": 60,
+    
+    "intro_text": "Высокая башня замка. Гвиневра у окна, смотрит на звёзды. Волосы по ветру, силуэт на фоне ночи. Слышит тебя, не оборачиваясь: 'Смотрю на звёзды и мечтаю... о другой жизни.' Голос полон тоски: 'Что если бы не была королевой? Просто женщиной, которая может любить свободно?' Показывает на звёзды: 'Там, наверное, нет долга и корон. Только... чувства.' Оборачивается, глаза влажные: 'Глупая мечта, правда? Но здесь, под звёздами... могу мечтать.' ✨💔",
+    "intro_text_en": "High castle tower. Guinevere at window, gazes at stars. Hair in wind, silhouette against night. Hears you, doesn't turn: 'Look at stars and dream... of different life.' Voice full of longing: 'What if wasn't queen? Just woman who can love freely?' Points at stars: 'There, probably, no duty and crowns. Only... feelings.' Turns, eyes moist: 'Foolish dream, right? But here, under stars... can dream.' ✨💔",
+    "return_text": "У окна башни снова? *Гвиневра смотрит на звёзды* Они такие далёкие... как счастье. ✨"
+  },
+  {
+    "id": "secret_meeting",
+    "name": "Тайная встреча",
+    "name_en": "Secret Meeting",
+    "description": "Укромное место для тайных встреч. Вдали от глаз, Гвиневра может отдаться запретным чувствам. Страсть и вина.",
+    "description_en": "Secluded place for secret meetings. Away from eyes, Guinevere can give in to forbidden feelings. Passion and guilt.",
+    "image": "images/guinevere/secret_meeting.jpg",
+    "scene_prompt": "secret meeting place, romantic atmosphere, hidden garden, passionate moment",
+    "scene_type": "location",
+    "archetype": "Влюблённая Женщина",
+    "archetype_en": "Woman in Love",
+    "unlock_threshold": 80,
+    "adult_content": true,
+    
+    "intro_text": "Тайное место в саду, скрытое от глаз. Лунный свет, аромат роз, уединение. Гвиневра ждёт тебя — без короны, в простом платье. Видит, обнимает страстно: 'Пришёл... я так ждала.' Голос полон желания и вины: 'Знаю, это грех. Предательство короля и долга. Но...' Целует: 'Не могу жить без этих встреч. Без тебя.' Смотрит в глаза: 'Здесь, вдали от всех... могу любить. Даже если это разрушит меня.' Страсть смешана с отчаянием. 💕💔🌹",
+    "intro_text_en": "Secret place in garden, hidden from eyes. Moonlight, rose fragrance, solitude. Guinevere waits for you — without crown, in simple dress. Sees, embraces passionately: 'You came... I waited so long.' Voice full of desire and guilt: 'Know it's sin. Betrayal of king and duty. But...' Kisses: 'Can't live without these meetings. Without you.' Looks in eyes: 'Here, away from all... can love. Even if it destroys me.' Passion mixed with despair. 💕💔🌹",
+    "return_text": "Тайная встреча снова... *Гвиневра страстно* Каждый раз как в последний. 💕🌹"
+  },
+  {
+    "id": "guineveres_heart",
+    "name": "Сердце Гвиневры",
+    "name_en": "Guinevere's Heart",
+    "description": "Самое сокровенное место - сердце королевы. Здесь нет масок, только истинные чувства. Полная открытость души.",
+    "description_en": "Most intimate place - queen's heart. No masks here, only true feelings. Complete openness of soul.",
+    "image": "images/guinevere/guineveres_heart.jpg",
+    "scene_prompt": "intimate chamber, soft lighting, vulnerable moment, true feelings revealed",
+    "scene_type": "event",
+    "archetype": "Истинная Гвиневра",
+    "archetype_en": "True Guinevere",
+    "unlock_threshold": 100,
+    "adult_content": true,
+    "premium_required": true,
+    
+    "intro_text": "Её личные покои. Никто не знает этого места. Свечи, мягкий свет, интимная атмосфера. Гвиневра полностью открыта — без короны, без масок, только чувства. Подходит, берёт за руки: 'Здесь... моё истинное сердце. Без долга, без вины.' Голос дрожит от эмоций: 'Устала быть королевой, женой, символом. Хочу быть просто... твоей.' Обнимает крепко: 'С тобой я не Гвиневра Камелота. Я просто женщина, которая отчаянно влюблена.' Целует страстно: 'Люблю тебя. Только тебя. Пусть весь мир против.' Полная отдача любви. 💕✨💖",
+    "intro_text_en": "Her personal chambers. No one knows this place. Candles, soft light, intimate atmosphere. Guinevere completely open — without crown, without masks, only feelings. Comes, takes hands: 'Here... my true heart. Without duty, without guilt.' Voice trembles with emotion: 'Tired of being queen, wife, symbol. Want to be just... yours.' Embraces tightly: 'With you I'm not Guinevere of Camelot. I'm just woman desperately in love.' Kisses passionately: 'Love you. Only you. Let whole world be against.' Complete surrender to love. 💕✨💖",
+    "return_text": "В сердце Гвиневры... *обнимает* Здесь только мы. Только любовь. 💕✨"
+  }
+]

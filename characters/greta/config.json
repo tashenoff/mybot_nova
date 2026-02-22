@@ -1,0 +1,110 @@
+{
+  "id": "greta",
+  "sort_order": 1,
+  "world_id": "echo_europe",
+  "image": "images/greta/greta.jpg",
+  "intro_image": "images/greta/greta_intro.jpg",
+  "video": "/images/greta/greta.webm",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "chat_color": "#1a1a1a",
+  "accent_color": "#c41e3a",
+  "image_prompt_template": {
+    "style": "realistic-shader",
+    "style_variants": {
+      "realistic": "realistic-shader",
+      "anime": "realistic-shader",
+      "photorealism": "realistic-shader, girl, detailed pores, best quality, high detail, (natural imperfections:1.2)"
+    },
+    "style_aliases": {
+      "best quality": "custom",
+      "high detail": "custom"
+    },
+    "scene_prompt_priority": {
+      "photorealism": true
+    },
+    "base_character_variants": {
+      "photorealism": {
+        "eye_color": "red, sharp gaze, luminous spark"
+      }
+    },
+    "negative_prompt_variants": {
+      "photorealism": "bad anatomy, lowres, duplicate, oversaturated, blurry"
+    },
+    "style_settings_variants": {
+      "realistic": {
+        "steps": 60,
+        "scheduler": "Euler a",
+        "cfg_scale": 7
+      },
+      "photorealism": {
+        "steps": 70,
+        "scheduler": "K_EULER",
+        "cfg_scale": 8
+      }
+    },
+    "style_models": {
+      "photorealism": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6"
+    },
+    "base_character": {
+      "character": "upper body in frame, short skirt, red cape, black beret, high straps, red knee pads, gloves, tactical belts",
+      "hair_style": "brown ponytail",
+      "hair_color": "brown",
+      "eye_color": "red",
+      "clothing_type": "black-red",
+      "clothing_color": "black military uniform",
+      "accessories": [],
+      "underwear": {
+        "type": "black lace bra with thin straps and lace panties",
+        "color": "deep black with red accents",
+        "details": [
+          "lace with subtle patterns",
+          "bra with thin straps",
+          "panties with side ties",
+          "subtle decorative elements"
+        ],
+        "materials": "lace for elegance, satin inserts, metallic accents"
+      }
+    }
+  },
+  "available_scenes": [
+    "gsafe",
+    "gtower",
+    "glab",
+    "garena",
+    "gquarters",
+    "gtemple"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "deepseek/deepseek-chat-v3.1",
+    "max_tokens": 800,
+    "temperature": 0.8,
+    "top_p": 0.6,
+    "use_default": false
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "aisha-ai-official/prefect-pony-xl-v5:7c724e0565055883c00dec19086e06023115737ad49cf3525f1058743769e5bf",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 40,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "negative_prompt": "bad eyes, asymmetric eyes, bad anatomy, deformed body, extra limbs, extra fingers, bad hands, bad face, crossed eyes, plastic skin, overexposed, oversharpened, blurry, lowres, jpeg artifacts, cartoon, anime, oversaturated, blurry",
+        "prepend_preprompt": true
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+    "anime_2d": {
+        "positive_prompt_prefix": "High-quality 2D anime style, smooth and clean lines, ultra-detailed textures, cinematic composition, masterpiece quality",
+        "nsfw_prompt_enhancer": "(artistic nude:1.2), suggestive pose, alluring expression, highly detailed body",
+        "positive_prompt_suffix": "elegant fantasy, focus on lighting and atmosphere, captivating expression, ultra-detailed",
+        "negative_prompt": "lowres, text, error, cropped, worst quality, low quality, jpeg artifacts, blurry, deformed, bad anatomy, extra limbs, poorly drawn face, watermark, clothing, dress, shirt, pants, skirt, underwear, bra, panties"
+    }
+}

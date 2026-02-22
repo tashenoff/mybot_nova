@@ -1,0 +1,70 @@
+{
+  "id": "artemis",
+  "sort_order": 52,
+  "world_id": "olympus",
+  "image": "images/artemis/artemis.jpg",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "chat_color": "#576177",
+  "accent_color": "#3c6c88",
+  "image_prompt_template": {
+    "style": "1girl, (semi-realistic:0.2), masterpiece, shallow depth of field",
+    "base_character": {
+      "character": "beautiful huntress goddess with athletic body",
+      "hair_style": "long flowing hair, silver moon diadem",
+      "hair_color": "silver white with dark streaks",
+      "eye_color": "piercing silver grey",
+      "clothing_type": "black leather leotard with deep cleavage, bare thighs, thigh-high boots",
+      "clothing_color": "black leather with exposed legs",
+      "underwear": {
+        "type": "black leather bodysuit",
+        "color": "glossy black",
+        "details": [
+          "plunging neckline",
+          "deep cleavage",
+          "silver buckles",
+          "bare thighs"
+        ],
+        "materials": "black leather, silver details"
+      }
+    }
+  },
+  "available_scenes": [
+    "art_forest",
+    "art_moon_lake",
+    "art_temple",
+    "art_hunt"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "deepseek/deepseek-chat-v3.1",
+    "max_tokens": 400,
+    "temperature": 0.25,
+    "top_p": 0.65,
+    "use_default": false
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 40,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "negative_prompt": "",
+        "prepend_preprompt": true
+      }
+    }
+  }
+}

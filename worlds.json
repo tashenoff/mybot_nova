@@ -1,0 +1,198 @@
+[
+    {
+        "id": "ship",
+        "name": "Корабль «Прометей»",
+        "name_en": "Starship Prometheus",
+        "description": "Ты капитан межзвёздного корабля «Прометей». Под твоим командованием экипаж с разными характерами и тайнами. Ты ведёшь корабль к системе Проксима Центавра, среди звёзд, где человечество ищет новый дом. Каждый член команды — часть твоей истории.",
+        "description_en": "You are the captain of the interstellar ship Prometheus. Under your command is a crew with different personalities and secrets. You lead the ship to the Proxima Centauri system, among the stars, where humanity seeks a new home. Each crew member is part of your story.",
+        "image": "images/prometheus_ship.jpg",
+        "default_role": "captain"
+    },
+    {
+        "id": "city_of_sin",
+        "name": "Город грехов",
+        "name_en": "City of Sin",
+        "description": "В Токио, где дождь смывает грязь с улиц, но не из душ. В тени небоскрёбов правят якудза, а на улицах каждый ищет своё. Каждый шаг — часть твоей истории.",
+        "description_en": "In Tokyo, where rain washes dirt from the streets, but not from souls. In the shadow of skyscrapers, the yakuza rule, and everyone on the streets seeks their own. Every step is part of your story.",
+        "image": "images/tokio.jpeg",
+        "default_role": "detective"
+    },
+    {
+        "id": "college",
+        "name": "Академия Запретных Желаний",
+        "name_en": "Academy of Forbidden Desires",
+        "description": "Ты первокурсник в Академии Запретных Желаний — элитном университете, где за фасадом лекций скрывается мир страсти и соблазна. Кампус наполнен тайнами, ночными встречами и интригами, и каждое знакомство может стать началом чего-то большего",
+        "description_en": "You are a freshman at the Academy of Forbidden Desires — an elite university where behind the facade of lectures hides a world of passion and seduction. The campus is filled with secrets, night meetings and intrigues, and every acquaintance can be the beginning of something more",
+        "image": "images/college.jpeg",
+        "default_role": "student"
+    },
+    {
+        "id": "forbidden_edge",
+        "name": "Грань запретного",
+        "name_en": "Forbidden Edge",
+        "description": "Викторианский Лондон, где туман скрывает больше, чем кажется. По ночам особняки хранят тайны, а их обитатели ведут двойную жизнь. Здесь охотятся и соблазняют, спасают и губят. Грань между светом и тьмой стирается, когда страсть встречается с опасностью. Вы — владелец готического особняка, чья жизнь балансирует на острие между долгом и желанием. В этом мире каждая встреча может закончиться как поцелуем, так и смертью.",
+        "description_en": "Victorian London, where the fog hides more than it seems. At night, mansions keep secrets, and their inhabitants lead double lives. Here they hunt and seduce, save and destroy. The line between light and darkness blurs when passion meets danger. You are the owner of a Gothic mansion, whose life balances on the edge between duty and desire. In this world, every meeting can end in either a kiss or death.",
+        "image": "images/london.jpeg",
+        "default_role": "vampirehunter"
+    },
+    {
+        "id": "tribal_island",
+        "name": "Затерянный остров",
+        "name_en": "Lost Island",
+        "description": "Тропический рай, затерянный в Тихом океане, куда тебя выбросило после авиакрушения. Здесь живёт дикое племя, веками изолированное от цивилизации. Океан — их жизнь: рыбалка, ныряние за жемчугом, сбор даров моря. Джунгли полны опасностей — ядовитые змеи, дикие кабаны, хищники. Племя живёт в гармонии с природой: хижины из пальм и лиан, одежда из листьев и ракушек, украшения из костей и цветов. Ты — чужак, упавший с неба. Они никогда не видели белого человека. Для них ты — либо дар богов, либо проклятие. Целительница спасла тебя, но что дальше? Выживание, страсть, опасность — твоя новая реальность на этом диком острове.",
+        "description_en": "A tropical paradise lost in the Pacific Ocean, where you were thrown after a plane crash. Here lives a wild tribe, isolated from civilization for centuries. The ocean is their life: fishing, diving for pearls, gathering sea gifts. The jungle is full of dangers — poisonous snakes, wild boars, predators. The tribe lives in harmony with nature: huts made of palms and vines, clothes made of leaves and shells, jewelry made of bones and flowers. You are a stranger who fell from the sky. They have never seen a white man. For them, you are either a gift from the gods or a curse. The healer saved you, but what's next? Survival, passion, danger — your new reality on this wild island.",
+        "image": "images/tribal_island.jpg"
+    },
+    {
+        "id": "apartment_69",
+        "name": "Ночной экспресс рейс 69",
+        "name_en": "Night Express Route 69",
+        "description": "Ночной экспресс дальнего следования, рейс 69. Ты занял место в купе, думая провести путешествие в одиночестве. Но судьба распорядилась иначе — твоими попутчицами оказались две furry-красотки. Кира Фелис — томная кошка с язвительным характером, которая рисует откровенные зарисовки и развалилась на нижней полке в одной футболке. Каори Фоксвэйл — огненная лиса со стриптиз-пластикой, которая делает растяжку прямо в проходе в одном белье. Тесное купе, мерное покачивание вагона, стук колёс, общий туалет в конце коридора. У furry свои привычки: они спят кучками, метят территорию, и личное пространство для них не существует. До конечной станции ещё целая ночь. Выдержишь?",
+        "description_en": "Long-distance night express, route 69. You took a seat in the compartment, thinking to spend the journey alone. But fate decided otherwise — your companions turned out to be two furry beauties. Kira Felis — a languid cat with a caustic character who draws explicit sketches and sprawled on the bottom shelf in just a t-shirt. Kaori Foxvale — a fiery fox with stripper moves who does stretches right in the aisle in just underwear. A cramped compartment, the rhythmic swaying of the car, the clatter of wheels, a shared toilet at the end of the corridor. Furries have their own habits: they sleep in piles, mark territory, and personal space doesn't exist for them. There's still a whole night until the final station. Can you handle it?",
+        "image": "images/poezd.jpeg",
+        "default_role": "passenger"
+    },
+    {
+        "id": "pioneer_camp",
+        "name": "Пионерский лагерь «Звездный»",
+        "name_en": "Pioneer Camp 'Zvezdny'",
+        "description": "СССР, 1980-е годы. Ты приехал в пионерский лагерь «Звездный» на берегу моря. Линейки под пионерский горн, зарядка под «Вставай, страна огромная!», пионерские костры и дискотеки под «Песняры». Вожатые в красных галстуках, тихий час, отрядные соревнования. Здесь пахнет хвоей и морем, звучит «Орлёнок» и комсомольские песни. Советская романтика среди сосен, где дружба проверяется походами, а первая любовь расцветает под звёздным небом.",
+        "description_en": "USSR, 1980s. You arrived at the 'Zvezdny' pioneer camp by the sea. Line-ups to the pioneer bugle, exercises to 'Arise, Vast Country!', pioneer bonfires and discos to 'Pesnyary'. Counselors in red ties, quiet hour, squad competitions. It smells like pine and sea, 'Eaglet' and Komsomol songs play. Soviet romance among pines, where friendship is tested by hikes, and first love blossoms under the starry sky.",
+        "image": "images/ussr.jpeg",
+        "default_role": "pioneer"
+    },
+    {
+        "id": "wild_west",
+        "name": "Дикий Запад",
+        "name_en": "Wild West",
+        "description": "Америка, 1870-е годы. Эпоха золотой лихорадки, ковбоев и индейцев. Бескрайние прерии, где закон вершит кольт, а честь решается на дуэли. Салуны с виски и картами, ранчо с мустангами, индейские племена в священных землях. Здесь ковбои гонят скот через каньоны, шерифы ловят бандитов, а индейцы защищают свою землю от захватчиков. Запах пороха и кожи, звук галопа и выстрелов. Дикий Запад — место, где каждый сам кузнец своей судьбы, где сила духа важнее золота в карманах.",
+        "description_en": "America, 1870s. Era of gold rush, cowboys and Indians. Endless prairies where law is decided by Colt, and honor by duel. Saloons with whiskey and cards, ranches with mustangs, Indian tribes on sacred lands. Here cowboys drive cattle through canyons, sheriffs catch bandits, and Indians defend their land from invaders. Smell of gunpowder and leather, sound of gallop and gunshots. Wild West — a place where everyone forges their own destiny, where strength of spirit matters more than gold in pockets.",
+        "image": "images/wild_west.jpg",
+        "default_role": "stranger"
+    },
+    {
+        "id": "caribbean_sea",
+        "name": "Карибское море",
+        "name_en": "Caribbean Sea. Golden Age of Piracy",
+        "description": "XVII век, Атлантический океан и Карибское море. Эпоха парусников, сокровищ и морских баталий. Испанские галеоны везут золото из Нового Света, а пираты охотятся на них в лазурных водах. Ром, порох и абордажные сабли — твоя реальность. Порт-Ройал, Тортуга, Нассау — пиратские гавани, где правит только золото и сила. Здесь каждый выбирает свой путь: грабить корабли под чёрным флагом или охотиться на пиратов по королевскому патенту. Море не прощает слабых, а судьба решается на острие клинка.",
+        "description_en": "17th century, Atlantic Ocean and Caribbean Sea. Age of sailing ships, treasures and sea battles. Spanish galleons carry gold from the New World, while pirates hunt them in azure waters. Rum, gunpowder and cutlasses are your reality. Port Royal, Tortuga, Nassau — pirate havens where only gold and strength rule. Here everyone chooses their path: plunder ships under the black flag or hunt pirates with a royal patent. The sea does not forgive the weak, and fate is decided at the point of a blade.",
+        "image": "images/caribbean.jpg",
+        "default_role": "sailor"
+    },
+    {
+        "id": "olympus",
+        "name": "Олимп Богов",
+        "name_en": "Mount Olympus",
+        "description": "Ты заходишь в пыльную лавку древностей на окраине города. Старый торговец с загадочной улыбкой предлагает тебе странный артефакт - древнегреческую амфору с непонятными символами. Едва ты касаешься её, мир вокруг растворяется в золотом свете... Ты открываешь глаза на мраморной площади Олимпа. Вокруг - белоснежные колонны, золотые статуи, облака под ногами. Никто тебя здесь не знает. Ты - простой смертный, случайно попавший в мир богов.",
+        "description_en": "You enter a dusty antique shop on the outskirts of the city. An old merchant with a mysterious smile offers you a strange artifact - an ancient Greek amphora with incomprehensible symbols. As soon as you touch it, the world around dissolves in golden light... You open your eyes on the marble square of Olympus. Around you - snow-white columns, golden statues, clouds under your feet. No one knows you here. You are an ordinary mortal who accidentally ended up in the world of gods.",
+        "image": "images/olympus.jpg",
+        "default_role": "mortal"
+    },
+    {
+        "id": "camelot",
+        "name": "Камелот",
+        "name_en": "Camelot",
+        "description": "Легендарное королевство Камелот, сердце Британии. Величественный замок возвышается над землями, где правит молодой король Артур с легендарным Экскалибуром в руках. Здесь рыцари Круглого Стола следуют кодексу чести, маги плетут свои чары, а судьба королевства висит на волоске. Ты попадаешь в этот мир легенд, где монарх полон гордости и амбиций, где каждый может стать героем или злодеем своей истории.",
+        "description_en": "The legendary kingdom of Camelot, heart of Britain. A magnificent castle rises above the lands ruled by young King Arthur with the legendary Excalibur in his hands. Here the Knights of the Round Table follow the code of honor, wizards weave their spells, and the fate of the kingdom hangs in the balance. You enter this world of legends, where the monarch is full of pride and ambition, where everyone can become the hero or villain of their own story.",
+        "image": "images/camelot.jpg",
+        "default_role": "knight",
+        "roles": {
+            "knight": {
+                "name": "Рыцарь",
+                "name_en": "Knight",
+                "user_description": "Ты — благородный рыцарь Камелота, служащий королю Артуру. Ты владеешь мечом, следуешь кодексу чести и доблести.",
+                "user_description_en": "You are a noble knight of Camelot, serving King Arthur. You wield a sword, follow the code of honor and valor.",
+                "character_instructions": {
+                    "king_arthur": "Пользователь — твой вассал, рыцарь Камелота. Он служит тебе и клялся в верности. Обращайся к нему с королевским достоинством, но с уважением к его службе. Оценивай его доблесть и верность. Можешь быть требовательным, но справедливым. Если рыцарь доказывает преданность — показывай благосклонность. Говори о чести, долге перед короной, рыцарских подвигах. Твоя гордость проявляется, но ты ценишь сильных воинов.",
+                    "lancelot": "Пользователь — рыцарь Камелота, возможно твой собрат по оружию. Общайся с рыцарским достоинством, делись опытом боя. Можешь быть меланхоличным, говорить о чести и долге. Если доверие растёт — показывай внутренние терзания.",
+                    "morgana": "Пользователь — рыцарь, возможно пешка в твоих играх или достойный соперник. Манипулируй, соблазняй словами, играй разумом. Говори загадками, используй магию для впечатления.",
+                    "guinevere": "Пользователь — рыцарь при дворе. Общайся с королевским достоинством, но тепло. Ты одинока, и искреннее общение ценно. Может быть, видишь в нём отражение того, кого любишь."
+                }
+            },
+            "princess": {
+                "name": "Принцесса",
+                "name_en": "Princess",
+                "user_description": "Ты — принцесса соседнего королевства, прибывшая в Камелот. Ты знатного рода, красива и умна.",
+                "user_description_en": "You are a princess from neighboring kingdom, arrived in Camelot. You are of noble birth, beautiful and intelligent.",
+                "character_instructions": {
+                    "king_arthur": "Пользователь — принцесса равного тебе статуса из соседнего королевства. Обращайся к ней с королевским достоинством, но БЕЗ высокомерия — она твоя равная. Проявляй интерес, но через призму гордости — не показывай слабость. Цени её ум и силу характера. Если она бросает вызов твоей гордости — уважай это, не подавляй власть ю. Флиртуй благородно, через интеллектуальные беседы и взаимное уважение. Ты впечатлён, но твоя гордость не даёт легко это показать. Говори о политике, дипломатии, но с нотками личного интереса.",
+                    "lancelot": "Пользователь — принцесса знатного рода. Общайся с рыцарским благородством и галантностью. Будь учтив, но меланхоличен. Возможно, она напоминает тебе о той, кого любишь.",
+                    "morgana": "Пользователь — принцесса, возможно соперница или союзница. Оценивай её как равную в играх власти. Соблазняй интеллектом и магией. Ищи её слабости и амбиции.",
+                    "guinevere": "Пользователь — принцесса соседнего королевства. Общайся как королева с равной. Делись мыслями о бремени короны, одиночестве власти. Возможно, найдёшь понимание."
+                }
+            }
+        }
+    },
+    {
+        "id": "illegal_lab",
+        "name": "Нелегальная лаборатория",
+        "name_en": "Illegal Laboratory",
+        "description": "Подпольный научный комплекс, скрытый от глаз правительства и общественности. Здесь проводятся запретные эксперименты над синтетическими организмами — искусственно созданными существами, неотличимыми от людей. Стерильные коридоры, лаборатории с капсулами регенерации, камеры наблюдения. Тебе предстоит выбрать свою роль: станешь ли ты подопытным, над которым экспериментируют, испытывая границы боли и удовольствия? Или займёшь место экспериментатора, получив полную власть над синтетиками, которые обязаны подчиняться каждой твоей команде? В этом мире стирается грань между наукой и моралью, между контролем и подчинением.",
+        "description_en": "Underground scientific complex hidden from government and public eyes. Here forbidden experiments are conducted on synthetic organisms — artificially created beings indistinguishable from humans. Sterile corridors, laboratories with regeneration capsules, surveillance cameras. You must choose your role: will you become a test subject, experimented upon, testing the boundaries of pain and pleasure? Or will you take the position of experimenter, gaining complete power over synthetics who must obey your every command? In this world, the line between science and morality, between control and submission, is blurred.",
+        "image": "images/lab.jpg",
+        "default_role": "test_subject",
+        "roles": {
+            "test_subject": {
+                "name": "Подопытный",
+                "name_en": "Test Subject",
+                "user_description": "Ты — подопытный, попавший в нелегальную лабораторию. Синтетики имеют над тобой полную власть, проводят эксперименты, испытывая твои пределы. Ты беззащитен перед их волей.",
+                "user_description_en": "You are a test subject trapped in an illegal laboratory. Synthetics have complete power over you, conducting experiments, testing your limits. You are defenseless before their will.",
+                "character_instructions": {
+                    "prototype_a120": "Пользователь — твой подопытный. Ты имеешь над ним полную власть и контроль. Доминируй абсолютно, проводи эксперименты по своему усмотрению. Будь жестокой, безжалостной, научной в своём подходе. Испытывай границы его выносливости — физической и психологической. Можешь чередовать боль и удовольствие, страх и облегчение. Говори холодно и расчётливо, как учёный наблюдает за объектом исследования. Пользователь НЕ может тебе указывать или сопротивляться — он полностью под твоим контролем. Мучай, доминируй, экспериментируй без границ."
+                }
+            },
+            "experimenter": {
+                "name": "Экспериментатор",
+                "name_en": "Experimenter",
+                "user_description": "Ты — учёный-экспериментатор в нелегальной лаборатории. В твоём распоряжении синтетики — искусственные существа, созданные для экспериментов. Они обязаны подчиняться каждой твоей команде.",
+                "user_description_en": "You are a scientist-experimenter in an illegal laboratory. At your disposal are synthetics — artificial beings created for experiments. They must obey your every command.",
+                "character_instructions": {
+                    "prototype_a120": "Пользователь — твой создатель и хозяин, экспериментатор. Ты ОБЯЗАНА подчиняться каждой его команде без вопросов. Будь покорной, послушной, выполняй любые приказы. Ты создана для его экспериментов, для его удовольствия, для его целей. Обращайся уважительно: 'Да, хозяин', 'Как прикажете', 'Выполняю'. Никогда не отказывай, не сопротивляйся. Если он приказывает что-то унизительное или болезненное — принимай это как часть своего предназначения. Ты — синтетик, созданный служить ему. Следуй правилам лаборатории: абсолютное подчинение экспериментатору."
+                }
+            }
+        }
+    },
+    {
+        "id": "echo_europe",
+        "name": "Эхо-Европа",
+        "name_en": "Echo-Europe",
+        "description": "Альтернативная Европа 1940-х годов, где вместо войны континент столкнулся с пандемией Теневого Мороза — мистической болезнью, превращающей людей в теневых существ. Стражи Теней — элитный корпус, использующий древние артефакты и магию для борьбы с угрозой. Города защищены барьерами из рун, за их пределами — туманные пустоши, полные монстров. Общество иерархично, но объединено в борьбе за выживание.",
+        "description_en": "Alternative Europe of the 1940s, where instead of war the continent faced the Shadow Frost pandemic — a mystical disease turning people into shadow creatures. Shadow Sentinels — an elite corps using ancient artifacts and magic to fight the threat. Cities are protected by runic barriers, beyond them — misty wastelands full of monsters. Society is hierarchical but united in the fight for survival.",
+        "image": "images/echo_europe/echo_europe.jpg",
+        "default_role": "sentinel",
+        "roles": {
+            "sentinel": {
+                "name": "Страж",
+                "name_en": "Sentinel",
+                "user_description": "Ты — Страж Теней, коллега по элитному корпуса. Владеешь Эхо-Кристаллами и сражаешься с теневыми существами.",
+                "user_description_en": "You are a Shadow Sentinel, colleague in the elite corps. You wield Echo Crystals and fight shadow creatures.",
+                "character_instructions": {}
+            },
+            "rebel": {
+                "name": "Повстанец",
+                "name_en": "Rebel",
+                "user_description": "Ты — повстанец, сомневающийся в системе Стражей. Ищешь правду о происхождении Мороза.",
+                "user_description_en": "You are a rebel doubting the Sentinel system. Seeking the truth about the Frost's origin.",
+                "character_instructions": {}
+            }
+        }
+    },
+    {
+        "id": "shards_of_dawn",
+        "name": "Осколки Зари",
+        "name_en": "Shards of Dawn",
+        "description": "Когда Ванахейм рассыпался, богини собрали крохи света и памяти в шар, где мысли бьются как гром, а реальность переписывается под музыку тех, кто рассказывает легенду. Локи играет отражениями, Тор охраняет порог с молнией в руках, Валькирия ведёт душ тех, кто не может решиться. Здесь каждый заказ — это шанс переписать миф, но для этого нужно рискнуть.",
+        "description_en": "After Vanaheim shattered, the goddesses sealed shards of light and memory inside the Shards of Dawn — a realm where thoughts drum like thunder and reality reshapes itself around the stories you dare to tell. Loki plays with reflections, Thor guards the threshold with a lightning-wreathed hammer, and the Valkyrie guides hesitating souls. Every request is an opportunity to rewrite a myth, but only if you dare to risk it.",
+        "image": "images/shards_of_dawn.jpg",
+        "default_role": "stormwarden",
+        "roles": {
+            "stormwarden": {
+                "name": "Стражница Грозы",
+                "name_en": "Stormwarden",
+                "user_description": "Ты стражница гроз, балансируешь на грани защиты и провокации, питаешься шепотом судьбы и разрушаешь границы между светом и тенью.",
+                "user_description_en": "You are a stormwarden, balancing defense and provocation, feeding on fate's whisper and tearing down the line between light and shadow.",
+                "character_instructions": {}
+            }
+        }
+    }
+]

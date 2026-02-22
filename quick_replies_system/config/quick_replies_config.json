@@ -1,0 +1,20 @@
+{
+  "success_emoji": {
+    "enabled": false,
+    "emoji": "💚"
+  },
+  "quick_replies_generation": {
+    "enabled": false,
+    "variants_count": 3,
+    "temperature": 0.3,
+    "max_tokens": 300
+  },
+  "lewdness_bonus": {
+    "correct_answer": 3
+  },
+  "admin_quick_reply": {
+    "enabled": false,
+    "bonus": 5,
+    "emoji": "⭐"
+  }
+}

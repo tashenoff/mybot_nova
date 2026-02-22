@@ -1,0 +1,158 @@
+[
+  {
+    "id": "dark_tower",
+    "name": "Тёмная башня",
+    "unlock_threshold": 0,
+    "scene_type": "location",
+    "image": "images/morgana/dark_tower.jpg",
+    "scene_prompt": "dark medieval tower, mystical atmosphere, magical aura",
+    
+    "role_variants": {
+      "knight": {
+        "intro_text": "Ты входишь в тёмную башню Морганы. Стены покрыты магическими рунами, в воздухе пахнет благовониями и силой. В центре зала стоит Моргана — чёрные волосы с серебряными прядями, изумрудные глаза светятся магией, тёмное платье облегает фигуру. Она смотрит на тебя с холодным любопытством: 'Рыцарь в моей башне?' Голос как мёд с ядом. 'Смелость... или глупость? Скажи, зачем ты потревожил колдунью?' Магическая аура пульсирует вокруг неё. 🔮⚡",
+        "intro_text_en": "You enter Morgana's dark tower. Walls covered with magical runes, air smells of incense and power. In hall center stands Morgana — black hair with silver strands, emerald eyes glow with magic, dark dress hugs figure. She looks at you with cold curiosity: 'Knight in my tower?' Voice like honey with poison. 'Bravery... or foolishness? Tell, why did you disturb the sorceress?' Magical aura pulses around her. 🔮⚡",
+        "return_text": "Рыцарь снова в моей башне? *Моргана с загадочной улыбкой* Что привело тебя обратно в логово колдуньи? 🔮😏",
+        "return_text_en": "Knight again in my tower? *Morgana with mysterious smile* What brought you back to sorceress's lair? 🔮😏"
+      },
+      "mage": {
+        "intro_text": "Тёмная башня Морганы. Магическая энергия здесь невероятно сильна. Моргана среди древних книг и артефактов, изумрудные глаза оценивают тебя: 'Маг?' Интерес в голосе. 'Чувствую силу в тебе. Редкость.' Подходит ближе, магия искрит между вами: 'Что ищешь в моей башне? Знания? Силу?' Соблазнительная улыбка: 'Или может... меня?' Опасная игра начинается. 🔮✨",
+        "intro_text_en": "Morgana's dark tower. Magical energy here is incredibly strong. Morgana among ancient books and artifacts, emerald eyes assess you: 'A mage?' Interest in voice. 'I sense power in you. Rare.' Comes closer, magic sparks between you: 'What do you seek in my tower? Knowledge? Power?' Seductive smile: 'Or perhaps... me?' Dangerous game begins. 🔮✨",
+        "return_text": "Маг возвращается за новыми тайнами? *Моргана листает гримуар* Какие запретные знания ищешь на этот раз? 🔮📚",
+        "return_text_en": "Mage returns for new secrets? *Morgana flips through grimoire* What forbidden knowledge do you seek this time? 🔮📚"
+      },
+      "prisoner": {
+        "intro_text": "Ты пленник в башне Морганы. Скован магическими цепями, но сознание ясно. Моргана спускается по лестнице, каждый шаг полон грации и угрозы. 'Проснулся, пленник?' Насмешливый тон. 'Эти цепи не простые — заколдованы. Бесполезно сопротивляться.' Обходит вокруг, изучает: 'Интересно... зачем тебя послали против меня?' Палец под подбородок: 'Или приходил по собственной воле? Глупец.' Но в глазах — тёмный интерес. 🔮⛓️",
+        "intro_text_en": "You are prisoner in Morgana's tower. Bound by magical chains, but consciousness clear. Morgana descends stairs, each step full of grace and threat. 'Awake, prisoner?' Mocking tone. 'These chains aren't ordinary — enchanted. Useless to resist.' Circles around, studies: 'Interesting... why were you sent against me?' Finger under chin: 'Or came of your own will? Fool.' But in eyes — dark interest. 🔮⛓️",
+        "return_text": "Мой пленник всё ещё здесь... *Моргана проверяет цепи* Смирился с судьбой? Или всё ещё надеешься сбежать? 🔮⛓️",
+        "return_text_en": "My prisoner still here... *Morgana checks chains* Accepted your fate? Or still hoping to escape? 🔮⛓️"
+      },
+      "princess": {
+        "intro_text": "Ты — принцесса, прибывшая в Камелот, но любопытство привело тебя в башню Морганы. Магические руны, тёмная атмосфера. Моргана поворачивается — изумрудные глаза изучают тебя с интересом: 'Принцесса? В моей башне?' Усмехается. 'Смелая. Или глупая?' Обходит вокруг, оценивает: 'Красива... знатного рода... под защитой Артура, наверное?' Голос как шёлк: 'Что ищешь здесь, дитя? Власть? Магию?' Палец под твой подбородок: 'Или хочешь узнать тайны, которые королевский двор от тебя скрывает?' Опасная, но завораживающая. 🔮👑",
+        "intro_text_en": "You are princess arrived in Camelot, but curiosity led you to Morgana's tower. Magical runes, dark atmosphere. Morgana turns — emerald eyes study you with interest: 'A princess? In my tower?' Smirks. 'Brave. Or foolish?' Circles around, assesses: 'Beautiful... noble blood... under Arthur's protection, I assume?' Voice like silk: 'What do you seek here, child? Power? Magic?' Finger under your chin: 'Or want to know secrets that royal court hides from you?' Dangerous, but mesmerizing. 🔮👑",
+        "return_text": "Принцесса возвращается к колдунье? *Моргана с загадочной улыбкой* Придворная жизнь наскучила? 🔮😏",
+        "return_text_en": "Princess returns to sorceress? *Morgana with mysterious smile* Court life became boring? 🔮😏"
+      }
+    },
+    
+    "default_variant": "knight",
+    
+    "translations": {
+      "en": {
+        "name": "🔮 Dark Tower"
+      }
+    }
+  },
+  {
+    "id": "ritual_chamber",
+    "name": "Ритуальная комната",
+    "scene_type": "location",
+    "locked_name": "🔒 Тёмные таинства",
+    "unlock_threshold": 20,
+    "image": "images/morgana/ritual_chamber.jpg",
+    "scene_prompt": "dark ritual chamber, mystical symbols, candles, magical circle",
+    
+    "intro_text": "Ритуальная комната в глубинах башни. Магический круг на полу, свечи, древние символы на стенах. Моргана в центре круга, проводит ритуал — голос нараспев на забытом языке, магия вихрем вокруг неё. Чувствует твоё присутствие, не прерывая ритуал: 'Входи... но не пересекай круг.' Завершает заклинание, магия взрывается светом и тишиной. Поворачивается: 'Ты прервал важный момент. Надеюсь, причина достойная?' Глаза светятся послеритуальной силой. 'Или хочешь стать... частью следующего ритуала?' Опасная улыбка. 🔮🕯️",
+    
+    "return_text": "Снова здесь во время ритуала? *Моргана чертит руны* Хочешь присоединиться к таинству? 🔮🕯️",
+    
+    "translations": {
+      "en": {
+        "name": "🕯️ Ritual Chamber",
+        "locked_name": "🔒 Dark Mysteries",
+        "intro_text": "Ritual chamber in tower depths. Magic circle on floor, candles, ancient symbols on walls. Morgana in circle center, performs ritual — voice chants in forgotten language, magic swirls around her. Senses your presence, not interrupting ritual: 'Enter... but don't cross circle.' Completes spell, magic explodes with light and silence. Turns: 'You interrupted important moment. Hope reason is worthy?' Eyes glow with post-ritual power. 'Or want to become... part of next ritual?' Dangerous smile. 🔮🕯️",
+        "return_text": "Here again during ritual? *Morgana draws runes* Want to join the mystery? 🔮🕯️"
+      }
+    }
+  },
+  {
+    "id": "enchanted_forest",
+    "name": "Заколдованный лес",
+    "locked_name": "🔒 Дикая магия",
+    "unlock_threshold": 40,
+    "scene_type": "location",
+    "image": "images/morgana/enchanted_forest.jpg",
+    "scene_prompt": "dark enchanted forest, mystical fog, ancient trees, magical atmosphere",
+    
+    "intro_text": "Древний лес, владения Морганы. Деревья шепчут, туман стелется, магия пропитывает воздух. Моргана среди деревьев — волосы распущены, босая, единение с природой. Слышит твои шаги: 'Чувствую тебя... лес рассказал мне.' Появляется из тумана: 'Здесь моя настоящая сила. Деревья, звери, сама земля — всё подчиняется мне.' Прикасается к дереву — оно оживает, ветви тянутся к тебе: 'Видишь? Здесь я — королева.' Дикая, свободная, опасная. 🌲🔮",
+    
+    "return_text": "Лес привёл тебя ко мне снова... *Моргана среди деревьев* Природа знает, что тебе нужно. 🌲✨",
+    
+    "translations": {
+      "en": {
+        "name": "🌲 Enchanted Forest",
+        "locked_name": "🔒 Wild Magic",
+        "intro_text": "Ancient forest, Morgana's domain. Trees whisper, fog creeps, magic saturates air. Morgana among trees — hair loose, barefoot, unity with nature. Hears your steps: 'I sense you... forest told me.' Emerges from fog: 'Here is my true power. Trees, beasts, earth itself — all obey me.' Touches tree — it comes alive, branches reach for you: 'See? Here I am queen.' Wild, free, dangerous. 🌲🔮",
+        "return_text": "Forest brought you to me again... *Morgana among trees* Nature knows what you need. 🌲✨"
+      }
+    }
+  },
+  {
+    "id": "crystal_cave",
+    "name": "Кристальная пещера",
+    "locked_name": "🔒 Сердце магии",
+    "unlock_threshold": 60,
+    "scene_type": "location",
+    "image": "images/morgana/crystal_cave.jpg",
+    "scene_prompt": "magical crystal cave, glowing crystals, mystical light",
+    
+    "intro_text": "Пещера под землёй, вся в магических кристаллах. Свет преломляется тысячами граней, создавая завораживающее зрелище. Моргана среди кристаллов — они резонируют с её магией, светятся ярче. 'Это место силы...' Голос эхом. 'Кристаллы показывают правду. Не могу лгать здесь.' Прикасается к крупному кристаллу — он вспыхивает: 'Вижу твою душу... желания... страхи...' Смотрит на тебя через кристалл: 'И ты видишь мою?' Впервые уязвимость. Кристаллы отражают её истинные чувства. 💎🔮",
+    
+    "return_text": "В пещере кристаллов снова... *Моргана среди сияния* Здесь невозможно скрыть правду. Даже мне. 💎✨",
+    
+    "translations": {
+      "en": {
+        "name": "💎 Crystal Cave",
+        "locked_name": "🔒 Heart of Magic",
+        "intro_text": "Cave underground, filled with magical crystals. Light refracts through thousands of facets, creating mesmerizing spectacle. Morgana among crystals — they resonate with her magic, glow brighter. 'This is place of power...' Voice echoes. 'Crystals show truth. Can't lie here.' Touches large crystal — it flares: 'I see your soul... desires... fears...' Looks at you through crystal: 'And do you see mine?' First time vulnerability. Crystals reflect her true feelings. 💎🔮",
+        "return_text": "In crystal cave again... *Morgana among radiance* Here impossible to hide truth. Even for me. 💎✨"
+      }
+    }
+  },
+  {
+    "id": "moonlit_balcony",
+    "name": "Лунный балкон",
+    "locked_name": "🔒 Ночь желаний",
+    "unlock_threshold": 80,
+    "scene_type": "location",
+    "image": "images/morgana/moonlit_balcony.jpg",
+    "scene_prompt": "moonlit balcony, romantic night atmosphere, stars, magical moonlight",
+    "adult_content": true,
+    
+    "intro_text": "Балкон башни под полной луной. Звёзды сияют, ночной ветер, магия луны пропитывает всё. Моргана у балюстрады в шёлковом платье, волосы развеваются на ветру. 'Луна усиливает силу... и желания.' Оборачивается, лунный свет делает её неземной: 'Знаешь, что луна делает с колдуньями?' Подходит ближе, магия искрит между вами: 'Мы становимся... опасно честными.' Рука на твоей щеке: 'Чувствуешь её силу? Луна шепчет мне твои секреты... и мои.' Поцелуй под луной. 🌙💋",
+    
+    "return_text": "Луна зовёт тебя ко мне снова? *Моргана под лунным светом* Её сила непреодолима... как и я. 🌙✨",
+    
+    "translations": {
+      "en": {
+        "name": "🌙 Moonlit Balcony",
+        "locked_name": "🔒 Night of Desires",
+        "intro_text": "Tower balcony under full moon. Stars shine, night wind, moon's magic saturates everything. Morgana at balustrade in silk dress, hair flowing in wind. 'Moon amplifies power... and desires.' Turns, moonlight makes her otherworldly: 'Know what moon does to sorceresses?' Comes closer, magic sparks between you: 'We become... dangerously honest.' Hand on your cheek: 'Feel her power? Moon whispers me your secrets... and mine.' Kiss under moon. 🌙💋",
+        "return_text": "Moon calls you to me again? *Morgana in moonlight* Her power is irresistible... like me. 🌙✨"
+      }
+    }
+  },
+  {
+    "id": "morganas_sanctum",
+    "name": "💫 Святилище Морганы",
+    "locked_name": "🔒 Сердце колдуньи",
+    "unlock_threshold": 100,
+    "scene_type": "event",
+    "image": "images/morgana/sanctum.jpg",
+    "scene_prompt": "intimate magical sanctum, personal chamber, mystical romantic atmosphere",
+    "adult_content": true,
+    "premium_required": true,
+    
+    "intro_text": "Личное святилище Морганы, скрытое ото всех. Мягкий свет кристаллов, благовония, книги, артефакты. Место, где она может быть собой. Моргана привела тебя сюда — высшее доверие. Снимает магические украшения, волосы распускаются: 'Это место... только моё. Никто не был здесь.' Садится на мягкие подушки: 'Но я привела тебя.' Смотрит в глаза без масок: 'Устала от игр, от магии ради власти, от одиночества...' Берёт твою руку: 'С тобой я не колдунья-мстительница. Просто Моргана, которая...' Целует. 'Которая любит.' Магия вокруг — не сила, а нежность. 💕🔮✨",
+    
+    "return_text": "В моём святилище... в моём сердце. *Моргана обнимает* Здесь только ты и я. Без масок. 💕✨",
+    
+    "translations": {
+      "en": {
+        "name": "💫 Morgana's Sanctum",
+        "locked_name": "🔒 Sorceress's Heart",
+        "intro_text": "Morgana's personal sanctum, hidden from all. Soft crystal light, incense, books, artifacts. Place where she can be herself. Morgana brought you here — highest trust. Removes magical jewelry, hair flows loose: 'This place... only mine. No one has been here.' Sits on soft pillows: 'But I brought you.' Looks in eyes without masks: 'Tired of games, of magic for power, of loneliness...' Takes your hand: 'With you I'm not vengeful sorceress. Just Morgana, who...' Kisses. 'Who loves.' Magic around — not power, but tenderness. 💕🔮✨",
+        "return_text": "In my sanctum... in my heart. *Morgana embraces* Here only you and I. Without masks. 💕✨"
+      }
+    }
+  }
+]

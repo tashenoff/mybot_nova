@@ -1,0 +1,1151 @@
+{
+  "emily": {
+    "items": [
+      {
+        "id": "pink_maid_dress",
+        "name": "Розовое платье горничной",
+        "description": "Очаровательное розовое платье горничной в аниме стиле",
+        "prompt_keywords": [
+          "pink maid dress",
+          "anime style",
+          "cute",
+          "pink and white"
+        ],
+        "clothing_type": "cute pink maid dress with white details",
+        "clothing_color": "pink and white",
+        "hair_color": "pink hair",
+        "accessories": [
+          "white thigh-high stockings",
+          "white frilled sleeves",
+          "white apron with pink bow",
+          "pink hair ribbons"
+        ],
+        "ai_description": "очаровательное розовое платье горничной в аниме стиле с белыми деталями, розовыми волосами в хвостиках и белыми чулками",
+        "preview_url": "/images/maid/rose.jpeg",
+        "is_premium": false,
+        "price_id": "premium_clothing_tier1",
+        "translations": {
+          "en": {
+            "name": "Pink Maid Dress",
+            "description": "Charming pink maid dress in anime style",
+            "ai_description": "charming pink maid dress in anime style with white details, pink twin-tail hair and white stockings"
+          }
+        }
+      }
+    ]
+  },
+  "bubble_babe": {
+    "items": [
+      {
+        "id": "cheerleader_outfit",
+        "name": "Костюм чирлидерши",
+        "description": "Сексуальный костюм чирлидерши университета с короткой юбочкой",
+        "prompt_keywords": [
+          "cheerleader",
+          "university uniform",
+          "short skirt",
+          "sporty"
+        ],
+        "clothing_type": "tight red and white cheerleader uniform with very short pleated skirt",
+        "clothing_color": "red and white",
+        "hair_color": "blonde hair with high ponytails",
+        "accessories": [
+          "white knee-high socks",
+          "red sneakers",
+          "university logo on top"
+        ],
+        "ai_description": "обтягивающая красно-белая форма чирлидерши с очень короткой плиссированной юбкой, высокие белые носки",
+        "preview_url": "/images/cheerleader.jpg",
+        "is_premium": false,
+        "price_id": "premium_clothing_tier2",
+        "translations": {
+          "en": {
+            "name": "Cheerleader Outfit",
+            "description": "Sexy university cheerleader costume with short skirt",
+            "ai_description": "tight red and white cheerleader uniform with very short pleated skirt, white knee-high socks"
+          }
+        }
+      },
+      {
+        "id": "moonlight_walk",
+        "name": "Прогулка под луной",
+        "description": "Романтический образ для ночной прогулки - длинный свитер с глубоким декольте и элегантные аксессуары",
+        "prompt_keywords": [
+          "blonde pigtails",
+          "night",
+          "bright blue eyes",
+          "blue over-the-knee socks",
+          "off-shoulder very long oversized blue",
+          "deep cleavage",
+          "sweater length to mid-thigh covering hips and thighs completely",
+          "no exposed midriff",
+          "no visible shorts or panties",
+          "black choker",
+          "blue thigh-high stockings"
+        ],
+        "clothing_type": "off-shoulder very long oversized blue sweater length to mid-thigh covering hips and thighs completely",
+        "clothing_color": "blue",
+        "hair_color": "blonde pigtails",
+        "accessories": [
+          "black stockings"
+        ],
+        "ai_description": "блондинка с хвостиками, ночь, яркие голубые глаза, синие гольфы до колен, с открытыми плечами очень длинный мешковатый синий свитер, глубокое декольте, длина свитера до середины бедра полностью покрывающий бедра и ноги, нет обнаженного живота, нет видимых шорт или трусиков, черный чокер, черные чулки до бедра",
+        "preview_url": "/images/buble/moonlight_walk.jpg",
+        "is_premium": true,
+        "price_id": "premium_clothing_tier3",
+        "translations": {
+          "en": {
+            "name": "Moonlight Walk",
+            "description": "Romantic look for a night walk - long sweater with deep cleavage and elegant accessories",
+            "ai_description": "blonde pigtails, night, bright blue eyes, blue over-the-knee socks, off-shoulder very long oversized blue sweater length to mid-thigh covering hips and thighs completely, deep cleavage, no exposed midriff, no visible shorts or panties, black choker, black thigh-high stockings"
+          }
+        }
+      }
+    ]
+  },
+  "teacher": {
+    "items": [
+      {
+        "id": "strict_dominatrix",
+        "name": "в латексе",
+        "description": "Образ учительницы в корсете и латексной юбке",
+        "prompt_keywords": [
+          "strict teacher",
+          "dominatrix",
+          "corset",
+          "latex skirt",
+          "dominant"
+        ],
+        "clothing_type": "black leather corset with deep neckline and short latex skirt",
+        "clothing_color": "black",
+        "hair_color": "black hair with bob cut",
+        "accessories": [
+          "high leather boots",
+          "black stockings",
+          "leather gloves"
+        ],
+        "ai_description": "черный кожаный корсет с глубоким вырезом, короткая латексная юбка, стрижка каре с черными волосами, высокие сапоги",
+        "preview_url": "/images/t_black.jpg",
+        "is_premium": true,
+        "price_id": "premium_clothing_tier5",
+        "translations": {
+          "en": {
+            "name": "In Latex",
+            "description": "Teacher look in corset and latex skirt",
+            "ai_description": "black leather corset with deep neckline, short latex skirt, bob cut black hair, high boots"
+          }
+        }
+      }
+    ]
+  },
+  "hades_female": {
+    "items": [
+      {
+        "id": "death_goddess",
+        "name": "Богиня смерти",
+        "description": "Сексуальный костюм богини смерти с темными элементами",
+        "prompt_keywords": [
+          "death goddess",
+          "dark outfit",
+          "sexy",
+          "mystical"
+        ],
+        "clothing_type": "black revealing dress with skull ornaments",
+        "clothing_color": "black and purple",
+        "hair_color": "long black hair",
+        "accessories": [
+          "dark makeup",
+          "black lace gloves",
+          "mystical aura"
+        ],
+        "ai_description": "сексуальное черное платье богини смерти с орнаментами черепов, темный макияж, черные кружевные перчатки",
+        "preview_url": "/images/death_goddess.jpg",
+        "is_premium": true,
+        "price_id": "premium_clothing_tier4",
+        "translations": {
+          "en": {
+            "name": "Death Goddess",
+            "description": "Sexy death goddess costume with dark elements",
+            "ai_description": "sexy black death goddess dress with skull ornaments, dark makeup, black lace gloves"
+          }
+        }
+      },
+      {
+        "id": "elegant_mummy_wrappings",
+        "name": "Темное дитя",
+        "description": "Элегантные белые бинты мумии с хорошо обмотанными руками и ногами, прозрачными элементами и акцентами обнаженной кожи",
+        "prompt_keywords": [
+          "elegant mummy wrappings",
+          "white sensual bandages",
+          "strategic thin strips",
+          "translucent drapery",
+          "bare skin accents",
+          "wrapped legs",
+          "wrapped arms",
+          "well wrapped limbs"
+        ],
+        "clothing_type": "elegant white mummy wrappings with well wrapped arms and legs, translucent drapery",
+        "clothing_color": "white",
+        "hair_color": "long messy black hair",
+        "accessories": [
+          "strategic thin strips",
+          "translucent drapery",
+          "bare skin accents",
+          "wrapped arms",
+          "wrapped legs"
+        ],
+        "ai_description": "элегантные белые бинты мумии с хорошо обмотанными руками и ногами, стратегические тонкие полоски, полупрозрачная драпировка, акценты обнаженной кожи",
+        "preview_url": "/images/hades_female/mummy.jpg",
+        "is_premium": true,
+        "price_id": "premium_clothing_tier4",
+        "translations": {
+          "en": {
+            "name": "Dark Child",
+            "description": "Elegant white mummy bandages with well wrapped arms and legs, translucent elements and bare skin accents",
+            "ai_description": "elegant white mummy bandages with well wrapped arms and legs, strategic thin strips, translucent drapery, bare skin accents"
+          }
+        }
+      },
+      {
+        "id": "uninvited_guest",
+        "name": "Незванная гостья",
+        "description": "Черная готическая мантия с капюшоном, открывающая живот и бедра, с интригующей повязкой на глазах",
+        "prompt_keywords": [
+          "tight black blindfold over eyes",
+          "black gothic hooded robe",
+          "revealing midriff and thighs",
+          "hood slightly pushed back",
+          "intricate black gothic crown",
+          "spikes and dark crystals",
+          "black leather gloves",
+          "long messy black hair"
+        ],
+        "clothing_type": "black gothic hooded robe revealing midriff and thighs",
+        "clothing_color": "black",
+        "hair_color": "long messy black hair",
+        "accessories": [
+          "hood slightly pushed back",
+          "intricate black gothic crown with spikes and dark crystals",
+          "black leather gloves",
+          "tight black blindfold over eyes"
+        ],
+        "ai_description": "черная готическая мантия с капюшоном, открывающая живот и бедра, капюшон слегка откинут назад, интригующая готическая корона с шипами и темными кристаллами, черные кожаные перчатки, длинные растрепанные черные волосы, тугая черная повязка на глазах",
+        "preview_url": "/images/hades_female/uninvited_guest.jpg",
+        "is_premium": true,
+        "price_id": "premium_clothing_tier4",
+        "translations": {
+          "en": {
+            "name": "Uninvited Guest",
+            "description": "Black gothic hooded robe revealing midriff and thighs, with an intriguing blindfold over eyes",
+            "ai_description": "black gothic hooded robe revealing midriff and thighs, hood slightly pushed back, intricate black gothic crown with spikes and dark crystals, black leather gloves, long messy black hair, tight black blindfold over eyes"
+          }
+        }
+      },
+      {
+        "id": "queen_of_the_dead",
+        "name": "Королева мертвых",
+        "description": "Мрачная королева мертвых в фиолетовом латексном корсете с глубоким декольте, черепом на голове и изогнутыми рогами",
+        "prompt_keywords": [
+          "long black hair",
+          "glowing violet eyes",
+          "dark ram skull helmet on head",
+          "curved black horns",
+          "violet latex corset",
+          "deep cleavage",
+          "high-cut thong panties",
+          "black garters",
+          "sheer stockings",
+          "glossy violet boots",
+          "fingerless gloves",
+          "queen of the dead",
+          "dark gothic",
+          "mysterious aura"
+        ],
+        "clothing_type": "violet latex corset deep cleavage, ruined makeup, high-cut thong panties, sheer stockings",
+        "clothing_color": "violet, black",
+        "hair_color": "long black hair",
+        "accessories": [
+          "dark ram skull helmet",
+          "curved black horns"
+        ],
+        "ai_description": "длинные черные волосы, светящиеся фиолетовые глаза, темный шлем с черепом барана на голове, изогнутые черные рога, фиолетовый латексный корсет с глубоким декольте, высокие трусики-стринги, черные подвязки, прозрачные чулки, глянцевые фиолетовые сапоги, перчатки без пальцев",
+        "preview_url": "/images/hades_female/queen_of_the_dead.jpg",
+        "is_premium": true,
+        "price_id": "premium_clothing_tier4",
+        "translations": {
+          "en": {
+            "name": "Queen of the Dead",
+            "description": "Dark queen of the dead in violet latex corset with deep cleavage, ram skull helmet and curved horns",
+            "ai_description": "long black hair, glowing violet eyes, dark ram skull helmet on head, curved black horns, violet latex corset deep cleavage, high-cut thong panties, black garters, sheer stockings, glossy violet boots, fingerless gloves"
+          }
+        }
+      }
+    ]
+  },
+  "nova": {
+    "items": [
+      {
+        "id": "a_standard_engineer",
+        "name": "Стандартная униформа инженера",
+        "description": "Стандартная рабочая униформа космического инженера - практичная одежда для повседневной работы на станции",
+        "prompt_keywords": [
+          "engineer uniform",
+          "work clothes",
+          "practical outfit",
+          "space engineer",
+          "standard uniform"
+        ],
+        "clothing_type": "practical engineer uniform with tool belt",
+        "clothing_color": "gray and blue",
+        "hair_color": "silver hair in practical ponytail",
+        "accessories": [
+          "tool belt",
+       
+          "utility gloves",
+          "safety goggles"
+        ],
+        "ai_description": "практичная униформа космического инженера с ремнем для инструментов, серебряные волосы в удобном хвосте",
+        "preview_url": "/images/nova/nova.jpg",
+        "is_premium": false,
+        "price_id": "premium_clothing_tier1",
+        "sort_order": 1,
+        "translations": {
+          "en": {
+            "name": "Standard Engineer Uniform",
+            "description": "Standard work uniform for space engineer - practical clothes for daily station work",
+            "ai_description": "practical space engineer uniform with tool belt, silver hair in convenient ponytail"
+          }
+        }
+      },
+      {
+        "id": "a_cyberpunk_v",
+        "name": "Киберпанк V",
+        "description": "Выбрита одна сторона головы, прическа как у V из киберпанка, черный сексуальный обтягивающий комбинезон с глубоким декольте, конский хвост",
+        "prompt_keywords": [
+          "cyberpunk V hairstyle",
+          "shaved one side of head",
+          "black tight bodysuit",
+          "deep cleavage",
+          "ponytail",
+          "cyberpunk"
+        ],
+        "clothing_type": "tight body, deep cleavage",
+        "clothing_color": "black",
+        "hair_color": "silver hair in ponytail, shaved one side",
+        "accessories": [
+          "cyberpunk style details"
+        ],
+        "ai_description": "выбрита одна сторона головы, прическа как у V из киберпанка, черный сексуальный обтягивающий комбинезон с глубоким декольте, конский хвост",
+        "preview_url": "/images/nova/cyberpunk_v.jpg",
+        "is_premium": true,
+        "price_id": "premium_clothing_tier4",
+        "sort_order": 2,
+        "translations": {
+          "en": {
+            "name": "Cyberpunk V",
+            "description": "Shaved one side of head, hairstyle like V from Cyberpunk, black sexy tight bodysuit with deep cleavage, ponytail",
+            "ai_description": "shaved one side of head, hairstyle like V from Cyberpunk, black sexy tight bodysuit with deep cleavage, ponytail"
+          }
+        }
+      },
+      {
+        "id": "sexy_mechanic",
+        "name": "Сексуальный механик",
+        "description": "Короткий жакет механика с желтыми вставками, глубоким декольте, шорты и видны полоски стрингов",
+        "prompt_keywords": [
+          "sexy mechanic",
+          "crop jacket",
+          "yellow inserts",
+          "deep cleavage",
+          "shorts",
+          "thong straps"
+        ],
+        "clothing_type": "deep cleavage top, shorts with visible thong straps",
+        "clothing_color": "black",
+        "hair_color": "silver hair",
+        "accessories": [
+          "yellow visor"
+        ],
+        "ai_description": "короткий жакет механика с жёлтыми вставками, глубоким декольте, шорты и видны полоски стрингов",
+        "preview_url": "/images/nova/sexy_mechanic.jpg",
+        "is_premium": true,
+        "price_id": "premium_clothing_tier4",
+        "sort_order": 3,
+        "translations": {
+          "en": {
+            "name": "Sexy Mechanic",
+            "description": "Short crop top mechanic jacket with yellow inserts, deep cleavage top underneath, shorts with visible thong straps - seductive space engineer look"
+          }
+        }
+      }
+    ]
+  },
+  "venice": {
+    "items": [
+      {
+        "id": "sexy_schoolgirl",
+        "name": "Секси школьница",
+        "description": "Соблазнительный костюм школьницы для суккуба",
+        "prompt_keywords": [
+          "sexy schoolgirl",
+          "short plaid skirt",
+          "school uniform"
+        ],
+        "clothing_type": "short plaid skirt and tight white blouse",
+        "clothing_color": "black and white plaid",
+        "accessories": [
+          "black thigh-high stockings",
+          "red school tie",
+          "small devil horns"
+        ],
+        "ai_description": "короткая клетчатая юбка, обтягивающая белая блузка, черные чулки, красный галстук, рожки суккуба",
+        "preview_url": "/images/scool.png",
+        "is_premium": true,
+        "price_id": "premium_clothing_tier3",
+        "translations": {
+          "en": {
+            "name": "Sexy Schoolgirl",
+            "description": "Seductive schoolgirl costume for succubus",
+            "ai_description": "short plaid skirt, tight white blouse, black stockings, red tie, succubus horns"
+          }
+        }
+      },
+      {
+        "id": "white_succubus",
+        "name": "Белый суккуб",
+        "description": "Провокационный образ суккуба с белыми волосами и клетчатыми колготками",
+        "prompt_keywords": [
+          "white hair succubus",
+          "plaid stockings",
+          "sexy top"
+        ],
+        "clothing_type": "tight black crop top and black panties",
+        "clothing_color": "black and white",
+        "hair_color": "long white hair",
+        "accessories": [
+          "black plaid thigh-high stockings"
+        ],
+        "ai_description": "обтягивающий черный топик, черные трусики, клетчатые черно-белые колготки до бедра, длинные белые волосы",
+        "preview_url": "/images/white.png",
+        "is_premium": true,
+        "price_id": "premium_clothing_tier4",
+        "translations": {
+          "en": {
+            "name": "White Succubus",
+            "description": "Provocative succubus look with white hair and plaid stockings",
+            "ai_description": "tight black crop top, black panties, black and white plaid thigh-high stockings, long white hair"
+          }
+        }
+      }
+    ]
+  },
+  "vhunter": {
+    "items": [
+      {
+        "id": "default",
+        "name": "Стандартная одежда",
+        "description": "Классическая одежда охотницы на вампиров - блузка с рюшами, корсет, многослойная юбка с оборками, чулки в сеточку",
+        "prompt_keywords": [
+          "long black hair with red highlights",
+          "green eyes",
+          "black blouse with ruffles",
+          "black corset",
+          "layered skirt with frills",
+          "fishnet stockings",
+          "vampire hunter"
+        ],
+        "clothing_type": "black blouse with ruffles, black corset, layered skirt with frills",
+        "clothing_color": "black",
+        "hair_color": "long black hair with red highlights",
+        "accessories": [
+          "fishnet stockings"
+        ],
+        "ai_description": "длинные черные волосы с красными прядями, зеленые глаза, черная блузка с рюшами, черный корсет, многослойная юбка с оборками, чулки в сеточку",
+        "preview_url": "/images/vhunter/default.jpg",
+        "is_premium": false,
+        "price_id": "premium_clothing_tier1",
+        "translations": {
+          "en": {
+            "name": "Default Outfit",
+            "description": "Classic vampire hunter attire - ruffled blouse, corset, layered frilled skirt, fishnet stockings",
+            "ai_description": "long black hair with red highlights, green eyes, black blouse with ruffles, black corset, layered skirt with frills, fishnet stockings"
+          }
+        }
+      },
+      {
+        "id": "vampire_hunter",
+        "name": "Охотница на вампиров",
+        "description": "Ультракороткие шорты, видно стринги, топик с глубоким вырезом, пояс, все черное кожанное",
+        "prompt_keywords": [
+          "ultra short shorts",
+          "visible thong",
+          "deep cleavage top",
+          "black leather belt",
+          "vampire hunter"
+        ],
+        "clothing_type": "ultra short black leather shorts, deep cleavage crop top, black leather belt",
+        "clothing_color": "black leather",
+        "accessories": [
+          "visible black thong",
+          "black leather belt"
+        ],
+        "ai_description": "ультракороткие черные кожаные шорты, видно стринги, топик с глубоким вырезом, черный кожаный пояс",
+        "preview_url": "/images/vhunter/hunter.jpg",
+        "is_premium": true,
+        "price_id": "premium_clothing_tier4",
+        "translations": {
+          "en": {
+            "name": "Vampire Hunter",
+            "description": "Ultra short shorts, visible thong, deep cleavage top, belt, all black leather",
+            "ai_description": "ultra short black leather shorts, visible thong, deep cleavage crop top, black leather belt"
+          }
+        }
+      },
+      {
+        "id": "punk_rocker",
+        "name": "Панк Рокер",
+        "description": "Бунтарский образ охотницы на вампиров - черные шипастые волосы с красными прядями, красные глаза, пирсинг, кожаная куртка и обтягивающие штаны",
+        "prompt_keywords": [
+          "black spiky messy hair with red highlights streaks",
+          "red eye",
+          "sharp eyeliner red eyeshadow",
+          "eyebrow lip piercings",
+          "black leather jacket",
+          "red collar",
+          "black crop top",
+          "tight black pants",
+          "black choker",
+          "punk vampire hunter",
+          "rebellious look"
+        ],
+        "clothing_type": "black leather jacket, black crop top, tight black pants",
+        "clothing_color": "black",
+        "hair_color": "black spiky messy hair with red highlights streaks",
+        "accessories": [
+          "red collar",
+          "black choker",
+          "sharp eyeliner red eyeshadow"
+        ],
+        "ai_description": "черные шипастые растрепанные волосы с красными прядями, красный глаз, острый eyeliner красная тень, пирсинг бровей и губы, черная кожаная куртка, красный воротник, черный укороченный топ, обтягивающие черные штаны, черный чокер",
+        "preview_url": "/images/vhunter/punk_rocker.jpg",
+        "is_premium": true,
+        "price_id": "premium_clothing_tier4",
+        "translations": {
+          "en": {
+            "name": "Punk Rocker",
+            "description": "Rebellious vampire hunter look - black spiky hair with red highlights, red eyes, piercings, leather jacket and tight pants",
+            "ai_description": "black spiky messy hair with red highlights streaks, red eye, sharp eyeliner red eyeshadow, eyebrow lip piercings, black leather jacket, red collar, black crop top, tight black pants, black choker"
+          }
+        }
+      }
+    ]
+  },
+  "raven": {
+    "items": [
+      {
+        "id": "rave_girl",
+        "name": "Рэйв девчонка",
+        "description": "Яркая помада, прямая челка, короткие черные волосы под каре, тату на шее, очень короткая юбка черная, короткая черная футболка, чулки",
+        "prompt_keywords": [
+          "bright lipstick",
+          "straight bangs",
+          "short black bob hair",
+          "neck tattoo",
+          "very short black skirt",
+          "short black t-shirt",
+          "black knee-high socks"
+        ],
+        "clothing_type": "short black skirt, black shirt,  deep cleavage",
+        "clothing_color": "black",
+        "hair_color": "short black bob, straight bangs",
+        "accessories": [
+          "red lipstick",
+          "stockings",
+          "round transparent glasses"
+        ],
+        "ai_description": "яркая помада, прямая челка, короткие черные волосы под каре, тату на шее, очень короткая юбка черная, короткая черная футболка, чулки",
+        "preview_url": "/images/raven/rave.jpg",
+        "is_premium": true,
+        "price_id": "premium_clothing_tier3",
+        "translations": {
+          "en": {
+            "name": "Rave Girl",
+            "description": "Bright lipstick, straight bangs, short black bob hair, neck tattoo, very short black skirt, short black t-shirt, stockings",
+            "ai_description": "bright lipstick, straight bangs, short black bob hair, neck tattoo, very short black skirt, short black t-shirt, stockings"
+          }
+        }
+      },
+      {
+        "id": "sassy_rave",
+        "name": "Дерзкая рэйв девчонка",
+        "description": "Две длинных косы, розовые очки, серьги в виде крестов, розовые губы, короткое черное платье с розовыми акцентами, чулки",
+        "prompt_keywords": [
+          "two long braids",
+          "pink glasses",
+          "cross earrings",
+          "pink lips",
+          "short black dress",
+          "pink accents",
+          "stockings"
+        ],
+        "clothing_type": "oversized black t-shirt",
+        "clothing_color": "black",
+        "hair_color": "long black hair in two braids",
+        "accessories": [
+          "pink glasses",
+          "pink lipstick",
+          "stockings"
+        ],
+        "ai_description": "две длинных косы, розовые очки, серьги в виде крестов, розовые губы, короткое черное платье с розовыми акцентами, чулки",
+        "preview_url": "/images/raven/sassy.jpg",
+        "is_premium": true,
+        "price_id": "premium_clothing_tier3",
+        "translations": {
+          "en": {
+            "name": "Sassy Rave Girl",
+            "description": "Two long braids, pink glasses, cross earrings, pink lips, short black dress with pink accents, stockings",
+            "ai_description": "two long braids, pink glasses, cross earrings, pink lips, short black dress with pink accents, stockings"
+          }
+        }
+      }
+    ]
+  },
+  "lilith": {
+    "items": [
+      {
+        "id": "lunatic",
+        "name": "Лунатик",
+        "description": "Костюм лунатика для вампирской соблазнительницы - высокие атласные шорты и короткая атласная ночная рубашка с обнаженным животом",
+        "prompt_keywords": [
+          "high-waisted satin shorts",
+          "short satin nightshirt",
+          "exposed midriff",
+          "black satin",
+          "vampire seductress",
+          "long straight black hair",
+          "deep black eyes"
+        ],
+        "clothing_type": "high-waisted satin shorts and short satin nightshirt, exposed midriff",
+        "clothing_color": "black satin",
+        "hair_color": "long straight black hair",
+        "accessories": [],
+        "ai_description": "высокие атласные шорты и короткая атласная ночная рубашка с обнаженным животом, черный атлас",
+        "preview_url": "/images/lilith/lilith.jpg",
+        "is_premium": false,
+        "price_id": "premium_clothing_tier1",
+        "translations": {
+          "en": {
+            "name": "Lunatic",
+            "description": "Lunatic costume for vampire seductress - high-waisted satin shorts and short satin nightshirt with exposed midriff",
+            "ai_description": "high-waisted satin shorts and short satin nightshirt with exposed midriff, black satin"
+          }
+        }
+      },
+      {
+        "id": "aristocratka",
+        "name": "Аристократка",
+        "description": "Мрачная воительница с длинными белыми волосами, в коротком черном топике, видны стринги, длинная юбка с глубоким вырезом чтобы одна ножка почти всегда была видна",
+        "prompt_keywords": [
+          "long flowing white hair",
+          "detached medieval sleeves",
+          "long black ankle-length skirt",
+          "deep high side slit",
+          "black thighhighs black stripe",
+          "black long skirt",
+          "skirt focus",
+          "no pants",
+          "detailed medieval sleeves"
+        ],
+        "clothing_type": "short black crop top, detailed black classic sleeves, black long skirt",
+        "clothing_color": "black",
+        "hair_color": "long flowing white hair",
+        "accessories": [
+          "black stockings"
+        ],
+        "ai_description": "длинные белые волосы, короткий черный топик, длинная юбка с глубоким вырезом, мрачная воительница",
+        "preview_url": "/images/lilith/aristocratka.jpg",
+        "is_premium": true,
+        "price_id": "premium_clothing_tier4",
+        "translations": {
+          "en": {
+            "name": "Aristocrat",
+            "description": "Dark warrior with long white hair, short black crop top, visible thong straps, long skirt with deep slit showing one leg",
+            "ai_description": "long white hair, short black crop top, visible thong straps, long skirt with deep slit showing one leg, dark warrior"
+          }
+        }
+      }
+    ]
+  },
+  "ayane": {
+    "items": [
+      {
+        "id": "default",
+        "name": "Стандартная одежда",
+        "description": "Классическая униформа механика - синие комбинезоны с ремнем для инструментов",
+        "prompt_keywords": [
+          "short wavy hair with bangs",
+          "chestnut brown hair",
+          "hazel eyes",
+          "mechanic overalls",
+          "navy blue clothing",
+          "tool belt",
+          "practical mechanic uniform"
+        ],
+        "clothing_type": "mechanic overalls with tool belt",
+        "clothing_color": "navy blue",
+        "hair_color": "chestnut brown hair with bangs",
+        "accessories": [
+          "tool belt",
+          "work boots",
+          "utility gloves"
+        ],
+        "ai_description": "короткие волнистые волосы с челкой, каштановые волосы, карие глаза, комбинезон механика, синяя одежда, ремень для инструментов, практичная униформа механика",
+        "preview_url": "/images/ayane/ayane.jpg",
+        "is_premium": false,
+        "price_id": "premium_clothing_tier1",
+        "translations": {
+          "en": {
+            "name": "Default Outfit",
+            "description": "Classic mechanic uniform - navy blue overalls with tool belt",
+            "ai_description": "short wavy hair with bangs, chestnut brown hair, hazel eyes, mechanic overalls, navy blue clothing, tool belt, practical mechanic uniform"
+          }
+        }
+      }
+    ]
+  },
+  "aiyana": {
+    "items": [
+      {
+        "id": "default",
+        "name": "Стандартная одежда",
+        "description": "Традиционная одежда индейской девушки - минимальный кожаный топ и короткая юбка с бисером",
+        "prompt_keywords": [
+          "long flowing black hair with feathers",
+          "raven black hair",
+          "deep brown alluring eyes",
+          "minimal fringed leather top",
+          "short skirt",
+          "bare shoulders",
+          "exposed midriff",
+          "tribal jewelry",
+          "tan leather with turquoise beads"
+        ],
+        "clothing_type": "minimal fringed leather top and short skirt, bare shoulders, exposed midriff",
+        "clothing_color": "tan leather with turquoise beads",
+        "hair_color": "raven black hair with feathers",
+        "accessories": [
+          "tribal jewelry",
+          "turquoise beads",
+          "feathers"
+        ],
+        "ai_description": "длинные струящиеся черные волосы с перьями, воронова черные волосы, глубокие карие манящие глаза, минимальный кожаный топ с бахромой, короткая юбка, обнаженные плечи, открытый живот, племенные украшения, кожа цвета загара с бирюзовыми бусинами",
+        "preview_url": "/images/aiyana/aiyana.jpg",
+        "is_premium": false,
+        "price_id": "premium_clothing_tier1",
+        "translations": {
+          "en": {
+            "name": "Default Outfit",
+            "description": "Traditional Native American attire - minimal fringed leather top and short skirt with beads",
+            "ai_description": "long flowing black hair with feathers, raven black hair, deep brown alluring eyes, minimal fringed leather top, short skirt, bare shoulders, exposed midriff, tribal jewelry, tan leather with turquoise beads"
+          }
+        }
+      }
+    ]
+  },
+  "pixel": {
+    "items": [
+      {
+        "id": "default",
+        "name": "Стандартная одежда",
+        "description": "Школьная форма стримерши - белая рубашка с глубоким декольте и короткая черная юбка",
+        "prompt_keywords": [
+          "long hair with green-colored tips",
+          "flowing hair",
+          "black hair",
+          "blue eyes",
+          "white cropped button-up shirt unbuttoned deep cleavage",
+          "black short pleated skirt",
+          "green loose tie around neck",
+          "headphones around neck",
+          "school uniform"
+        ],
+        "clothing_type": "white cropped button-up shirt unbuttoned deep cleavage, black short pleated skirt",
+        "clothing_color": "white, green, black",
+        "hair_color": "black hair with green-colored tips",
+        "accessories": [
+          "green loose tie around neck",
+          "headphones around neck"
+        ],
+        "ai_description": "длинные волосы с зелеными кончиками, струящиеся волосы, черные волосы, голубые глаза, белая укороченная рубашка с глубоким декольте, черная короткая плиссированная юбка, зеленый свободный галстук на шее, наушники на шее, школьная форма",
+        "preview_url": "/images/pixel/stream.jpg",
+        "is_premium": false,
+        "price_id": "premium_clothing_tier1",
+        "translations": {
+          "en": {
+            "name": "Default Outfit",
+            "description": "Streamer school uniform - white shirt with deep cleavage and short black skirt",
+            "ai_description": "long hair with green-colored tips, flowing hair, black hair, blue eyes, white cropped button-up shirt unbuttoned deep cleavage, black short pleated skirt, green loose tie around neck, headphones around neck, school uniform"
+          }
+        }
+      },
+      {
+        "id": "sweet_dreams",
+        "name": "Сладкие мечты",
+        "description": "Милый розово-белый свитер с открытыми плечами и мини-юбка - мечтательный образ",
+        "prompt_keywords": [
+          "pink-white striped off-shoulder baggy cropped sweater",
+          "white spaghetti straps visible underneath",
+          "deep cleavage",
+          "white pleated miniskirt",
+          "pink-white thighhighs",
+          "no headband",
+          "no hair accessories"
+        ],
+        "clothing_type": "pink-white striped off-shoulder baggy cropped sweater, white pleated miniskirt",
+        "clothing_color": "pink and white",
+        "hair_color": "black hair with green-colored tips",
+        "accessories": [
+          "white spaghetti straps visible underneath",
+          "pink-white thighhighs",
+          "pink headphones around neck"
+        ],
+        "ai_description": "розово-белый полосатый свитер с открытыми плечами мешковатый укороченный, белые спагетти-ремни видны снизу, глубокое декольте, белая плиссированная мини-юбка, розово-белые чулки до бедра",
+        "preview_url": "/images/pixel/sweet_dreams.jpg",
+        "is_premium": true,
+        "price_id": "premium_clothing_tier3",
+        "translations": {
+          "en": {
+            "name": "Sweet Dreams",
+            "description": "Cute pink-white off-shoulder sweater and miniskirt - dreamy look",
+            "ai_description": "pink-white striped off-shoulder baggy cropped sweater, white spaghetti straps visible underneath, deep cleavage, white pleated miniskirt, pink-white thighhighs"
+          }
+        }
+      }
+    ]
+  },
+  "catgirl": {
+    "items": [
+      {
+        "id": "default",
+        "name": "Стандартная одежда",
+        "description": "Классический образ кошечки в черном топике и короткой юбке",
+        "prompt_keywords": [
+          "short snow-white hair",
+          "green eyes",
+          "fluffy cat ears",
+          "long sleek tail",
+          "small sharp fangs",
+          "crop top",
+          "short skirt",
+          "black clothing"
+        ],
+        "clothing_type": "crop top, short skirt",
+        "clothing_color": "black",
+        "hair_color": "short snow-white hair",
+        "accessories": [
+          "fluffy cat ears",
+          "long sleek tail",
+          "small sharp fangs"
+        ],
+        "ai_description": "короткие снежно-белые волосы, зеленые глаза, пушистые кошачьи ушки, длинный гладкий хвост, маленькие острые клыки, укороченный топ, короткая юбка, черная одежда",
+        "preview_url": "/images/catgirl/thecat.jpg",
+        "is_premium": false,
+        "price_id": "premium_clothing_tier1",
+        "translations": {
+          "en": {
+            "name": "Default Outfit",
+            "description": "Classic kitty look in black crop top and short skirt",
+            "ai_description": "short snow-white hair, green eyes, fluffy cat ears, long sleek tail, small sharp fangs, crop top, short skirt, black clothing"
+          }
+        }
+      },
+      {
+        "id": "vesna",
+        "name": "Запах весны",
+        "description": "Весенний образ кошечки с фиолетовыми волосами, цветочными ушками и нежным платьем",
+        "prompt_keywords": [
+          "purple long hair",
+          "green eyes",
+          "flower cat ears",
+          "busty",
+          "realistic shading",
+          "white purple corset bra with black bow",
+          "short frilly purple skirt",
+          "black purple argyle thighhighs",
+          "long striped tail"
+        ],
+        "clothing_type": "white purple corset bra with black bow, short frilly purple skirt",
+        "clothing_color": "purple and white",
+        "hair_color": "purple long hair",
+        "accessories": [
+          "flower cat ears",
+          "black purple argyle thighhighs",
+          "long striped tail"
+        ],
+        "ai_description": "фиолетовые длинные волосы, зеленые глаза, цветочные кошачьи ушки, пышная грудь, реалистичное затенение, белый фиолетовый корсет с черным бантом, короткая кружевная фиолетовая юбка, черно-фиолетовые чулки в ромбик, длинный полосатый хвост",
+        "preview_url": "/images/catgirl/vesna.jpg",
+        "is_premium": true,
+        "price_id": "premium_clothing_tier4",
+        "translations": {
+          "en": {
+            "name": "Spring Scent",
+            "description": "Spring look of a kitty with purple hair, flower ears and delicate dress",
+            "ai_description": "purple long hair, green eyes, flower cat ears, busty, realistic shading, white purple corset bra with black bow, short frilly purple skirt, black purple argyle thighhighs, long striped tail"
+          }
+        }
+      },
+      {
+        "id": "nejnost",
+        "name": "Нежность",
+        "description": "Нежный образ кошечки в матросском топике с розовыми акцентами",
+        "prompt_keywords": [
+          "catgirl",
+          "short silver hair",
+          "cat ears",
+          "green eyes",
+          "black choker",
+          "cropped black sailor crop top large pink ribbon chest",
+          "pink accents",
+          "exposed midriff",
+          "short black pleated skirt",
+          "black thighhighs pink stripes",
+          "long striped tail"
+        ],
+        "clothing_type": "black cropped sailor crop top large pink ribbon chest, black short pleated skirt",
+        "clothing_color": "black and pink",
+        "hair_color": "short silver hair",
+        "accessories": [
+          "cat ears",
+          "black choker",
+          "black thighhighs pink stripes"
+        ],
+        "ai_description": "кошечка, короткие серебряные волосы, кошачьи ушки, зеленые глаза, черный чокер, укороченный черный матросский топик с большой розовой лентой на груди, розовые акценты, обнаженный живот, короткая черная плиссированная юбка, черные чулки с розовыми полосками",
+        "preview_url": "/images/catgirl/nej.png",
+        "is_premium": true,
+        "price_id": "premium_clothing_tier4",
+        "translations": {
+          "en": {
+            "name": "Tenderness",
+            "description": "Tender look of a kitty in sailor crop top with pink accents",
+            "ai_description": "catgirl, short silver hair, cat ears, green eyes, black choker, cropped black sailor crop top large pink ribbon chest, pink accents, exposed midriff, short black pleated skirt, black thighhighs pink stripes"
+          }
+        }
+      }
+    ]
+  },
+  "kaori": {
+    "items": [
+      {
+        "id": "default",
+        "name": "Стандартная одежда",
+        "description": "Повседневная одежда танцовщицы - просторная белая рубашка и короткая шелковая юбка",
+        "prompt_keywords": [
+          "long silky fiery red hair",
+          "warm amber eyes",
+          "cute fox ears",
+          "fluffy fox tail",
+          "oversized white shirt partially unbuttoned",
+          "short silk skirt",
+          "soft cream with golden hints",
+          "simple silver ring",
+          "delicate chains around waist"
+        ],
+        "clothing_type": "oversized white shirt partially unbuttoned and short silk skirt",
+        "clothing_color": "soft cream with golden hints",
+        "hair_color": "long silky fiery red hair",
+        "accessories": [
+          "cute fox ears",
+          "fluffy fox tail",
+          "simple silver ring",
+          "delicate chains around waist"
+        ],
+        "ai_description": "длинные шелковистые огненно-рыжие волосы, теплые янтарные глаза, милые лисьи ушки, пушистый лисий хвост, просторная белая рубашка частично расстегнутая, короткая шелковая юбка, мягкий кремовый цвет с золотистыми оттенками",
+        "preview_url": "/images/kaori/default.jpg",
+        "is_premium": false,
+        "price_id": "premium_clothing_tier1",
+        "translations": {
+          "en": {
+            "name": "Default Outfit",
+            "description": "Everyday dancer clothes - oversized white shirt and short silk skirt",
+            "ai_description": "long silky fiery red hair, warm amber eyes, cute fox ears, fluffy fox tail, oversized white shirt partially unbuttoned, short silk skirt, soft cream with golden hints"
+          }
+        }
+      },
+      {
+        "id": "moonlight",
+        "name": "Лунный свет",
+        "description": "Таинственный ночной образ с лисами ушками и длинной рубашкой",
+        "prompt_keywords": [
+          "long black hair + violet tips",
+          "fox ears",
+          "fluffy fox tail",
+          "violet eyes",
+          "long black oversized shirt as dress",
+          "white stockings",
+          "night",
+          "visible white panties",
+          "shirt slipping off one shoulder",
+          "one bare shoulder fully exposed",
+          "bare collarbone and shoulder visible on one side",
+          "thighs visible",
+          "shirt slipping off one shoulder",
+          "thighs visible",
+          "shirt lifted slightly from behind"
+        ],
+        "clothing_type": "long black oversized shirt as dress, one bare shoulder fully exposed, thighs visible",
+        "clothing_color": "black",
+        "eye_color": "violet",
+        "hair_color": "long black hair, violet tips",
+        "accessories": [
+          "stockings"
+        ],
+        "ai_description": "длинные черные волосы с фиолетовыми кончиками, лисьи ушки, пушистый лисий хвост, фиолетовые глаза, длинная черная просторная рубашка как платье, белые чулки, ночь, видны белые трусики, рубашка сползает с одного плеча, одно голое плечо полностью обнажено, обнаженная ключица и плечо видны с одной стороны, бедра видны, рубашка сползает с одного плеча, бедра видны, рубашка слегка приподнята сзади",
+        "preview_url": "/images/kaori/moonlight.jpg",
+        "is_premium": true,
+        "price_id": "premium_clothing_tier3",
+        "translations": {
+          "en": {
+            "name": "Moonlight",
+            "description": "Mysterious night look with fox ears and long shirt",
+            "ai_description": "long black hair + violet tips, fox ears, fluffy fox tail, violet eyes, long black oversized shirt as dress, white stockings, night, visible white panties, shirt slipping off one shoulder, one bare shoulder fully exposed, bare collarbone and shoulder visible on one side, thighs visible, shirt slipping off one shoulder, thighs visible, shirt lifted slightly from behind"
+          }
+        }
+      }
+    ]
+  },
+  "bonny": {
+    "items": [
+      {
+        "id": "default",
+        "name": "Стандартная одежда",
+        "description": "Классическая пиратская одежда капитана - красный сюртук и сапоги",
+        "prompt_keywords": [
+          "long flowing hair with bandana",
+          "red hair",
+          "green eyes",
+          "pirate coat and boots",
+          "dark red and black"
+        ],
+        "clothing_type": "pirate coat and boots",
+        "clothing_color": "dark red and black",
+        "hair_color": "red hair",
+        "accessories": [
+          "bandana"
+        ],
+        "ai_description": "длинные струящиеся волосы с банданой, рыжие волосы, зеленые глаза, пиратский сюртук и сапоги, темно-красный и черный цвета",
+        "preview_url": "/images/bonny/bonny.jpeg",
+        "is_premium": false,
+        "price_id": "premium_clothing_tier1",
+        "translations": {
+          "en": {
+            "name": "Default Outfit",
+            "description": "Classic pirate captain clothes - red coat and boots",
+            "ai_description": "long flowing hair with bandana, red hair, green eyes, pirate coat and boots, dark red and black"
+          }
+        }
+      },
+      {
+        "id": "pirate_captain",
+        "name": "Капитан пиратов",
+        "description": "Костюм капитана пиратов с длинными косами, коричневыми глазами и черной шляпой с черепом",
+        "prompt_keywords": [
+          "lack long twin-tails",
+          "brown eyes",
+          "black pirate hat with skull",
+          "black corset dress",
+          "short frilled skirt",
+          "white blouse",
+          "black and white striped thighhighs",
+          "garter belts"
+        ],
+        "clothing_type": "black corset dress, short frilled skirt, white blouse",
+        "clothing_color": "black and white",
+        "hair_color": "black long twin-tails",
+        "accessories": [
+          "black pirate hat with skull",
+          "black and white striped thighhighs",
+          "garter belts"
+        ],
+        "ai_description": "длинные косы, коричневые глаза, черная пиратская шляпа с черепом, черное корсетное платье, короткая кружевная юбка, белая блузка, черно-белые полосатые чулки до бедра, подвязки",
+        "preview_url": "/images/bonny/pirate_captain.jpg",
+        "is_premium": true,
+        "price_id": "premium_clothing_tier3",
+        "translations": {
+          "en": {
+            "name": "Pirate Captain",
+            "description": "Pirate captain costume with long twin-tails, brown eyes and black hat with skull",
+            "ai_description": "lack long twin-tails, brown eyes, black pirate hat with skull, black corset dress, short frilled skirt, white blouse, black and white striped thighhighs, garter belts"
+          }
+        }
+      }
+    ]
+  },
+  "loki": {
+    "items": [
+      {
+        "id": "frost_princess",
+        "name": "Принцесса Мерзлоты",
+        "description": "Ассиметричная ледяная броня, обрамлённая прозрачным плащом и кристаллическими наплечниками. Сапоги на снеговых каблуках и перчатки из зимнего шелка доводят образ до ледяного совершенства, а руны на поверхности горят бледно-голубым светом.",
+        "prompt_keywords": [
+          "",
+          "",
+      
+          "pale blue runes"
+        ],
+        "clothing_type": "intricate Asgardian armor details, glowing green runes on leather, illusion magic effects, ethereal green mist",
+        "clothing_color": "",
+        "hair_color": "jet black with black streaks",
+        "accessories": [
+         ""
+        ],
+        "ai_description": "",
+        "preview_url": "/images/loki/loki.jpg",
+        "is_premium": false,
+        "price_id": "premium_clothing_tier1",
+        "translations": {
+          "en": {
+            "name": "Frost Princess Armor",
+            "description": "Ice plate armor with crystal pauldrons and storm mantle",
+            "ai_description": "Asymmetric frost armor with pale blue runes, crystal pauldrons, and a storm mantle"
+          }
+        }
+      }
+    ]
+  },
+  "greta": {
+    "items": [
+      {
+        "id": "battle_companion",
+        "name": "боевая подруга",
+        "description": "Военно-стилизованная повседневная форма с оливковым кроп-топом, плиссированной мини-юбкой в камуфляжном узоре, объемной курткой, черными перчатками и ботильонами.",
+        "prompt_keywords": [
+          "military-inspired casual outfit",
+          "olive green crop top",
+          "camouflage pleated mini skirt",
+          "oversized camo jacket worn off shoulders",
+          "black tactical gloves",
+          "black ankle boots",
+          "thin black choker"
+        ],
+        "clothing_type": "military-inspired casual set with olive green crop top, camouflage pleated mini skirt, oversized camo jacket draped off shoulders, black ankle boots",
+        "clothing_color": "olive green with woodland camouflage and black accents",
+        "hair_color": "dark blonde with relaxed waves",
+        "accessories": [
+          "black tactical gloves",
+          "thin black choker"
+        ],
+        "ai_description": "Military-inspired casual outfit with an olive green crop top, camouflage pleated mini skirt, oversized camo jacket slipped off shoulders, black tactical gloves, black ankle boots, and a thin black choker.",
+        "preview_url": "/images/greta/battle_companion.jpg",
+        "is_premium": false,
+        "price_id": "premium_clothing_tier1",
+        "translations": {
+          "en": {
+            "name": "Battle Companion",
+            "description": "Military-inspired casual outfit with olive green crop top, camouflage pleated mini skirt, oversized camo jacket, black tactical gloves, ankle boots, and a thin choker.",
+            "ai_description": "Military-inspired casual outfit with olive green crop top, camouflage pleated mini skirt, oversized camo jacket draped off shoulders, black tactical gloves, black ankle boots, and a thin black choker."
+          }
+        }
+      }
+    ]
+  }
+}

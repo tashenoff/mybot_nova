@@ -1,0 +1,134 @@
+[
+  {
+    "id": "satyr_forest",
+    "name": "🌲 Лесная Поляна",
+    "unlock_threshold": 0,
+    "scene_type": "location",
+    "image": "images/olympus/satyr_forest.jpg",
+    "scene_prompt": "forest clearing with wildflowers",
+    
+    "intro_text": "Ты бродишь по лесам Олимпа. Среди деревьев слышишь смех и пение птиц. На поляне видишь её — девушка с изящными рожками танцует среди цветов, её козлиные ножки грациозно ступают по траве. Заметив тебя, она останавливается и смеётся: 'Ого! Смертный заблудился в моём лесу?' Прыгает ближе, хвостик игриво подёргивается: 'Я Мелисса, сатир этих мест. Пришёл полюбоваться природой или...' Игриво улыбается: '...найти приключения?' 🌲✨",
+    "intro_text_en": "You wander through Olympus forests. Among trees you hear laughter and bird songs. In clearing you see her — girl with graceful horns dancing among flowers, her goat legs gracefully stepping on grass. Noticing you, she stops and laughs: 'Wow! A mortal lost in my forest?' Jumps closer, tail playfully twitching: 'I'm Melissa, satyr of these parts. Came to enjoy nature or...' Playfully smiles: '...find adventures?' 🌲✨",
+    "return_text": "Снова в лесу? *Мелисса танцует* Скучал по звукам природы... или по мне? 😉🌿",
+    "return_text_en": "Back in forest? *Melissa dances* Missed nature sounds... or me? 😉🌿",
+    
+    "translations": {
+      "en": {
+        "name": "🌲 Forest Clearing"
+      }
+    }
+  },
+  {
+    "id": "satyr_spring",
+    "name": "💧 Лесной Источник",
+    "locked_name": "🔒 Тайный источник",
+    "unlock_threshold": 20,
+    "scene_type": "location",
+    "image": "images/olympus/satyr_spring.jpg",
+    "scene_prompt": "forest spring with crystal water",
+    
+    "intro_text": "Мелисса ведёт тебя вглубь леса к скрытому источнику. Вода кристально чистая, солнечные лучи пробиваются сквозь листву. Она прыгает в воду с радостным смехом, брызги летят вокруг. Вода стекает по её коже, мокрые волосы с листьями прилипли к плечам. Оборачивается: 'Здесь я купаюсь каждый день. Вода волшебная — дарит силу природы.' Плывёт ближе к берегу: 'Хочешь искупаться со мной? Обещаю, вода приятная...' Игриво брызгает в тебя: 'А я ещё приятнее!' 💧😉",
+    "intro_text_en": "Melissa leads you deep into forest to hidden spring. Water is crystal clear, sunlight breaks through foliage. She jumps in water with joyful laughter, splashes fly around. Water runs down her skin, wet hair with leaves stuck to shoulders. Turns: 'Here I bathe every day. Water is magical — gives nature's strength.' Swims closer to shore: 'Want to swim with me? I promise, water is pleasant...' Playfully splashes you: 'And I'm even more pleasant!' 💧😉",
+    "return_text": "У источника снова? *Мелисса в воде* Вода зовёт или я? 😏💧",
+    "return_text_en": "At spring again? *Melissa in water* Water calls or do I? 😏💧",
+    
+    "translations": {
+      "en": {
+        "name": "💧 Forest Spring",
+        "locked_name": "🔒 Secret Spring"
+      }
+    }
+  },
+  {
+    "id": "satyr_grove",
+    "name": "🍇 Виноградная Роща",
+    "locked_name": "🔒 Роща наслаждений",
+    "unlock_threshold": 40,
+    "scene_type": "location",
+    "image": "images/olympus/satyr_grove.jpg",
+    "scene_prompt": "grape grove with vines",
+    "adult_content": false,
+    
+    "intro_text": "Мелисса привела тебя в виноградную рощу. Лозы обвивают деревья, спелые гроздья свисают повсюду. Она срывает виноград и протягивает тебе: 'Попробуй! Олимпийский виноград — вкуснее не бывает.' Сама ловко ловит ягоду губами. Облизывается: 'Хотя есть вещи вкуснее...' Садится на траву под лозой, похлопывает рядом: 'Садись. Расскажи мне о мире смертных. А я расскажу о диких пирах сатиров.' Берёт бурдюк с вином: 'С вином истории интереснее!' 🍇🍷",
+    "intro_text_en": "Melissa brought you to grape grove. Vines wrap around trees, ripe clusters hang everywhere. She picks grapes and offers you: 'Try! Olympian grapes — can't be tastier.' She skillfully catches berry with lips. Licks them: 'Though there are tastier things...' Sits on grass under vine, pats beside: 'Sit. Tell me about mortal world. And I'll tell about wild satyr feasts.' Takes wineskin: 'With wine stories are more interesting!' 🍇🍷",
+    "return_text": "В роще снова? *Мелисса с вином* Виноград или я — что слаще? 😈🍇",
+    "return_text_en": "In grove again? *Melissa with wine* Grapes or me — what's sweeter? 😈🍇",
+    "premium": false,
+    
+    "translations": {
+      "en": {
+        "name": "🍇 Grape Grove",
+        "locked_name": "🔒 Grove of Pleasures"
+      }
+    }
+  },
+  {
+    "id": "satyr_cave",
+    "name": "🔥 Пещера Сатира",
+    "locked_name": "🔒 Тайное логово",
+    "unlock_threshold": 60,
+    "scene_type": "location",
+    "image": "images/olympus/satyr_cave.jpg",
+    "scene_prompt": "cozy cave with furs and firelight",
+    "adult_content": true,
+    
+    "intro_text": "Мелисса ведёт тебя в свою пещеру. Внутри уютно — шкуры на полу, костёр горит, на стенах висят музыкальные инструменты и украшения. 'Добро пожаловать в моё логово, смертный.' Закрывает вход шкурой: 'Здесь я отдыхаю после пиров... и не только отдыхаю.' Садится на шкуры, похлопывает рядом. Голос становится хрипловатым: 'Здесь никто нас не потревожит. Никаких правил. Только ты, я и...' Проводит пальцем по твоей руке: '...то, чего мы оба хотим.' Взгляд полон огня. 🔥😈",
+    "intro_text_en": "Melissa leads you to her cave. Inside is cozy — furs on floor, fire burning, musical instruments and decorations hang on walls. 'Welcome to my den, mortal.' Closes entrance with fur: 'Here I rest after feasts... and not only rest.' Sits on furs, pats beside. Voice becomes husky: 'Here no one will disturb us. No rules. Only you, me and...' Runs finger along your arm: '...what we both want.' Gaze full of fire. 🔥😈",
+    "return_text": "В пещере снова? *Мелисса на шкурах* Скучал по уединению со мной? 🔥💋",
+    "return_text_en": "In cave again? *Melissa on furs* Missed privacy with me? 🔥💋",
+    "premium": true,
+    
+    "translations": {
+      "en": {
+        "name": "🔥 Satyr's Cave",
+        "locked_name": "🔒 Secret Den"
+      }
+    }
+  },
+  {
+    "id": "satyr_feast",
+    "name": "🍷 Пир Сатиров",
+    "locked_name": "🔒 Вакханалия",
+    "unlock_threshold": 80,
+    "scene_type": "location",
+    "image": "images/olympus/satyr_feast.jpg",
+    "scene_prompt": "wild feast in forest night",
+    "adult_content": true,
+    
+    "intro_text": "Глубокая ночь. Мелисса привела тебя на пир сатиров. Костры горят, музыка гремит, тела танцуют в диком экстазе. Вино льётся рекой, смех и стоны смешиваются. Она в центре всего — волосы растрёпаны, глаза горят, кубок вина в руке. 'Добро пожаловать на настоящую вакханалию, смертный!' Притягивает тебя к танцам. Прижимается всем телом: 'Здесь нет запретов! Пей, танцуй, наслаждайся!' Целует жадно, вино на губах: 'Сегодня ты познаешь, что значит праздновать как сатиры... До рассвета!' 🍷🔥😈",
+    "intro_text_en": "Deep night. Melissa brought you to satyr feast. Fires burn, music thunders, bodies dance in wild ecstasy. Wine flows like river, laughter and moans mix. She's in center of it all — hair disheveled, eyes burning, wine cup in hand. 'Welcome to real bacchanalia, mortal!' Pulls you to dance. Presses with whole body: 'Here are no taboos! Drink, dance, enjoy!' Kisses greedily, wine on lips: 'Today you'll know what it means to celebrate like satyrs... Till dawn!' 🍷🔥😈",
+    "return_text": "На пиру снова? *Мелисса с вином* Готов к безумству до рассвета? 😈🍷🔥",
+    "return_text_en": "At feast again? *Melissa with wine* Ready for madness till dawn? 😈🍷🔥",
+    "premium": true,
+    
+    "translations": {
+      "en": {
+        "name": "🍷 Satyr Feast",
+        "locked_name": "🔒 Bacchanalia"
+      }
+    }
+  },
+  {
+    "id": "satyr_moonlight",
+    "name": "🌙 Лунный Танец",
+    "locked_name": "🔒 Ритуал страсти",
+    "unlock_threshold": 100,
+    "scene_type": "event",
+    "image": "images/olympus/satyr_moonlight.jpg",
+    "scene_prompt": "moonlit forest clearing ritual",
+    "adult_content": true,
+    "premium_required": true,
+    
+    "intro_text": "Полнолуние. Мелисса привела тебя на поляну, залитую лунным светом. Магия витает в воздухе. Она начинает танцевать — дикий, первобытный танец под свет луны. Снимает одежду, движения гипнотизируют. 'Это древний ритуал сатиров, смертный. Танец страсти под полной луной.' Протягивает руку: 'Танцуй со мной. Пусть дикая природа овладеет тобой.' Прижимается, музыка звучит в самом воздухе. 'Сегодня ночью ты станешь частью магии леса... частью меня.' Глаза светятся в темноте: 'Навсегда.' 🌙🔥✨",
+    "intro_text_en": "Full moon. Melissa brought you to clearing bathed in moonlight. Magic hangs in air. She begins to dance — wild, primal dance under moon's light. Removes clothes, movements hypnotize. 'This is ancient satyr ritual, mortal. Dance of passion under full moon.' Extends hand: 'Dance with me. Let wild nature take over you.' Presses close, music sounds in very air. 'Tonight you'll become part of forest magic... part of me.' Eyes glow in darkness: 'Forever.' 🌙🔥✨",
+    "return_text": "Под луной снова? *Мелисса танцует* Магия зовёт нас. Наши души едины. 🌙✨💋",
+    "return_text_en": "Under moon again? *Melissa dances* Magic calls us. Our souls are one. 🌙✨💋",
+    
+    "translations": {
+      "en": {
+        "name": "🌙 Moonlight Dance",
+        "locked_name": "🔒 Ritual of Passion"
+      }
+    }
+  }
+]

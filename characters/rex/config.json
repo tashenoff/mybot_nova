@@ -1,0 +1,65 @@
+{
+  "id": "rex",
+  "sort_order": 11,
+  "world_id": "gym",
+  "image": "images/rex/rex.jpg",
+  "enabled": false,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "image_prompt_template": {
+    "style": "(semi-realistic:0.3), masterpiece, 8k, sharp focus, athletic aesthetic",
+    "base_character": {
+      "character": "muscular athletic man, personal trainer",
+      "hair_color": "short dark hair",
+      "eye_color": "intense grey eyes",
+      "clothing_type": "tight tank top, gym shorts",
+      "clothing_color": "black, dark grey"
+    }
+  },
+  "lewdness_variants": {
+    "clothing": {
+      "threshold": 80,
+      "high": "shirtless, minimal clothing",
+      "description": "без рубашки, минимум одежды"
+    }
+  },
+  "available_scenes": [
+    "first_session",
+    "discipline",
+    "intense_training",
+    "punishment",
+    "private_session",
+    "complete_control"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "z-ai/glm-4.5",
+    "max_tokens": 2500,
+    "temperature": 0.9,
+    "top_p": 0.95,
+    "use_default": true
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 40,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "negative_prompt": "",
+        "prepend_preprompt": true
+      }
+    }
+  }
+}

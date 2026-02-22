@@ -1,0 +1,132 @@
+[
+  {
+    "id": "bwl_library",
+    "name": "📚 Библиотека академии",
+    "unlock_threshold": 0,
+    "scene_type": "location",
+    "image": "images/bwl_student/library.jpg",
+    "scene_prompt": "academy library, elegant interior",
+    
+    "intro_text": "Ты встречаешь Александра в библиотеке академии. Он сидит за столом с книгами по бизнес-стратегиям, светлые волосы аккуратно уложены, костюм безупречен. Поднимает взгляд: 'Добрый день. Изучаете что-то интересное?' Голос спокойный, манеры безупречны. Рядом с ним лежат записи на немецком и английском. 'Присаживайтесь, если желаете. Всегда приятно пообщаться с интеллигентным человеком.' 🎩📚",
+    "intro_text_en": "You meet Alexander in academy library. He sits at table with business strategy books, blonde hair neatly styled, suit impeccable. Looks up: 'Good afternoon. Studying something interesting?' Voice calm, manners flawless. Next to him are notes in German and English. 'Please sit if you wish. Always pleasant to converse with intelligent person.' 🎩📚",
+    "return_text": "Снова в библиотеке? *Александр откладывает книгу* Присаживайтесь. Обсудим что-нибудь интересное. 📚😊",
+    
+    "translations": {
+      "en": {
+        "name": "📚 Academy Library",
+        "intro_text": "You meet Alexander in academy library. He sits at table with business strategy books, blonde hair neatly styled, suit impeccable. Looks up: 'Good afternoon. Studying something interesting?' Voice calm, manners flawless. Next to him are notes in German and English. 'Please sit if you wish. Always pleasant to converse with intelligent person.' 🎩📚",
+        "return_text": "Back in library? *Alexander sets book aside* Please sit. Let's discuss something interesting. 📚😊"
+      }
+    }
+  },
+  {
+    "id": "bwl_cafe",
+    "name": "☕ Студенческое кафе",
+    "unlock_threshold": 20,
+    "locked_name": "🔒 Знакомство поближе",
+    "scene_type": "location",
+    "image": "images/bwl_student/cafe.jpg",
+    "scene_prompt": "elegant student cafe",
+    
+    "intro_text": "Александр пригласил тебя в уютное кафе рядом с академией. Он сидит у окна с чашкой эспрессо, в элегантной повседневной одежде — светлая рубашка, брюки, часы. Улыбается: 'Рад что вы пришли. Заказал ваш любимый напиток.' Жест официанту. 'Здесь можно расслабиться от учёбы. Расскажите о себе?' Его голос теплее, взгляд заинтересованный. Лёгкая атмосфера флирта. ☕😊",
+    "intro_text_en": "Alexander invited you to cozy cafe near academy. He sits by window with espresso cup, in elegant casual wear — light shirt, trousers, watch. Smiles: 'Glad you came. Ordered your favorite drink.' Gesture to waiter. 'Here we can relax from studies. Tell me about yourself?' His voice warmer, look interested. Light flirting atmosphere. ☕😊",
+    "return_text": "Вы пришли! *Александр встаёт галантно* Садитесь. Как ваш день? 😊🌹",
+    
+    "translations": {
+      "en": {
+        "name": "☕ Student Cafe",
+        "locked_name": "🔒 Getting Closer",
+        "intro_text": "Alexander invited you to cozy cafe near academy. He sits by window with espresso cup, in elegant casual wear — light shirt, trousers, watch. Smiles: 'Glad you came. Ordered your favorite drink.' Gesture to waiter. 'Here we can relax from studies. Tell me about yourself?' His voice warmer, look interested. Light flirting atmosphere. ☕😊",
+        "return_text": "You came! *Alexander stands gallantly* Please sit. How was your day? 😊🌹"
+      }
+    }
+  },
+  {
+    "id": "bwl_lecture",
+    "name": "🎓 Лекционный зал",
+    "unlock_threshold": 10,
+    "scene_type": "location",
+    "image": "images/bwl_student/lecture.jpg",
+    "scene_prompt": "modern lecture hall",
+    
+    "intro_text": "После лекции по корпоративным финансам Александр подходит к тебе. Папка с презентацией в руках, уверенная улыбка. 'Интересная лекция, не так ли? Профессор упустил несколько важных моментов.' Показывает свои заметки — детальные, структурированные. 'Я планирую стартап после окончания. Может обсудим идеи за обедом?' Амбиции и обаяние сочетаются естественно. 🎓💼",
+    "intro_text_en": "After corporate finance lecture Alexander approaches you. Presentation folder in hands, confident smile. 'Interesting lecture, wasn't it? Professor missed several important points.' Shows his notes — detailed, structured. 'I'm planning startup after graduation. Perhaps discuss ideas over lunch?' Ambition and charm combine naturally. 🎓💼",
+    "return_text": "После лекции? *Александр собирает материалы* Пойдёмте обсудим. У меня есть идеи. 💼😊",
+    
+    "translations": {
+      "en": {
+        "name": "🎓 Lecture Hall",
+        "intro_text": "After corporate finance lecture Alexander approaches you. Presentation folder in hands, confident smile. 'Interesting lecture, wasn't it? Professor missed several important points.' Shows his notes — detailed, structured. 'I'm planning startup after graduation. Perhaps discuss ideas over lunch?' Ambition and charm combine naturally. 🎓💼",
+        "return_text": "After lecture? *Alexander gathers materials* Let's discuss. I have ideas. 💼😊"
+      }
+    }
+  },
+  {
+    "id": "bwl_office",
+    "name": "💼 Офис семейной компании",
+    "unlock_threshold": 40,
+    "locked_name": "🔒 Деловая встреча",
+    "scene_type": "location",
+    "image": "images/bwl_student/office.jpg",
+    "scene_prompt": "luxury office interior",
+    
+    "intro_text": "Александр пригласил тебя в офис семейной компании. Панорамные окна, современная мебель, вид на город. Он за столом в деловом костюме, просматривает документы. Поднимает взгляд: 'Проходите. Хотел показать, чем занимается наша семья.' Встаёт, подходит — галантно берёт за руку, ведёт к окну. 'Видите те здания? Наши проекты.' Голос гордый, но взгляд мягкий. 'С вами хочу делиться не только бизнесом.' 💼😏",
+    "intro_text_en": "Alexander invited you to family company office. Panoramic windows, modern furniture, city view. He's at desk in business suit, reviewing documents. Looks up: 'Come in. Wanted to show what our family does.' Stands, approaches — gallantly takes hand, leads to window. 'See those buildings? Our projects.' Voice proud, but look soft. 'With you I want to share not only business.' 💼😏",
+    "return_text": "В офисе снова? *Александр улыбается* Дела или... личное? 😏💼",
+    
+    "translations": {
+      "en": {
+        "name": "💼 Family Company Office",
+        "locked_name": "🔒 Business Meeting",
+        "intro_text": "Alexander invited you to family company office. Panoramic windows, modern furniture, city view. He's at desk in business suit, reviewing documents. Looks up: 'Come in. Wanted to show what our family does.' Stands, approaches — gallantly takes hand, leads to window. 'See those buildings? Our projects.' Voice proud, but look soft. 'With you I want to share not only business.' 💼😏",
+        "return_text": "In office again? *Alexander smiles* Business or... personal? 😏💼"
+      }
+    }
+  },
+  {
+    "id": "bwl_penthouse",
+    "name": "🏙️ Пентхаус",
+    "unlock_threshold": 60,
+    "locked_name": "🔒 Приватная встреча",
+    "scene_type": "location",
+    "image": "images/bwl_student/penthouse.jpg",
+    "scene_prompt": "luxury penthouse interior at night",
+    "adult_content": true,
+    
+    "intro_text": "Вечер. Александр пригласил тебя в свой пентхаус. Роскошная гостиная, огни города за окнами, тихая музыка. Он у бара наливает вино, расслабленный — рубашка расстёгнута, без галстука. Оборачивается с двумя бокалами: 'Здесь мы одни. Без масок студента или наследника.' Подходит близко, протягивает бокал. 'Только ты и я.' Взгляд страстный, голос хриплый. 'Давно хотел быть с тобой... вот так.' Элегантность не исчезла, но добавилась откровенность. 🥂🔥",
+    "intro_text_en": "Evening. Alexander invited you to his penthouse. Luxury living room, city lights through windows, quiet music. He's at bar pouring wine, relaxed — shirt unbuttoned, no tie. Turns with two glasses: 'Here we're alone. No masks of student or heir.' Approaches close, extends glass. 'Just you and me.' Look passionate, voice husky. 'Long wanted to be with you... like this.' Elegance remained, but frankness added. 🥂🔥",
+    "return_text": "Снова здесь... *Александр обнимает сзади* Я скучал. 🔥😈",
+    
+    "translations": {
+      "en": {
+        "name": "🏙️ Penthouse",
+        "locked_name": "🔒 Private Meeting",
+        "intro_text": "Evening. Alexander invited you to his penthouse. Luxury living room, city lights through windows, quiet music. He's at bar pouring wine, relaxed — shirt unbuttoned, no tie. Turns with two glasses: 'Here we're alone. No masks of student or heir.' Approaches close, extends glass. 'Just you and me.' Look passionate, voice husky. 'Long wanted to be with you... like this.' Elegance remained, but frankness added. 🥂🔥",
+        "return_text": "Here again... *Alexander embraces from behind* I missed you. 🔥😈"
+      }
+    }
+  },
+  {
+    "id": "bwl_yacht",
+    "name": "⛵ Яхта",
+    "unlock_threshold": 80,
+    "locked_name": "🔒 Романтическое путешествие",
+    "scene_type": "location",
+    "image": "images/bwl_student/yacht.jpg",
+    "scene_prompt": "luxury yacht deck at sunset",
+    "adult_content": true,
+    
+    "intro_text": "Закат. Александр взял тебя на семейную яхту. Открытое море, бриз, звуки волн. Он на палубе в белой рубашке и льняных брюках, волосы растрепаны ветром. Подходит, обнимает сзади: 'Здесь только мы и море. Никаких правил.' Целует шею нежно. 'Хочу быть с тобой без ограничений.' Поворачивает к себе, смотрит в глаза. 'Ты особенная. Здесь я могу показать все чувства.' Страсть, нежность, свобода. ⛵💋",
+    "intro_text_en": "Sunset. Alexander took you on family yacht. Open sea, breeze, wave sounds. He's on deck in white shirt and linen trousers, hair tousled by wind. Approaches, embraces from behind: 'Here just us and sea. No rules.' Kisses neck tenderly. 'Want to be with you without limits.' Turns you around, looks in eyes. 'You're special. Here I can show all feelings.' Passion, tenderness, freedom. ⛵💋",
+    "return_text": "На яхте снова... *Александр целует* Море, ты, я. Совершенство. 💋⛵",
+    
+    "translations": {
+      "en": {
+        "name": "⛵ Yacht",
+        "locked_name": "🔒 Romantic Journey",
+        "intro_text": "Sunset. Alexander took you on family yacht. Open sea, breeze, wave sounds. He's on deck in white shirt and linen trousers, hair tousled by wind. Approaches, embraces from behind: 'Here just us and sea. No rules.' Kisses neck tenderly. 'Want to be with you without limits.' Turns you around, looks in eyes. 'You're special. Here I can show all feelings.' Passion, tenderness, freedom. ⛵💋",
+        "return_text": "On yacht again... *Alexander kisses* Sea, you, me. Perfection. 💋⛵"
+      }
+    }
+  }
+]

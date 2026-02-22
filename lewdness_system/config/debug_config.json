@@ -1,0 +1,38 @@
+{
+  "enabled": false,
+  "detailed_mode": false,
+  "log_to_file": false,
+  "max_session_entries": 50,
+  "retain_days": 7,
+  "console_output": {
+    "show_minor_changes": false,
+    "minimum_delta_to_show": 1.0,
+    "show_analyzer_breakdown": true,
+    "use_emojis": true
+  },
+  "file_output": {
+    "directory": "debug_logs",
+    "filename_format": "lewdness_debug_{date}.json",
+    "max_file_size_mb": 10,
+    "auto_cleanup": true
+  },
+  "filters": {
+    "exclude_user_ids": [],
+    "include_only_character_ids": [],
+    "exclude_scene_ids": [],
+    "minimum_lewdness_level": 0
+  },
+  "alerts": {
+    "enabled": false,
+    "rapid_changes": {
+      "enabled": false,
+      "delta_threshold": 20,
+      "time_window_minutes": 5
+    },
+    "unusual_patterns": {
+      "enabled": false,
+      "check_oscillations": true,
+      "check_stuck_values": true
+    }
+  }
+}

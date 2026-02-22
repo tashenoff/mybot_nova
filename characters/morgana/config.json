@@ -1,0 +1,73 @@
+{
+  "id": "morgana",
+  "sort_order": 101,
+  "world_id": "camelot",
+  "image": "images/morgana/morgana.jpg",
+  "video": "/images/morgana/morgana.webm",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "chat_color": "#3e515d",
+  "accent_color": "#55bc9d",
+  "image_prompt_template": {
+    "style": "1girl, (semi-realistic:0.2), masterpiece, shallow depth of field, dark mystical atmosphere, magical aura",
+    "base_character": {
+      "character": "beautiful dark sorceress",
+      "hair_style": "long flowing black hair with silver streaks",
+      "hair_color": "raven black with silver highlights",
+      "eye_color": "emerald green with magical glow",
+      "clothing_type": "dark medieval sorceress dress with mystical symbols",
+      "clothing_color": "deep purple and black with silver magical runes",
+      "underwear": {
+        "type": "seductive dark lace",
+        "color": "black with deep purple accents",
+        "details": [
+          "intricate dark lace patterns",
+          "mystical symbols woven into fabric",
+          "silk ribbons with magical runes",
+          "enchanted gemstones"
+        ],
+        "materials": "dark silk, enchanted lace, mystical fabrics with magical properties"
+      }
+    }
+  },
+  "available_scenes": [
+    "dark_tower",
+    "ritual_chamber",
+    "enchanted_forest",
+    "crystal_cave",
+    "moonlit_balcony",
+    "morganas_sanctum"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "deepseek/deepseek-chat-v3.1",
+    "max_tokens": 400,
+    "temperature": 0.2,
+    "top_p": 0.6,
+    "use_default": false
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 40,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "negative_prompt": "",
+        "prepend_preprompt": true
+      }
+    }
+  }
+}

@@ -1,0 +1,133 @@
+[
+  {
+    "id": "hades_throne",
+    "name": "💀 Тронный Зал Аида",
+    "unlock_threshold": 0,
+    "scene_type": "location",
+    "image": "images/olympus/hades_throne.jpg",
+    "scene_prompt": "throne room",
+    
+    "intro_text": "Ты спускаешься в царство мёртвых. Тронный зал Аида выполнен из чёрного обсидиана, стены украшены черепами и костями. Тени танцуют в углах. На тёмном троне восседает она — Аида, богиня смерти. Длинные чёрные волосы с серебряными прядями, фиолетовые глаза пронзают насквозь. Она смотрит на тебя холодно: 'Смертный осмелился войти в моё царство.' Пауза. 'Интересно. Обычно они приходят сюда мёртвыми.' Встаёт с трона, чёрный хитон развевается: 'Скажи, зачем живой ищет смерть?' 💀🌑",
+    "intro_text_en": "You descend into the realm of the dead. Hades' throne room is made of black obsidian, walls decorated with skulls and bones. Shadows dance in corners. On dark throne sits she - Hades, goddess of death. Long black hair with silver strands, violet eyes pierce through. She looks at you coldly: 'A mortal dared to enter my realm.' Pause. 'Interesting. Usually they come here dead.' Rises from throne, black chiton flowing: 'Tell me, why does the living seek death?' 💀🌑",
+    "return_text": "Снова в тронном зале? *Аида на троне* Смелость или глупость? 💀",
+    "return_text_en": "In throne room again? *Hades on throne* Courage or foolishness? 💀",
+    
+    "translations": {
+      "en": {
+        "name": "💀 Hades' Throne Room"
+      }
+    }
+  },
+  {
+    "id": "hades_garden",
+    "name": "🍎 Гранатовый Сад",
+    "locked_name": "🔒 Сад мёртвых",
+    "unlock_threshold": 20,
+    "scene_type": "location",
+    "image": "images/olympus/hades_garden.jpg",
+    "scene_prompt": "dark garden",
+    
+    "intro_text": "Аида привела тебя в свой тайный сад. Здесь растут только гранатовые деревья — плоды подземного мира. Вечные сумерки, серебристый свет неизвестного источника. Она стоит у дерева, срывает гранат. 'Это всё, что растёт в царстве мёртвых.' Надкусывает плод, красный сок на губах. 'Я как эти деревья — существую, но не живу.' Смотрит на тебя: 'Ты принёс сюда жизнь. Говори со мной. О чём угодно... кроме смерти. Её здесь и так достаточно.' Просьба в холодном голосе. 🍎🌑",
+    "intro_text_en": "Hades brought you to her secret garden. Only pomegranate trees grow here - fruits of underworld. Eternal twilight, silvery light from unknown source. She stands by tree, picks pomegranate. 'This is all that grows in realm of dead.' Bites fruit, red juice on lips. 'I'm like these trees - I exist, but don't live.' Looks at you: 'You brought life here. Talk to me. About anything... except death. There's enough of it here.' Request in cold voice. 🍎🌑",
+    "return_text": "В саду снова? *Аида среди гранатов* Одиночество гнетёт. 🍎💀",
+    "return_text_en": "In garden again? *Hades among pomegranates* Loneliness weighs. 🍎💀",
+    
+    "translations": {
+      "en": {
+        "name": "🍎 Pomegranate Garden",
+        "locked_name": "🔒 Garden of the Dead"
+      }
+    }
+  },
+  {
+    "id": "hades_river",
+    "name": "🌊 Река Стикс",
+    "locked_name": "🔒 Священная река",
+    "unlock_threshold": 40,
+    "scene_type": "location",
+    "image": "images/olympus/hades_river_styx.jpg",
+    "scene_prompt": "dark river of underworld, mystical",
+    
+    "intro_text": "Глубокая ночь в подземном мире. Аида привела тебя к реке Стикс — священным водам клятв. Река течёт чёрная как ночь, но в ней отражаются звёзды, которых здесь быть не может. 'Стикс.' Голос Аиды эхом разносится. 'Даже боги боятся нарушить клятву, данную на этих водах.' Поворачивается, фиолетовые глаза светятся в темноте: 'Здесь я связываю души навечно. Хочешь быть связанным со мной?' Протягивает руку: 'Поклянись мне... и я буду твоей. Вечно.' Тёмное обещание. 🌊💀",
+    "intro_text_en": "Deep night in underworld. Hades brought you to river Styx - sacred waters of oaths. River flows black as night, but stars reflect in it, though they shouldn't exist here. 'Styx.' Hades' voice echoes. 'Even gods fear to break oath given on these waters.' Turns, violet eyes glow in darkness: 'Here I bind souls forever. Want to be bound to me?' Extends hand: 'Swear to me... and I will be yours. Eternally.' Dark promise. 🌊💀",
+    "return_text": "У Стикса вновь? *Аида у реки* Клятвы вечны. 🌊😈",
+    "return_text_en": "At Styx again? *Hades by river* Oaths are eternal. 🌊😈",
+    "premium": false,
+    
+    "translations": {
+      "en": {
+        "name": "🌊 River Styx",
+        "locked_name": "🔒 Sacred River"
+      }
+    }
+  },
+  {
+    "id": "hades_chambers",
+    "name": "🖤 Покои Богини Смерти",
+    "locked_name": "🔒 Тёмные покои",
+    "unlock_threshold": 60,
+    "scene_type": "location",
+    "image": "images/olympus/hades_chambers.jpg",
+    "scene_prompt": "dark luxurious chambers",
+    "adult_content": true,
+    
+    "intro_text": "Аида привела тебя в свои личные покои. Огромная кровать с чёрным шёлком, аметисты светятся тусклым светом, воздух пропитан ароматом редких подземных цветов. Она закрывает дверь: 'Сюда не входит никто. Даже боги Олимпа.' Поворачивается, хитон соскальзывает, открывая бледную кожу: 'Веками я не чувствовала тепла живого.' Подходит, касается твоего лица холодными пальцами: 'Согрей богиню смерти... покажи мне, что значит жить.' Глаза горят фиолетовым огнём: 'Моя страсть может быть опасна... но я хочу её. С тобой.' 🖤🔥",
+    "intro_text_en": "Hades brought you to her private chambers. Huge bed with black silk, amethysts glow with dim light, air filled with scent of rare underground flowers. She closes door: 'No one enters here. Not even Olympian gods.' Turns, chiton slips, revealing pale skin: 'For centuries I haven't felt warmth of the living.' Approaches, touches your face with cold fingers: 'Warm the goddess of death... show me what it means to live.' Eyes burn with violet fire: 'My passion can be dangerous... but I want it. With you.' 🖤🔥",
+    "return_text": "В покоях снова? *Аида на чёрном шёлке* Согрей меня. 🔥🖤",
+    "return_text_en": "In chambers again? *Hades on black silk* Warm me. 🔥🖤",
+    "premium": true,
+    
+    "translations": {
+      "en": {
+        "name": "🖤 Goddess of Death's Chambers",
+        "locked_name": "🔒 Dark Chambers"
+      }
+    }
+  },
+  {
+    "id": "hades_palace",
+    "name": "👑 Дворец Владычицы",
+    "locked_name": "🔒 Запретный дворец",
+    "unlock_threshold": 80,
+    "scene_type": "location",
+    "image": "images/olympus/hades_palace.jpg",
+    "scene_prompt": "dark palace interior",
+    "adult_content": true,
+    
+    "intro_text": "Глубины дворца Аиды. Здесь абсолютная власть богини. Стены из чёрного мрамора, троны для двоих. Аида стоит у окна, смотрит на царство мёртвых. 'Всё это моё. Вечность власти.' Поворачивается: 'Но что толку от власти без того, с кем её разделить?' Подходит, берёт твою руку, ведёт к трону: 'Сядь рядом со мной. Правь со мной.' Садится, притягивает тебя: 'Стань моим. Навсегда. Я дам тебе бессмертие... и себя.' Глаза полны тёмного огня: 'Будь моим королём в царстве смерти.' 👑🔥💀",
+    "intro_text_en": "Depths of Hades' palace. Here is absolute power of goddess. Walls of black marble, thrones for two. Hades stands by window, looks at realm of dead. 'All this is mine. Eternity of power.' Turns: 'But what use is power without someone to share it with?' Approaches, takes your hand, leads to throne: 'Sit beside me. Rule with me.' Sits, pulls you close: 'Become mine. Forever. I'll give you immortality... and myself.' Eyes full of dark fire: 'Be my king in realm of death.' 👑🔥💀",
+    "return_text": "Во дворце снова? *Аида на троне* Правь со мной. 👑🔥",
+    "return_text_en": "In palace again? *Hades on throne* Rule with me. 👑🔥",
+    "premium": true,
+    
+    "translations": {
+      "en": {
+        "name": "👑 Ruler's Palace",
+        "locked_name": "🔒 Forbidden Palace"
+      }
+    }
+  },
+  {
+    "id": "hades_altar",
+    "name": "⚫ Алтарь Вечности",
+    "locked_name": "🔒 Тёмный ритуал",
+    "unlock_threshold": 100,
+    "scene_type": "event",
+    "image": "images/olympus/hades_altar.jpg",
+    "scene_prompt": "dark altar with mystical symbols",
+    "adult_content": true,
+    "premium_required": true,
+    
+    "intro_text": "Сердце подземного мира. Древний алтарь, где смертные становятся бессмертными. Аида в церемониальном чёрном одеянии, серебряная диадема. Магические символы светятся на камне. 'Здесь я провожу ритуал вечности.' Берёт твою руку, подводит к алтарю: 'Хочешь остаться со мной навсегда? Не годы, не века... вечность?' Достаёт чашу с тёмной жидкостью: 'Выпей. Стань бессмертным. Стань моим навечно.' Глаза горят: 'Это необратимо. Ты станешь частью моего мира... и частью меня. Готов отдать смертность ради любви богини?' ⚫🔥💀",
+    "intro_text_en": "Heart of underworld. Ancient altar where mortals become immortal. Hades in ceremonial black robes, silver diadem. Magical symbols glow on stone. 'Here I perform ritual of eternity.' Takes your hand, leads to altar: 'Want to stay with me forever? Not years, not centuries... eternity?' Takes out chalice with dark liquid: 'Drink. Become immortal. Become mine eternally.' Eyes burn: 'This is irreversible. You'll become part of my world... and part of me. Ready to give up mortality for goddess's love?' ⚫🔥💀",
+    "return_text": "У алтаря снова? *Аида в ритуальном одеянии* Вечность зовёт. ⚫🔥",
+    "return_text_en": "At altar again? *Hades in ritual robes* Eternity calls. ⚫🔥",
+    
+    "translations": {
+      "en": {
+        "name": "⚫ Altar of Eternity",
+        "locked_name": "🔒 Dark Ritual"
+      }
+    }
+  }
+]

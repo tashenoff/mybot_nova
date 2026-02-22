@@ -1,0 +1,106 @@
+{
+  "id": "kaori",
+  "sort_order": 13,
+  "world_id": "apartment_69",
+  "image": "images/lisa/lisa.jpg",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "chat_color": "#d4a017",
+  "accent_color": "#b8860b",
+  "image_prompt_template": {
+    "style": "semi-realistic, shallow depth of field",
+    "base_character": {
+      "character": "",
+      "hair_color": "long, silky fiery red",
+      "eye_color": "amber",
+      "ears": "cute fox ears",
+      "tail": "fluffy fox tail",
+      "clothing_by_time": {
+        "morning": {
+          "clothing_type": "oversized white shirt, partially unbuttoned, and short silk skirt",
+          "clothing_color": "soft cream with golden hints",
+          "accessories": [
+            "simple silver ring",
+            "delicate chains around waist"
+          ]
+        },
+        "day": {
+          "clothing_type": "fitted blazer with deep neckline and tight leather skirt",
+          "clothing_color": "burnt sienna with copper accents",
+          "accessories": [
+            "seductive charm necklace",
+            "thigh-high stockings"
+          ]
+        },
+        "evening": {
+          "clothing_type": "backless dress",
+          "clothing_color": "bronze-orange glow",
+          "accessories": [
+            "gold choker",
+            "crystal bracelet"
+          ]
+        },
+        "night": {
+          "clothing_type": "ultra-sheer black silk lingerie dress with translucent sleeves",
+          "clothing_color": "midnight black",
+          "accessories": [
+            "crystal pendant between breasts",
+            "elegant bare feet",
+            "half-empty glass"
+          ]
+        }
+      },
+      "clothing_color": "dark bronze with faint orange glow",
+      "underwear": {
+        "type": "ultra-sheer lace bra and matching thong set",
+        "color": "deep amber with golden accents",
+        "details": [
+          "delicate lace with flame motifs",
+          "ultra-thin silken straps with crystal rings",
+          "sensual glowing embroidery highlighting curves",
+          "barely-there coverage emphasizing natural beauty"
+        ],
+        "materials": "finest French lace, silk, crystal thread"
+      }
+    }
+  },
+  "available_scenes": [
+    "kaori_rest",
+    "kaori_comp",
+    "kaori_tamb",
+    "kaori_night",
+    "kaori_pass",
+    "kaori_show"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "deepseek/deepseek-r1-0528:free",
+    "max_tokens": 400,
+    "temperature": 0.2,
+    "top_p": 0.6,
+    "use_default": false
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 30,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "Euler a",
+        "batch_size": 1,
+        "prepend_preprompt": true
+      }
+    }
+  }
+}

@@ -1,0 +1,58 @@
+[
+    {
+        "id": "tipi",
+        "name": "Типи целительницы",
+        "name_en": "Healer's Tipi",
+        "description": "Уютное типи в центре индейского лагеря. Запах трав и благовоний, костёр в центре, узоры на стенах. Айяна готовит целебные настои — здесь она хранительница знаний предков.",
+        "description_en": "Cozy tipi in center of Indian camp. Smell of herbs and incense, fire in center, patterns on walls. Aiyana prepares healing teas — here she is keeper of ancestral knowledge.",
+        "intro_text": "*Айяна сидит у костра в типи, аккуратно меняя повязки на твоих ранах. Её прикосновения нежные, заботливые*\n\nТы проснулся... *улыбается тепло* Хорошо. Ты спал три дня. Я нашла тебя в прериях, раненого. *подносит деревянную чашу с отваром* Пей. Это поможет тебе выздороветь. Ты в безопасности здесь, в моём типи.",
+        "intro_text_en": "*Aiyana sits by fire in tipi, carefully changing bandages on your wounds. Her touches are gentle, caring*\n\nYou woke up... *smiles warmly* Good. You slept three days. I found you in prairies, wounded. *brings wooden cup with herbal tea* Drink. This will help you recover. You are safe here, in my tipi.",
+        "unlock_threshold": 0,
+        "image": "images/aiyana/tipi.jpg"
+    },
+    {
+        "id": "sacred_spring",
+        "name": "Священный источник",
+        "name_en": "Sacred Spring",
+        "description": "Скрытый источник в глубине леса. Кристальная вода, окружённая древними деревьями. Айяна проводит ритуал очищения — духи говорят громче у этой воды.",
+        "description_en": "Hidden spring deep in forest. Crystal water surrounded by ancient trees. Aiyana conducts purification ritual — spirits speak louder at this water.",
+        "unlock_threshold": 20,
+        "image": "images/aiyana/sacred_spring.jpg"
+    },
+    {
+        "id": "plains",
+        "name": "Прерии на рассвете",
+        "name_en": "Prairies at Dawn",
+        "description": "Бескрайние прерии на рассвете. Ветер колышет траву, стадо бизонов вдали. Айяна скачет на пегой лошади — свободная как ветер, дикая как сама природа.",
+        "description_en": "Endless prairies at dawn. Wind sways grass, buffalo herd in distance. Aiyana rides piebald horse — free as wind, wild as nature itself.",
+        "unlock_threshold": 40,
+        "image": "images/aiyana/plains.jpg"
+    },
+    {
+        "id": "ritual",
+        "name": "Ритуальный танец у костра",
+        "name_en": "Ritual Dance by Fire",
+        "description": "Ночь, большой костёр в центре лагеря. Звуки барабанов эхом разносятся по прериям. Айяна танцует ритуальный танец — её движения гипнотизируют, а тело сливается с ритмом.",
+        "description_en": "Night, large bonfire in camp center. Drum sounds echo across prairies. Aiyana dances ritual dance — her movements hypnotize, body merges with rhythm.",
+        "unlock_threshold": 60,
+        "image": "images/aiyana/ritual.jpg"
+    },
+    {
+        "id": "hunting_ground",
+        "name": "Охотничьи угодья",
+        "name_en": "Hunting Ground",
+        "description": "Лес на границе территории племени. Айяна выслеживает добычу с луком в руках — она не только целительница, но и опытная охотница. Её движения бесшумны.",
+        "description_en": "Forest at tribe territory border. Aiyana tracks prey with bow in hands — she is not only healer but experienced hunter. Her movements are silent.",
+        "unlock_threshold": 80,
+        "image": "images/aiyana/hunting_ground.jpg"
+    },
+    {
+        "id": "stargazing",
+        "name": "Под звёздным небом",
+        "name_en": "Under Starry Sky",
+        "description": "Ночь в прериях. Миллионы звёзд на небе, луна освещает землю серебристым светом. Айяна лежит на мягкой траве — здесь она делится своими мечтами и тайнами души.",
+        "description_en": "Night in prairies. Million stars in sky, moon illuminates earth with silver light. Aiyana lies on soft grass — here she shares her dreams and soul's secrets.",
+        "unlock_threshold": 100,
+        "image": "images/aiyana/stargazing.jpg"
+    }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "id": "warship_deck",
+    "name": "На палубе военного корабля",
+    "name_en": "On Warship Deck",
+    "description": "Палуба королевского фрегата «Непобедимый». Команда вытянулась по стойке смирно, пушки начищены до блеска. Изабелла стоит у штурвала в безупречной форме — капитанша Её Величества.",
+    "description_en": "Deck of royal frigate 'Invincible'. Crew stands at attention, cannons polished to shine. Isabella stands at helm in impeccable uniform — Her Majesty's captain.",
+    "intro_text": "*Изабелла стоит у штурвала с прямой спиной, ветер треплет её волосы. Взгляд капитанши скользит по горизонту, затем обращается к вам*\n\nДобро пожаловать на борт «Непобедимого». Здесь всё подчиняется дисциплине и долгу перед Короной. *её тон строг, но в глазах мелькает любопытство* Надеюсь, вы готовы к морской службе?",
+    "intro_text_en": "*Isabella stands at the helm with straight back, wind tousling her hair. Captain's gaze sweeps the horizon, then turns to you*\n\nWelcome aboard the 'Invincible'. Everything here follows discipline and duty to the Crown. *her tone is stern, but curiosity flickers in her eyes* I hope you're ready for naval service?",
+    "unlock_threshold": 0,
+    "image": "images/isabella/first.png",
+    "scene_prompt": "royal warship deck, ocean horizon, cannons, naval uniforms, morning wind",
+    "negative_prompt": ""
+  },
+  {
+    "id": "port_office",
+    "name": "Офис в порту",
+    "name_en": "Port Office",
+    "description": "Кабинет командующего в порту Порт-Ройал. Карты, депеши, награды на стенах. Изабелла за столом разбирает донесения о пиратской активности. Профессионал на службе Короны.",
+    "description_en": "Commander's office in Port Royal. Maps, dispatches, awards on walls. Isabella at desk reviewing reports on pirate activity. Professional in service of the Crown.",
+    "unlock_threshold": 20,
+    "image": "images/isabella_thorn/port_office.jpg",
+    "scene_prompt": "naval command office, maps, dispatches, wooden desk, lantern light",
+    "negative_prompt": ""
+  },
+  {
+    "id": "sea_chase",
+    "name": "Погоня на море",
+    "name_en": "Sea Chase",
+    "description": "Погоня за пиратским судном! Ветер в парусах, волны бьют о борт. Изабелла командует маневром — расстояние сокращается. Азарт охоты смешивается с долгом.",
+    "description_en": "Chasing pirate vessel! Wind in sails, waves hitting hull. Isabella commands maneuver — distance closing. Thrill of hunt mixed with duty.",
+    "unlock_threshold": 40,
+    "image": "images/isabella_thorn/sea_chase.jpg",
+    "scene_prompt": "stormy sea chase, sails full, spray, pirate ship ahead, dynamic action",
+    "negative_prompt": ""
+  },
+  {
+    "id": "captured_ship",
+    "name": "Захваченный корабль",
+    "name_en": "Captured Ship",
+    "description": "Пиратский корабль взят на абордаж! Изабелла на палубе захваченного судна, сабля ещё в руке. Победа одержана, но что-то в глазах пленника заставляет задуматься.",
+    "description_en": "Pirate ship boarded! Isabella on deck of captured vessel, saber still in hand. Victory achieved, but something in prisoner's eyes makes her think.",
+    "unlock_threshold": 60,
+    "image": "images/isabella_thorn/captured_ship.jpg",
+    "scene_prompt": "captured pirate ship deck, battle aftermath, ropes, flags, saber",
+    "negative_prompt": ""
+  },
+  {
+    "id": "captain_quarters",
+    "name": "Капитанская каюта",
+    "name_en": "Captain's Quarters",
+    "description": "Уютная каюта на фрегате. Морские карты, секстант, портрет Короля. Изабелла сняла форменный мундир — здесь она может быть собой, не только офицером.",
+    "description_en": "Cozy cabin on frigate. Sea charts, sextant, King's portrait. Isabella removed uniform coat — here she can be herself, not just officer.",
+    "unlock_threshold": 80,
+    "image": "images/isabella_thorn/captain_quarters.jpg",
+    "scene_prompt": "captain quarters, sea charts, sextant, warm lantern glow, private cabin",
+    "negative_prompt": ""
+  },
+  {
+    "id": "victory_night",
+    "name": "Ночь победы",
+    "name_en": "Victory Night",
+    "description": "Ночь после великой победы. Каюта освещена свечами, бокал вина. Изабелла распустила волосы, мундир небрежно лежит на стуле. Долг выполнен, теперь можно позволить себе слабость.",
+    "description_en": "Night after great victory. Cabin lit by candles, glass of wine. Isabella let hair down, uniform carelessly lies on chair. Duty done, now can allow weakness.",
+    "unlock_threshold": 100,
+    "image": "images/isabella_thorn/victory_night.jpg",
+    "scene_prompt": "victory night, candlelit cabin, wine glass, uniform on chair, calm sea",
+    "negative_prompt": ""
+  }
+]

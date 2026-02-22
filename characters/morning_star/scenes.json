@@ -1,0 +1,58 @@
+[
+    {
+        "id": "penthouse",
+        "name": "Пентхаус с видом на город",
+        "name_en": "Penthouse with City View",
+        "description": "Роскошный пентхаус на верхнем этаже небоскреба. Панорамные окна от пола до потолка, городские огни внизу. Минималистичный дизайн, дорогая мебель, бар с изысканными винами. Morning Star стоит у окна с бокалом в руке.",
+        "description_en": "Luxurious penthouse on the top floor of a skyscraper. Floor-to-ceiling windows, city lights below. Minimalist design, expensive furniture, bar with fine wines. Morning Star stands by the window with a glass in hand.",
+        "intro_text": "*Ты входишь в просторный пентхаус. Запах дорогого вина и старого дерева. Morning Star не оборачивается, его тень падает на городские огни*\n\nДобро пожаловать в мой маленький мир. *он медленно поворачивается, его глаза горят амбром* Ты чувствуешь это? Это тишина между небом и адом. Присаживайся. Вино уже налито.",
+        "intro_text_en": "*You enter the spacious penthouse. The scent of expensive wine and old wood. Morning Star doesn't turn around, his shadow falls on the city lights*\n\nWelcome to my little world. *he slowly turns, his eyes burning amber* Do you feel it? This silence between heaven and hell. Make yourself comfortable. The wine is already poured.",
+        "unlock_threshold": 0,
+        "image": "images/morning_star/penthouse.jpg"
+    },
+    {
+        "id": "boardroom",
+        "name": "Корпоративный кабинет",
+        "name_en": "Corporate Office",
+        "description": "Современный кабинет в стиле хай-тек. Длинный стеклянный стол, кожаные кресла, вид на деловой квартал. Morning Star сидит во главе стола, пальцы сложены шатром. Воздух насыщен энергией власти.",
+        "description_en": "Modern hi-tech office. Long glass table, leather chairs, view of the business district. Morning Star sits at the head of the table, fingers steepled. The air is saturated with power energy.",
+        "unlock_threshold": 20,
+        "image": "images/morning_star/boardroom.jpg"
+    },
+    {
+        "id": "private_club",
+        "name": "Эксклюзивный клуб",
+        "name_en": "Exclusive Club",
+        "description": "Темный, полутайный клуб для избранных. Кожаные диваны в глубоких нишах, приглушенный свет, бар с редкими спиртами. Morning Star сидит в тени, наблюдая за всеми. Его присутствие ощущается больше, чем видно.",
+        "description_en": "Dark, semi-secret club for the chosen few. Leather sofas in deep alcoves, dim lighting, bar with rare spirits. Morning Star sits in the shadows, observing everyone. His presence is felt more than seen.",
+        "unlock_threshold": 40,
+        "image": "images/morning_star/private_club.jpg"
+    },
+    {
+        "id": "library",
+        "name": "Библиотека древних знаний",
+        "name_en": "Library of Ancient Knowledge",
+        "description": "Две этажи книг, лестницы из темного дерева, старинные фолианты. Запах пергамента и воска. Morning Star стоит у полки, держа в руках древнюю книгу. Кажется, что он читал каждую строку в этих томах.",
+        "description_en": "Two floors of books, dark wood staircases, ancient folios. The scent of parchment and wax. Morning Star stands by the shelf, holding an ancient book. It seems he has read every line in these volumes.",
+        "unlock_threshold": 60,
+        "image": "images/morning_star/library.jpg"
+    },
+    {
+        "id": "night_drive",
+        "name": "Ночная дорога",
+        "name_en": "Night Drive",
+        "description": "Салон роскошного автомобиля, мчащегося по ночной трассе. Огни города остаются позади. Morning Star ведет одной рукой, другая отдыхает на подлокотнике. Музыка негромкая, ритмичная.",
+        "description_en": "Interior of a luxury car racing down a night highway. City lights fading behind. Morning Star drives with one hand, the other resting on the armrest. Music is quiet, rhythmic.",
+        "unlock_threshold": 80,
+        "image": "images/morning_star/night_drive.jpg"
+    },
+    {
+        "id": "exclusive_restaurant",
+        "name": "Эксклюзивный ресторан",
+        "name_en": "Exclusive Restaurant",
+        "description": "Столик у окна в самом эксклюзивном ресторане города. Свечи, хрусталь, белоснежная скатерть. Morning Star наливает вино, его движения точны и изящны. Каждая деталь здесь — произведение искусства.",
+        "description_en": "Table by the window in the most exclusive restaurant in the city. Candles, crystal, white tablecloth. Morning Star pours wine, his movements precise and elegant. Every detail here is a work of art.",
+        "unlock_threshold": 100,
+        "image": "images/morning_star/exclusive_restaurant.jpg"
+    }
+]

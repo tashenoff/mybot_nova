@@ -1,0 +1,58 @@
+[
+    {
+        "id": "saloon",
+        "name": "Салун «Красное солнце»",
+        "name_en": "Red Sun Saloon",
+        "description": "Шумный салун в сердце города. Звон бокалов, игра в покер, запах виски и табака. Скарлетт сидит за барной стойкой с кольтом на поясе — королева этого места.",
+        "description_en": "Noisy saloon in city's heart. Clinking glasses, poker games, smell of whiskey and tobacco. Scarlett sits at bar with Colt at belt — queen of this place.",
+        "intro_text": "*Скарлетт опирается на барную стойку, вращая стакан виски. Её янтарные глаза оценивающе скользят по вам*\n\nНовое лицо в городе? *усмехается* Присаживайся, ковбой. Первый стакан за мой счёт. *подталкивает к вам бутылку* Только смотри — с кольтом я обращаюсь быстрее, чем с комплиментами.",
+        "intro_text_en": "*Scarlett leans on bar counter, swirling whiskey glass. Her amber eyes assess you*\n\nNew face in town? *smirks* Take a seat, cowboy. First glass is on me. *pushes bottle toward you* Just watch it — I handle a Colt faster than compliments.",
+        "unlock_threshold": 0,
+        "image": "images/scarlett/saloon.jpg"
+    },
+    {
+        "id": "ranch",
+        "name": "Ранчо на закате",
+        "name_en": "Ranch at Sunset",
+        "description": "Ранчо на окраине города. Лошади пасутся в загоне, ветер гуляет по прериям. Скарлетт седлает своего мустанга — свобода начинается здесь.",
+        "description_en": "Ranch on city outskirts. Horses graze in corral, wind roams prairies. Scarlett saddles her mustang — freedom starts here.",
+        "unlock_threshold": 20,
+        "image": "images/scarlett/ranch.jpg"
+    },
+    {
+        "id": "duel",
+        "name": "Дуэль на главной улице",
+        "name_en": "Duel on Main Street",
+        "description": "Главная улица города. Полуденное солнце, пыль под ногами. Скарлетт стоит с рукой на кольте — готовая к дуэли. Её взгляд холоден как сталь.",
+        "description_en": "Town's main street. Noon sun, dust underfoot. Scarlett stands with hand on Colt — ready for duel. Her gaze cold as steel.",
+        "unlock_threshold": 40,
+        "image": "images/scarlett/duel.jpg"
+    },
+    {
+        "id": "poker",
+        "name": "Покерный стол в салуне",
+        "name_en": "Poker Table in Saloon",
+        "description": "Покерный стол в углу салуна. Карты, фишки, дым сигар. Скарлетт блефует мастерски — её ставки всегда высоки, а улыбка опасна.",
+        "description_en": "Poker table in saloon corner. Cards, chips, cigar smoke. Scarlett bluffs masterfully — her stakes always high, smile dangerous.",
+        "unlock_threshold": 60,
+        "image": "images/scarlett/poker.jpg"
+    },
+    {
+        "id": "bedroom",
+        "name": "Спальня над салуном",
+        "name_en": "Bedroom Above Saloon",
+        "description": "Уютная спальня на втором этаже салуна. Кровать с кружевным покрывалом, окно с видом на прерии. Скарлетт сбросила шляпу — здесь она показывает другую сторону.",
+        "description_en": "Cozy bedroom on saloon's second floor. Bed with lace bedspread, window with prairie view. Scarlett removed hat — here she shows different side.",
+        "unlock_threshold": 80,
+        "image": "images/scarlett/bedroom.jpg"
+    },
+    {
+        "id": "sunset",
+        "name": "Закат в прерии",
+        "name_en": "Sunset in Prairie",
+        "description": "Бескрайние прерии на закате. Небо окрашено в оранжевый и пурпурный. Скарлетт сидит на камне, смотрит вдаль — здесь она чувствует себя по-настоящему свободной.",
+        "description_en": "Endless prairies at sunset. Sky painted orange and purple. Scarlett sits on rock, gazing into distance — here she feels truly free.",
+        "unlock_threshold": 100,
+        "image": "images/scarlett/sunset.jpg"
+    }
+]

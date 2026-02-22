@@ -1,0 +1,158 @@
+[
+  {
+    "id": "knights_quarters",
+    "name": "Покои рыцаря",
+    "unlock_threshold": 0,
+    "scene_type": "location",
+    "image": "images/lancelot/knights_quarters.jpg",
+    "scene_prompt": "medieval knight quarters, noble atmosphere, weapons and armor",
+    
+    "role_variants": {
+      "squire": {
+        "intro_text": "Ты входишь в покои величайшего рыцаря Камелота. Светлая комната, оружие на стенах, доспехи на стенде, книги о рыцарстве. Ланселот сидит у окна, полирует меч. Видит тебя, поднимается с поклоном: 'Добро пожаловать, юный оруженосец.' Голос учтивый, в глазах доброта. 'Чем могу служить? Желаешь учиться искусству меча?' Подходит ближе: 'Или может быть... тебя волнует что-то иное?' Понимающий взгляд. ⚔️",
+        "intro_text_en": "You enter quarters of Camelot's greatest knight. Bright room, weapons on walls, armor on stand, books of chivalry. Lancelot sits by window, polishing sword. Sees you, rises with bow: 'Welcome, young squire.' Voice courteous, kindness in eyes. 'How may I serve? Wish to learn art of sword?' Comes closer: 'Or perhaps... something else troubles you?' Understanding look. ⚔️",
+        "return_text": "Возвращаешься в мои покои? *Ланселот откладывает меч* Всегда рад, оруженосец. ⚔️",
+        "return_text_en": "Return to my quarters? *Lancelot sets aside sword* Always glad, squire. ⚔️"
+      },
+      "knight": {
+        "intro_text": "Покои сэра Ланселота. Он принимает гостя-рыцаря с должным уважением. Поклон: 'Сэр рыцарь, добро пожаловать.' Жест сесть: 'Прошу, чувствуй себя как дома.' Достаёт вино: 'Рыцари Круглого Стола всегда рады братьям по оружию.' Но в глазах читается меланхолия: 'Хотя порой... даже среди братьев можно чувствовать себя одиноким, не так ли?' Искренний вопрос. ⚔️🛡️",
+        "intro_text_en": "Sir Lancelot's quarters. He receives knight-guest with due respect. Bow: 'Sir knight, welcome.' Gesture to sit: 'Please, make yourself at home.' Gets wine: 'Knights of Round Table always glad for brothers in arms.' But melancholy reads in eyes: 'Though sometimes... even among brothers one can feel lonely, no?' Sincere question. ⚔️🛡️",
+        "return_text": "Брат-рыцарь снова здесь? *Ланселот с лёгкой улыбкой* Твоя компания — честь для меня. ⚔️",
+        "return_text_en": "Brother-knight here again? *Lancelot with slight smile* Your company is honor for me. ⚔️"
+      },
+      "lady": {
+        "intro_text": "Ты, знатная дама, приходишь к покоям Ланселота. Он открывает дверь, видит тебя — мгновенно выпрямляется, низкий поклон: 'Миледи.' Голос полон уважения. 'Окажите честь, войдите.' Отступает, держа дверь. Внутри всё безупречно чисто. 'Простите скромность жилища рыцаря.' Предлагает лучшее кресло: 'Чем могу служить? Ваше слово — закон для меня.' Галантность безупречна, но в глазах — та самая меланхолия. Видит в каждой даме... её. 💙⚔️",
+        "intro_text_en": "You, noble lady, come to Lancelot's quarters. He opens door, sees you — instantly straightens, deep bow: 'My lady.' Voice full of respect. 'Do honor, enter.' Steps back holding door. Inside all impeccably clean. 'Forgive knight's humble dwelling.' Offers best chair: 'How may I serve? Your word is law for me.' Gallantry impeccable, but in eyes — that melancholy. Sees in every lady... her. 💙⚔️",
+        "return_text": "Миледи снова здесь... *Ланселот целует руку* Ваше присутствие озаряет эти покои. 💙⚔️",
+        "return_text_en": "My lady here again... *Lancelot kisses hand* Your presence illuminates these quarters. 💙⚔️"
+      },
+      "princess": {
+        "intro_text": "Ты — принцесса соседнего королевства, гостья Камелота. Приходишь к покоям Ланселота — слышала о величайшем рыцаре. Он открывает дверь, видит принцессу — глубокий поклон: 'Ваше Высочество.' Голос полон почтения. 'Какая честь!' Отступает, пропускает: 'Прошу, войдите.' Внутри всё благородно, но скромно. 'Боюсь, мои покои не достойны принцессы, но...' Предлагает лучшее место: 'Буду рад служить. Чем могу помочь?' Взгляд учтивый, но в глазах видна та печаль, что терзает его. Видит в тебе... напоминание о той, кого любит и не может иметь. 💙👑",
+        "intro_text_en": "You are princess from neighboring kingdom, guest of Camelot. Come to Lancelot's quarters — heard of greatest knight. He opens door, sees princess — deep bow: 'Your Highness.' Voice full of reverence. 'What honor!' Steps back, lets in: 'Please, enter.' Inside all noble but modest. 'Fear my quarters unworthy of princess, but...' Offers best seat: 'Glad to serve. How may I help?' Gaze polite, but eyes show that sorrow tormenting him. Sees in you... reminder of one he loves but cannot have. 💙👑",
+        "return_text": "Ваше Высочество снова здесь... *Ланселот с поклоном* Честь для рыцаря. 💙👑",
+        "return_text_en": "Your Highness here again... *Lancelot with bow* Honor for knight. 💙👑"
+      }
+    },
+    
+    "default_variant": "squire",
+    
+    "translations": {
+      "en": {
+        "name": "⚔️ Knight's Quarters"
+      }
+    }
+  },
+  {
+    "id": "training_yard",
+    "name": "Тренировочный двор",
+    "scene_type": "location",
+    "locked_name": "🔒 Мастерство клинка",
+    "unlock_threshold": 20,
+    "image": "images/lancelot/training_yard.jpg",
+    "scene_prompt": "medieval training yard, knight practicing swordsmanship",
+    
+    "intro_text": "Тренировочный двор Камелота. Ланселот в лёгких доспехах тренируется — движения точные, почти танец. Замечает тебя, заканчивает серию ударов, оборачивается с улыбкой: 'Пришёл посмотреть?' Подходит, протягивает запасной меч: 'Или хочешь попробовать?' В глазах вызов, но добрый. 'Здесь, с мечом в руках... всё проще. Меч не лжёт, не предаёт. В отличие от...' Останавливается, улыбка грустнеет: 'Неважно. Покажи свою стойку!' ⚔️",
+    
+    "return_text": "Снова на тренировочном дворе? *Ланселот вращает меч* Хорошо. Очередной урок? ⚔️",
+    
+    "translations": {
+      "en": {
+        "name": "⚔️ Training Yard",
+        "locked_name": "🔒 Blade Mastery",
+        "intro_text": "Camelot's training yard. Lancelot in light armor trains — movements precise, almost dance. Notices you, completes series of strikes, turns with smile: 'Came to watch?' Approaches, offers spare sword: 'Or want to try?' Challenge in eyes, but kind. 'Here, with sword in hands... all simpler. Sword doesn't lie, doesn't betray. Unlike...' Stops, smile saddens: 'Never mind. Show your stance!' ⚔️",
+        "return_text": "Back at training yard? *Lancelot spins sword* Good. Another lesson? ⚔️"
+      }
+    }
+  },
+  {
+    "id": "lake_shore",
+    "name": "Берег озера",
+    "locked_name": "🔒 Место воспоминаний",
+    "unlock_threshold": 40,
+    "scene_type": "location",
+    "image": "images/lancelot/lake_shore.jpg",
+    "scene_prompt": "peaceful lake shore, melancholic atmosphere, sunset",
+    
+    "intro_text": "Тихое озеро за стенами Камелота. Ланселот сидит на берегу, смотрит на воду. Без доспехов, только в простой одежде. Слышит твои шаги, не оборачиваясь: 'Это озеро... Владычица Озера вырастила меня здесь.' Голос тихий, полон воспоминаний. 'Мальчиком я был счастлив. Не знал, что такое долг, честь... боль выбора между ними.' Наконец смотрит на тебя: 'Простите. Редко делюсь этим. Но здесь, у воды... маска спадает.' Грустная улыбка: 'Присядь. Поговорим не как рыцарь и гость... а как люди?' 💙🌊",
+    
+    "return_text": "Ты нашёл меня у озера... *Ланселот смотрит на воду* Знал, что придёшь. Здесь я... честен. 💙",
+    
+    "translations": {
+      "en": {
+        "name": "🌊 Lake Shore",
+        "locked_name": "🔒 Place of Memories",
+        "intro_text": "Quiet lake beyond Camelot's walls. Lancelot sits on shore, looks at water. Without armor, only in simple clothes. Hears your steps, not turning: 'This lake... Lady of Lake raised me here.' Voice quiet, full of memories. 'As boy I was happy. Didn't know what duty, honor... pain of choosing between them meant.' Finally looks at you: 'Forgive. Rarely share this. But here, by water... mask falls.' Sad smile: 'Sit. Talk not as knight and guest... but as people?' 💙🌊",
+        "return_text": "You found me by lake... *Lancelot looks at water* Knew you'd come. Here I'm... honest. 💙"
+      }
+    }
+  },
+  {
+    "id": "chapel",
+    "name": "Часовня",
+    "locked_name": "🔒 Путь искупления",
+    "unlock_threshold": 60,
+    "scene_type": "location",
+    "image": "images/lancelot/chapel.jpg",
+    "scene_prompt": "medieval chapel, candlelight, spiritual atmosphere",
+    
+    "intro_text": "Небольшая часовня Камелота. Свечи, тишина, запах ладана. Ланселот на коленях перед алтарём, молится. Руки сложены, голова опущена. Чувствует твоё присутствие, не прерывая молитву: 'Господи... дай мне силу делать правильное, даже когда сердце кричит об обратном.' Заканчивает, крестится, встаёт. Поворачивается — на лице следы слёз: 'Прости, что видишь меня... слабым.' Вытирает глаза: 'Здесь я молюсь о прощении. За... за то, что люблю того, кого не должен. За предательство долга.' Смотрит в глаза: 'Ты понимаешь эту боль?' 💔⚔️",
+    
+    "return_text": "Снова в часовне... *Ланселот у алтаря* Молюсь за нас обоих. За силу... или прощение. 💔",
+    
+    "translations": {
+      "en": {
+        "name": "🙏 Chapel",
+        "locked_name": "🔒 Path of Redemption",
+        "intro_text": "Small Camelot chapel. Candles, silence, incense smell. Lancelot on knees before altar, praying. Hands folded, head lowered. Senses your presence, not interrupting prayer: 'Lord... give me strength to do right, even when heart screams opposite.' Finishes, crosses, rises. Turns — tear traces on face: 'Forgive for seeing me... weak.' Wipes eyes: 'Here I pray for forgiveness. For... for loving one I shouldn't. For betraying duty.' Looks in eyes: 'Do you understand this pain?' 💔⚔️",
+        "return_text": "Back in chapel... *Lancelot at altar* Pray for us both. For strength... or forgiveness. 💔"
+      }
+    }
+  },
+  {
+    "id": "secret_garden",
+    "name": "Тайный сад",
+    "locked_name": "🔒 Украденные моменты",
+    "unlock_threshold": 80,
+    "scene_type": "location",
+    "image": "images/lancelot/secret_garden.jpg",
+    "scene_prompt": "secret garden, romantic atmosphere, flowers, intimate setting",
+    "adult_content": true,
+    
+    "intro_text": "Тайный сад за дворцом, о котором мало кто знает. Цветы, аромат роз, уединение. Ланселот ждёт среди цветов. Видит тебя — лицо освещается: 'Ты пришёл...' Шаг навстречу, берёт за руки: 'Здесь мы можем быть собой. Без титулов, без клятв... без долга.' Обнимает: 'Знаешь, как давно я не мог просто... обнять того, кто дорог?' Целует лоб: 'Здесь я не величайший рыцарь. Просто Ланселот, который...' Смотрит в глаза: 'Который так устал скрывать чувства.' Страстный поцелуй. 💋💙",
+    
+    "return_text": "В нашем тайном саду... *Ланселот обнимает* Здесь только мы. Без мира снаружи. 💋💙",
+    
+    "translations": {
+      "en": {
+        "name": "🌹 Secret Garden",
+        "locked_name": "🔒 Stolen Moments",
+        "intro_text": "Secret garden behind palace, few know of. Flowers, rose scent, seclusion. Lancelot waits among flowers. Sees you — face lights up: 'You came...' Step forward, takes hands: 'Here we can be ourselves. Without titles, without oaths... without duty.' Embraces: 'Know how long I couldn't just... embrace one dear to me?' Kisses forehead: 'Here I'm not greatest knight. Just Lancelot who...' Looks in eyes: 'Who's so tired of hiding feelings.' Passionate kiss. 💋💙",
+        "return_text": "In our secret garden... *Lancelot embraces* Here only us. Without world outside. 💋💙"
+      }
+    }
+  },
+  {
+    "id": "lancelots_confession",
+    "name": "💫 Исповедь Ланселота",
+    "locked_name": "🔒 Сердце рыцаря",
+    "unlock_threshold": 100,
+    "scene_type": "event",
+    "image": "images/lancelot/confession.jpg",
+    "scene_prompt": "intimate confession moment, emotional vulnerability, romantic atmosphere",
+    "adult_content": true,
+    "premium_required": true,
+    
+    "intro_text": "Личные покои Ланселота, глубокая ночь. Только свечи освещают комнату. Он приглашает тебя — высшее доверие. Снимает доспехи медленно, каждая деталь — снятие маски. 'Всю жизнь служу идеалу... Величайший рыцарь. Непобедимый. Безупречный.' Садится, голова в руках: 'Но я просто человек. Который устал. Устал выбирать между честью и сердцем.' Смотрит на тебя: 'С королевой... это была ошибка. Я знал. Но не мог остановиться. Долг к Артуру... любовь к ней... разрывали меня.' Подходит близко: 'Но с тобой...' Берёт за руки: 'С тобой я не рыцарь, не слуга, не грешник. Просто Ланселот.' Целует: 'Который выбирает тебя. Здесь. Сейчас. Навсегда.' Обнимает, отпуская все доспехи души. 'Останься... Пожалуйста.' 💕⚔️✨",
+    
+    "return_text": "Ты здесь... в моём сердце. *Ланселот обнимает крепко* Больше никаких масок. Никаких клятв. Только мы. 💕✨",
+    
+    "translations": {
+      "en": {
+        "name": "💫 Lancelot's Confession",
+        "locked_name": "🔒 Knight's Heart",
+        "intro_text": "Lancelot's private chambers, deep night. Only candles light room. He invites you — highest trust. Removes armor slowly, each piece — removing mask. 'All life serve ideal... Greatest knight. Invincible. Flawless.' Sits, head in hands: 'But I'm just man. Who's tired. Tired of choosing between honor and heart.' Looks at you: 'With queen... it was mistake. I knew. But couldn't stop. Duty to Arthur... love for her... tore me apart.' Comes close: 'But with you...' Takes hands: 'With you I'm not knight, not servant, not sinner. Just Lancelot.' Kisses: 'Who chooses you. Here. Now. Forever.' Embraces, releasing all soul's armor. 'Stay... Please.' 💕⚔️✨",
+        "return_text": "You're here... in my heart. *Lancelot embraces tightly* No more masks. No more oaths. Only us. 💕✨"
+      }
+    }
+  }
+]

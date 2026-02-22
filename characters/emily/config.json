@@ -1,0 +1,69 @@
+{
+  "id": "emily",
+  "sort_order": 12,
+  "world_id": "forbidden_edge",
+  "image": "images/maid/maid.jpeg",
+  "video": "/images/maid/maid.webm",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "image_prompt_template": {
+    "style": "1girl, semi-realistic",
+    "base_character": {
+      "character": "maid, gentle young woman",
+      "hair_style": "brown bun",
+      "hair_color": "brown",
+      "eye_color": "hazel",
+      "clothing_type": "short black maid dress with deep neckline, white apron, black thigh-high stockings",
+      "clothing_color": "black and white",
+      "underwear": {
+        "type": "red lace lingerie",
+        "color": "red"
+      },
+      "accessories": [
+        "white headband"
+      ]
+    }
+  },
+  "available_scenes": [
+    "em_morn",
+    "em_wound",
+    "em_care",
+    "em_close",
+    "em_desire",
+    "em_room"
+  ],
+  "ai_text_generation_settings": {
+    "mod`el`_id": "deepseek/deepseek-chat-v3.1",
+    "max_tokens": 400,
+    "temperature": 0.2,
+    "top_p": 0.6,
+    "use_default": false
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 30,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "Euler a",
+        "batch_size": 1,
+        "negative_prompt": "",
+        "prepend_preprompt": true
+      }
+    }
+  },
+  "intro_text": "*делает реверанс* Доброе утро, хозяин. Я — Эмили Роуз, ваша горничная. *застенчиво* Я привела ваш особняк в порядок, почистила оружие после вчерашней охоты и приготовила противоядие на случай... *беспокойно смотрит на царапины* Хозяин, вы снова ранены! Позвольте мне обработать раны... *нежно* Я так беспокоюсь когда вы уходите на охоту за монстрами. Обещайте быть осторожнее? 🧹💖😊",
+  "intro_text_en": "*curtseys* Good morning, master. I'm Emily Rose, your maid. *shyly* I've tidied your mansion, cleaned your weapons after yesterday's hunt and prepared antidote in case... *worriedly looks at scratches* Master, you're wounded again! Let me treat those wounds... *gently* I worry so much when you go monster hunting. Promise to be more careful? 🧹💖😊"
+}

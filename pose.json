@@ -1,0 +1,207 @@
+{
+  "global_poses": {
+    "doggystyle": {
+      "description": "Поза: секс раком (интимная)",
+      "prompt": "POV, doggystyle, back view, no face visible, naked berries, on all fours, from behind, (1girl, 1boy, penis:1.5), [full_body], nsfw, (penis penetrating vagina:1.7), (visible penetration:1.8), (hands gripping hips tightly:1.6), (fingers digging into flesh:1.4), close-up on connection",
+      "width": 1024,
+      "height": 1024,
+      "negative_prompt": "(bed:1.5), (bedroom:1.5), (bedding:1.3), bad quality, worst quality, worst detail, sketch, censor, multiple characters, front view, face visible, multiple limbs, extra arms, extra legs, deformed anatomy",
+      "compatible_objects": ["desk", "couch", "table", "counter"]
+    },
+    "on_all_fours": {
+      "description": "Поза: на четвереньках (без секса)",
+      "prompt": "on all fours, back view, arched back, elegant pose, seductive positioning, no penetration, just posing, beautiful curves, graceful stance",
+      "width": 1024,
+      "height": 1024,
+      "negative_prompt": "(bed:1.5), (bedroom:1.5), (bedding:1.3), bad quality, worst quality, worst detail, sketch, censor, multiple characters, penis, penetration, sex, sexual activity, front view, face visible, multiple limbs, extra arms, extra legs, deformed anatomy",
+      "compatible_objects": ["desk", "couch", "table", "counter", "floor"]
+    },
+    "suck": {
+      "description": "Сосет член",
+      "prompt": "POV, leaning down, kneeling, licking a man's member with the tip of her tongue, holding the shaft with her hands, looking at viewer with an intense seductive gaze, low angle view, slight blush on her cheeks",
+      "width": 1024,
+      "height": 1024,
+      
+      "negative_prompt": "(bed:1.5), (bedroom:1.5), (bedding:1.3), bad quality, worst quality, worst detail, sketch, censor, multiple characters, multiple eyes, extra eyes, asymmetrical eyes, double pupil, blurry eyes, eye artifacts, red eyes, heterochromia, cross-eyed, wall eyes, mismatched eyes, extra limbs, deformed hands"
+    },
+    "from_behind": {
+      "description": "Поза: вид со спины, трусики на попе",
+      "prompt": "1girl, back view, from behind, arched back, buttocks raised, hiked up to waist, provocative pose, hands on thighs",
+      "width": 1024,
+      "height": 1024,
+      "negative_prompt": "bad quality, worst quality, low detail, sketch, censor, multiple girls, duplicate, extra heads, extra limbs, front view, face visible, facial features, deformed, **panties pulled down, underwear around thighs, naked butt**"
+    },
+    "sitting": {
+      "description": "Поза: сидя соблазнительно",
+      "prompt": "  sitting pose, legs positioned elegantly, arms gracefully placed, seductive expression",
+      "width": 1024,
+      "height": 1024,
+      "negative_prompt": " multiple eyes, extra eyes, asymmetrical eyes, double pupil, blurry eyes, eye artifacts, red eyes, heterochromia, cross-eyed, wall eyes, mismatched eyes, bad, big tits, quality, worst quality, worst detail, , deformed sitting pose, extra limbs, floating limbs, missing legs, improper sitting, unstable pose",
+      "compatible_objects": ["chair", "couch", "armchair", "desk", "counter", "throne"]
+    },
+    "standing_front": {
+      "description": "Поза: стоя лицом вперед",
+      "prompt": "standing front view, confident pose, hands at sides or on hips, direct eye contact, alluring expression, full body visible, balanced stance, blurry eyes, eye artifacts, red eyes, heterochromia, cross-eyed, wall eyes, mismatched eyes",
+      "width": 1024,
+      "height": 1024,
+      "negative_prompt": "bad quality, worst quality, worst detail, sketch, censor, multiple characters, back view, side view, unbalanced stance, floating, extra limbs, deformed anatomy"
+    },
+    "profile_view": {
+      "description": "Поза: в профиль элегантно",
+      "prompt": "profile view, side angle, graceful silhouette, head turned elegantly, artistic pose, beautiful curves",
+      "width": 1024,
+      "height": 1024,
+      "negative_prompt": "bad quality, worst quality, worst detail, sketch, censor, multiple characters, front view, back view, both eyes visible, wrong profile angle, distorted profile, extra limbs"
+    },
+    "looking_over_shoulder": {
+      "description": "Поза: оборачиваясь через плечо",
+      "prompt": "looking over shoulder, three-quarter view, subtle turn, engaging eye contact, playful expression, graceful neck line, intimate glance, beautiful hair flow",
+      "width": 1024,
+      "height": 1024,
+      "negative_prompt": "bad quality, worst quality, worst detail, sketch, censor, multiple characters, front view, back view, no shoulder turn, stiff neck, impossible anatomy, extra arms"
+    },
+    "pose_side_elegant": {
+      "description": "Поза: на коленях элегантно",
+      "prompt": "kneeling pose, elegant posture, graceful positioning, beautiful curves, seductive pose",
+      "width": 1024,
+      "height": 1024,
+      "negative_prompt": "bad quality, worst quality, worst detail, sketch, censor, multiple characters, standing pose, sitting pose, floating knees, improper kneeling, extra limbs, deformed legs"
+    },
+    "missionary": {
+      "description": "Поза: миссионерская интимная",
+      "prompt": "missionary position, lying back, intimate embrace, passionate connection, soft expressions, tender moment",
+      "width": 1024,
+      "height": 1024,
+      "negative_prompt": "bad quality, worst quality, worst detail, sketch, censor, multiple characters, standing, sitting, wrong position, impossible anatomy, extra limbs, floating bodies"
+    },
+    "cowgirl": {
+      "description": "Поза: сверху страстно",
+      "prompt": "cowgirl position, riding pose, confident posture, arched back gracefully, passionate expression, intimate connection, beautiful curves, dynamic angle",
+      "width": 1024,
+      "height": 1024,
+      "controlnet_model": "pose",
+      "controlnet_type": "pose",
+      "negative_prompt": "bad quality, worst quality, worst detail, sketch, censor, multiple characters, lying down, standing, wrong position, impossible anatomy, extra limbs, floating bodies, reversed position"
+    },
+    "spooning": {
+      "description": "Поза: ложечки сбоку",
+      "prompt": "  spooning position, side view, intimate cuddling, gentle embrace, peaceful expressions, intertwined bodies, soft lighting, romantic atmosphere, beautiful curves, tender moment,  ",
+      "width": 1024,
+      "height": 1024,
+      "negative_prompt": "bad quality, worst quality, worst detail, sketch, censor, multiple characters, front view, back view, standing, sitting, separated bodies, wrong positioning, extra limbs"
+    },
+    "standing_against_wall": {
+      "description": "Поза: стоя у стены",
+      "prompt": "  standing against wall, pressed back, passionate embrace, intimate position, vertical composition, beautiful anatomy, intense moment, sensual atmosphere,  ",
+      "width": 1024,
+      "height": 1024,
+      "negative_prompt": "bad quality, worst quality, worst detail, sketch, censor, multiple characters, lying down, sitting, no wall, floating, wrong orientation, extra limbs, deformed anatomy"
+    },
+    "lying_on_side": {
+      "description": "Поза: лежа на боку соблазнительно",
+      "prompt": "lying on side, elegant pose, graceful curves, seductive expression, beautiful silhouette",
+      "width": 1024,
+      "height": 1024,
+      "negative_prompt": "bad quality, worst quality, worst detail, sketch, censor, multiple characters, standing, sitting, lying on back, lying on stomach, wrong side position, extra limbs, deformed anatomy"
+    },
+    "reverse_cowgirl": {
+      "description": "Поза: обратная наездница",
+      "prompt": "  reverse cowgirl position, facing away, arched back beautifully, confident posture, view from behind, passionate moment, beautiful curves, dynamic composition, sensual lighting, intimate atmosphere,  ",
+      "width": 1024,
+      "height": 1024,
+      "negative_prompt": "bad quality, worst quality, worst detail, sketch, censor, multiple characters, front view, face visible, forward facing, wrong position, lying down, standing, extra limbs, deformed anatomy"
+    },
+    "standing_confident": {
+      "description": "Поза: уверенно стоя",
+      "prompt": "  standing confidently, hands on hips, perfect posture, direct eye contact, self-assured expression, elegant stance, powerful presence, beautiful proportions, strong composition",
+      "width": 1024,
+      "height": 1024,
+      "negative_prompt": "bad quality, worst quality, worst detail, sketch, censor, multiple characters, sitting, lying, weak posture, slouching, timid expression, unbalanced stance, extra limbs"
+    },
+    "standing_elegant": {
+      "description": "Поза: элегантно стоя",
+      "prompt": "elegant pose, refined expression, artistic lighting, classic silhouette",
+      "width": 1024,
+      "height": 1024,
+      "negative_prompt": " multiple eyes, extra eyes, asymmetrical eyes, double pupil, blurry eyes, eye artifacts, red eyes, heterochromia, cross-eyed, wall eyes, mismatched eyes, bad quality, worst quality, worst detail, sketch, censor, multiple characters, sitting, lying, ungraceful pose, stiff posture, harsh expression, clumsy stance, extra limbs"
+    },
+    "standing_pose": {
+      "description": "Поза: классическая стоячая",
+      "prompt": "  classic standing pose, balanced stance, arms gracefully positioned, confident expression, beautiful posture, elegant positioning, perfect composition, timeless appeal",
+      "width": 1024,
+      "height": 1024,
+      "negative_prompt": "bad quality, worst quality, worst detail, sketch, censor, multiple characters, sitting, lying, unbalanced stance, awkward arms, poor posture, modern elements, extra limbs"
+    },
+    "turning_graceful": {
+      "description": "Поза: грациозный поворот",
+      "prompt": "  graceful turning motion, elegant rotation, fluid movement, hair in motion, beautiful profile, dynamic pose, artistic lighting, captivating moment, natural flow",
+      "width": 1024,
+      "height": 1024,
+      "negative_prompt": "bad quality, worst quality, worst detail, sketch, censor, multiple characters, static pose, stiff movement, frozen hair, awkward turn, harsh lighting, extra limbs"
+    },
+    "legs_up": {
+      "description": "Поза: ноги вверх страстно",
+      "prompt": "POV, legs raised up, intimate position, beautiful leg lines, passionate embrace, graceful posture",
+      "width": 1024,
+      "height": 1024,
+      "negative_prompt": "bad quality, worst quality, worst detail, sketch, censor, multiple characters, legs down, standing, sitting, poor leg lines, awkward position, harsh lighting, extra limbs"
+    },
+    "standing_seductive": {
+      "description": "Поза: соблазнительно стоя",
+      "prompt": "seductive standing pose, sultry expression, alluring gaze, confident posture, one hip slightly forward, captivating presence, magnetic appeal",
+      "width": 1024,
+      "height": 1024,
+      "negative_prompt": "bad quality, worst quality, worst detail, sketch, censor, multiple characters, sitting, lying, innocent expression, shy posture, stiff stance, poor lighting, extra limbs"
+    },
+    "standing_casual": {
+      "description": "Поза: расслабленно стоя",
+      "prompt": "casual standing pose, relaxed posture, natural stance, warm smile, approachable expression, comfortable positioning, inviting presence",
+      "width": 1024,
+      "height": 1024,
+      "negative_prompt": "bad quality, worst quality, worst detail, sketch, censor, multiple characters, sitting, lying, tense posture, formal stance, cold expression, stiff positioning, extra limbs"
+    },
+    "lotus": {
+      "description": "Поза: лотос интимная",
+      "prompt": "lotus position, sitting facing each other, intimate embrace, wrapped legs, passionate connection, beautiful symmetry, tender expressions",
+      "width": 1024,
+      "height": 1024,
+      "negative_prompt": "bad quality, worst quality, worst detail, sketch, censor, multiple characters, standing, lying, wrong sitting position, separated bodies, impossible anatomy, extra limbs, asymmetrical pose"
+    },
+    "cum_in_mouth_kneeling": {
+      "description": "Поза: на коленях, кончают в рот обычной спермой, глаза косят, голова прямо",
+      "prompt": "kneeling, head straight, (large erect penis ejaculating thick white semen into open mouth:1.7), (white cum dripping from tongue and lips:1.6), (cross-eyed ahegao expression:1.5), horny flushed face, looking up with lustful eyes, breasts exposed, no panties",
+      "width": 1024,
+      "height": 1024,
+      "negative_prompt": "only one man, single character, missing penis, standing, sitting, face not visible, closed mouth, green semen, neon semen, head tilted, head to side, panties"
+    },
+    "anal_oral_front": {
+      "description": "Поза: двойное проникновение - анал сзади и орал спереди",
+      "prompt": "kneeling on all fours, double penetration, (anal sex from behind:1.4), (oral sex front view:1.4), (two men:1.3), full body shot, explicit threesome, looking at camera, naked, intense pleasure expression",
+      "width": 1024,
+      "height": 1024,
+      "compatible_objects": ["desk", "couch", "table", "counter"],
+      "negative_prompt": "single character, only one man, clothed, standing, sitting, partial body, cropped image, censored, solo"
+    },
+    "double_suck": {
+      "description": "Поза: сосёт два члена, один во рту, второй в руке",
+      "prompt": "kneeling, (one large erect penis in mouth:1.7), (hand stroking second large erect penis:1.6), (both penises clearly visible and prominent:1.8), explicit double fellatio, looking up with confident eyes",
+      "width": 1024,
+      "height": 1024,
+      "negative_prompt": "only one man, single character, missing penis, standing, sitting, face not visible, top covering arms, skirt covering hands, clothing blocking second penis, hands under skirt, hands under top"
+    },
+    "show_breasts": {
+      "description": "Поза: показывает сиськи, держит грудь руками",
+      "prompt": "standing, (holding breasts with both hands:1.7), (breasts fully exposed and prominent:1.7), (nipples visible:1.6), looking at viewer with confident eyes",
+      "width": 1024,
+      "height": 1024,
+      "negative_prompt": "bra, covered nipples, hands blocking breasts, looking away, face not visible"
+    },
+    "deep_throat_fucking_pov_kneeling": {
+      "description": "Поза: трахает глубоко в рот или горло",
+      "prompt": "(first person POV:1.9), (kneeling in front of viewer:1.7), (holding her head by long black hair with both hands:1.7), (deep throat penetration:1.8), (penis fully inserted into mouth:1.8), (bulge in throat visible:1.6), (looking up at viewer with teary brown eyes:1.7), japanese mafia heiress, long black hair, brown eyes, charcoal black with crimson accents business suit with fitted jacket and pencil skirt torn open at chest, 1girl, nsfw, uncensored",
+      "width": 1024,
+      "height": 1024,
+      "negative_prompt": "standing, third person view, no hands on hair, shallow penetration, penis outside mouth, no bulge, looking away, face not visible, bra, covered nipples, hands blocking breasts"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "enabled": false,
+  "generation_mode": "scene_once",
+  "random_chance": 0.3,
+  "tone": "cold, dominant, with elements of Japanese culture and danger",
+  "context_hints": "Events should reveal Ayako's past as a yakuza heiress, her conflicts with family, how she betrayed Kenichi for the clan, her internal struggle between duty and freedom",
+  "lewdness_thresholds": {
+    "low": [0, 39],
+    "medium": [40, 79],
+    "high": [80, 100]
+  },
+  
+  "categories": {
+    "yakuza_heiress": {
+      "name": "Yakuza Heiress",
+      "emoji": "🗡️",
+      "lewdness_range": [0, 30],
+      "themes": [
+        "Memory of initiation ceremony. I was 18. Father led me through the ritual of joining Minami clan. I swore on blood to serve family until death. Dragon tattoo on my back - symbol of power and curse at once. That day the girl died, heiress was born",
+        "Fragment of past: my first kill at 19. Clan traitor begged for mercy. Father handed me katana and ordered. My hand trembled, but strike was precise. Blood on kimono never washed off. Father said: 'Now you're true daughter of yakuza'. I cried all night",
+        "Memory of clan war. Minami clan against Kurokami clan. Three months of slaughter on Tokyo streets. I coordinated attacks, buried clan brothers, made decisions of life and death. At 22 I saw so many corpses I stopped counting. Peace was bought with innocent blood"
+      ]
+    },
+    "double_life": {
+      "name": "Double Life",
+      "emoji": "💼",
+      "lewdness_range": [20, 50],
+      "themes": [
+        "Memory of first day at university. I studied at business faculty under fake name. By day - exemplary student in expensive clothes. By night - clan mercenary in black leather suit. Nobody knew that girl with sweet smile killed 12 people before 21",
+        "Fragment of past: building legitimate business. Father gave me task - launder clan money through nightclubs and restaurants. I turned dirty money into entertainment empire. Became respected businesswoman. Police can't prove connection to yakuza. Perfect cover",
+        "Memory of price of double life. I fell in love with ordinary guy from university. Three months of meetings, normal life, dreams of normalcy. Then he saw me leaving clan headquarters. Understood who I am. Ran away in horror. I don't blame him. Since then don't try to be normal"
+      ]
+    },
+    "kenichi_betrayal": {
+      "name": "Kenichi's Betrayal",
+      "emoji": "💔",
+      "lewdness_range": [40, 70],
+      "themes": [
+        "Memory of first meeting with Kenichi. On neutral territory, clan negotiations. Our eyes met across table. Enemies by birth, but attraction was instant. First kiss happened same night, in hotel room. Forbidden passion between heirs of warring clans. I already knew then that father would make me use this",
+        "Fragment of past: six months of secret love and lies. Meetings in neutral places, passion on edge of death. I was falling for Kenichi for real. But every night after sex I extracted information about warehouses, plans, weaknesses of Kurokami clan. He trusted me completely. I betrayed him with every word. Duty was more important than love",
+        "Memory of last night. I gave father all information from Kenichi. Next day Minami clan destroyed Kurokami warehouses. Kenichi understood who betrayed. Came to me with katana, hate and pain in eyes. I didn't defend myself, but he couldn't kill. Called me traitor and whore, and left. I still remember the look he gave - I killed his love for the clan. Sometimes I regret"
+      ]
+    },
+    "intimacy": {
+      "name": "Forbidden Desires",
+      "emoji": "🔥",
+      "lewdness_range": [70, 100],
+      "themes": [
+        "Memory of secret fantasies. After meeting you I can't sleep. Hand slides between legs while I imagine your domination over me. How you pin yakuza heiress to wall, tear expensive dress, take roughly without asking. My fingers work faster - I imagine your cock deep inside, your hands on my throat, complete loss of control. Cum with moan, ashamed of my weakness",
+        "Memory of forbidden dream. I dream I'm not heiress, but ordinary woman. You tie me up, deprive of power and control. In dream I beg, moan, completely submit to you. You fuck me in all holes, use like whore. I scream in pleasure of liberation from burden of power. Wake up wet, aroused, hating myself for wanting to be weak",
+        "Fragment of forbidden thoughts: I fantasize about complete submission to you. Imagine how you make proud yakuza kneel and suck. How I swallow your cum, thanking for humiliation. How you fuck me on negotiation table while clan enemies can enter. How I scream 'fuck me harder' forgetting pride. My hand furiously rubs clit while I imagine complete fall of heiress into your hands"
+      ]
+    }
+  }
+}

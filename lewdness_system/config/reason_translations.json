@@ -1,0 +1,62 @@
+{
+  "passionate_message": {
+    "ru": "Страстное сообщение",
+    "en": "Passionate message"
+  },
+  "flirting": {
+    "ru": "Флирт",
+    "en": "Flirting"
+  },
+  "positive": {
+    "ru": "Позитивное общение",
+    "en": "Positive interaction"
+  },
+  "cold_rejection": {
+    "ru": "Холодный отказ",
+    "en": "Cold rejection"
+  },
+  "neutral": {
+    "ru": "Нейтральный ответ",
+    "en": "Neutral response"
+  },
+  "interest": {
+    "ru": "Интерес к близости",
+    "en": "Interest in intimacy"
+  },
+  "reserved": {
+    "ru": "Сдержанность",
+    "en": "Reserved behavior"
+  },
+  "good_setting": {
+    "ru": "Подходящая обстановка",
+    "en": "Suitable setting"
+  },
+  "bad_setting": {
+    "ru": "Неподходящий контекст",
+    "en": "Inappropriate context"
+  },
+  "matched": {
+    "ru": "Совпало с интересами",
+    "en": "Matched interests"
+  },
+  "against": {
+    "ru": "Не по вкусу",
+    "en": "Against taste"
+  },
+  "boosted": {
+    "ru": "Усилено сложностью",
+    "en": "Boosted by difficulty"
+  },
+  "limited": {
+    "ru": "Ограничено сложностью",
+    "en": "Limited by difficulty"
+  },
+  "no_change": {
+    "ru": "Без изменений",
+    "en": "No change"
+  },
+  "change": {
+    "ru": "Изменение на",
+    "en": "Changed by"
+  }
+}

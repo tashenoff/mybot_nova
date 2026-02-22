@@ -1,0 +1,71 @@
+{
+  "id": "katya",
+  "sort_order": 21,
+  "world_id": "pioneer_camp",
+  "image": "images/katya/katya.jpeg",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "temperament": "choleric",
+  "image_prompt_template": {
+    "style": "1girl, realistic shading",
+    "base_character": {
+      "character": "soviet girl",
+      "hair_style": "hair in ponytail",
+      "hair_color": "red",
+      "eye_color": "brown",
+      "clothing_type": "white shirt with deep cleavage, red neckerchief, shorts",
+      "clothing_color": "white and red",
+      "underwear": {
+        "type": "simple soviet era underwear",
+        "color": "white cotton with red details",
+        "details": [
+          "basic cotton bra",
+          "simple cotton panties",
+          "practical design",
+          "comfortable for active lifestyle"
+        ],
+        "materials": "cotton fabric, basic elastic"
+      }
+    }
+  },
+  "available_scenes": [
+    "assembly",
+    "sports",
+    "library",
+    "disco",
+    "room",
+    "bedroom"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "deepseek/deepseek-chat-v3.1",
+    "max_tokens": 400,
+    "temperature": 0.2,
+    "top_p": 0.6,
+    "use_default": false
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 30,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "negative_prompt": "",
+        "prepend_preprompt": true
+      }
+    }
+  }
+}

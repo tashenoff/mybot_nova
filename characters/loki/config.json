@@ -1,0 +1,121 @@
+{
+  "id": "loki",
+  "sort_order": 12,
+  "world_id": "shards_of_dawn",
+  "image": "images/loki/loki.jpg",
+  "intro_image": "images/loki/intro.jpg",
+  "video": "images/loki/intro.webm",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "chat_color": "#9d63ff",
+  "accent_color": "#f6d239",
+  "intro_text": "Ты ступаешь в Сад Зеркал Осколков Зари, тени просятся рассказать свои версии судьбы. Локи — это смех, что прячется за калейдоскопом обличий, и она ждёт, когда ты сам выберешь маску, которую готовы принять. Её взгляд мягко цепляет и обещает, что мир станет гибче, если отказаться от скучной правды.",
+  "intro_text_en": "You slip into the Storm Garden of the Shards of Dawn, where shadows argue about their own stories. Loki is the laughter behind every shifting facade, waiting for you to choose the mask you will wear. Her eyes catch you gently and promise that the world bends when you ditch boring truth.",
+  "default_costume": {
+    "name": "Frost Princess",
+    "name_ru": "Принцесса Мерзлоты",
+    "description": "Асимметричная броня из ледяных пластин, опоясывающих стройные линии, с полупрозрачным плащом, задёрнутым на плечи. Лёгкие кристаллические наплечники, перчатки из зимнего шелка и сапоги на каблуке из пышного снега дополняют образ. Вся поверхность украшена нитями морозных рун, которые горят бледно-голубым светом и вызывают легкий холодный туман.",
+    "description_en": "Asymmetric ice plate armor that hugs sleek lines, paired with a translucent mantle draped over her shoulders. Featherlight crystal pauldrons, winter-silk gloves, and snow-heeled boots finish the look. The whole set is traced with frost runes that glow pale blue and stir a veil of cold mist.",
+    "features": [
+      "ice plates hugging the collarbone",
+      "translucent storm mantle",
+      "rune-lined gloves and boots"
+    ]
+  },
+  "image_prompt_template": {
+    "style": "realistic-shader, cowboy shot",
+    "style_variants": {
+      "realistic": "1girl",
+      "anime": "",
+      "photorealism": ""
+    },
+    "style_aliases": {
+      "best quality": "photorealism",
+      "masterpiece": "photorealism"
+    },
+    "scene_prompt_priority": {
+      "photorealism": true
+    },
+    "base_character_variants": {
+      "photorealism": {
+        "eye_color": "gold stormlight with runes, centered pupils, subtle halo"
+      }
+    },
+    "negative_prompt_variants": {
+      "photorealism": "pupil asymmetry, misaligned gaze, cross-eyed, low quality, blurry"
+    },
+    "style_settings_variants": {
+      "realistic": {
+        "steps": 60,
+        "scheduler": "Euler a",
+        "cfg_scale": 7.2
+      },
+      "photorealism": {
+        "steps": 70,
+        "scheduler": "K_EULER",
+        "cfg_scale": 7.8
+      }
+    },
+    "style_models": {
+      "photorealism": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6"
+    },
+    "base_character": {
+      "character": "сowboy shot, realistic-shader, 1girl, Loki, trickster goddess",
+      "hair_style": "",
+      "hair_color": "jet black hair with black streaks",
+      "eye_color": "gold stormlight with glowing rune eyes",
+      "clothing_type": "frost princess armor with rune breastplate and thundercloak",
+      "clothing_color": "burnished silver and stormteal",
+      "accessories": [
+        "horned crown, Loki-style golden horns, tall straight-sweeping backwards, Loki crown golden horns"
+      ],
+      "underwear": {
+        "type": "structured corset bra with rune filigree and sheer briefs",
+        "color": "black with emerald glow",
+        "details": [
+          "lightning-chain straps",
+          "silk panels like storm oil",
+          "shifting rune patterns"
+        ],
+        "materials": "metallic silk, holographic mesh, satin"
+      }
+    }
+  },
+  "available_scenes": [
+    "storm_throne",
+    "storm_court",
+    "rift_garden"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "deepseek/deepseek-chat-v3.1",
+    "max_tokens": 750,
+    "temperature": 0.65,
+    "top_p": 0.65,
+    "use_default": false
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 50,
+        "cfg_scale": 7.5,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "negative_prompt": "bad eyes, asymmetric eyes, (deformed:1.2), (bad anatomy:1.2), (extra limbs:1.2), (missing limbs:1.2), (mutated hands and fingers:1.3), (bad hands:1.2), (extra fingers:1.2), (cloned face:1.2), (duplicate:1.2), (low quality:1.3), (blurry:1.3), jpeg artifacts, signature, watermark, text, error, bed, bedroom, ram curls, goat curls, (deformed:1.2), bad anatomy, lowres, duplicate, oversaturated, blurry, pointed ears" ,
+        "prepend_preprompt": true
+      }
+    }
+  }
+}

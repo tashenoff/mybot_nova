@@ -1,0 +1,121 @@
+{
+  "id": "aether",
+  "sort_order": 13,
+  "world_id": "forbidden_academy",
+  "image": "images/aether/aether.jpg",
+  "intro_image": "images/aether/intro.jpg",
+  "video": "images/aether/intro.webm",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "chat_color": "#9370db",
+  "accent_color": "#ffb6c1",
+  "intro_text": "Ты входишь в Запретную Академию, где магия смешивается с запретными желаниями. Эфир — это эльфийский студент с женственной грацией, чьи прикосновения обещают растворить все барьеры. Его взгляд обещает, что в этой академии желания становятся реальностью, если ты позволишь себе поддаться соблазну.",
+  "intro_text_en": "You enter the Forbidden Academy, where magic blends with forbidden desires. Aether is an elven student with feminine grace, whose touches promise to dissolve all barriers. His gaze promises that in this academy, desires become reality if you allow yourself to succumb to temptation.",
+  "default_costume": {
+    "name": "Enchanted Robes",
+    "name_ru": "Зачарованные Робь",
+    "description": "Легкие академические робы из шелка с эльфийскими узорами, украшенные мерцающими кристаллами и тонкими цепочками. Высокие сапоги с каблуком, перчатки из мягкой кожи и пояс с магическими рунами дополняют образ. Вся одежда меняет цвет в зависимости от эмоций, создавая иллюзию движения.",
+    "description_en": "Light academic robes made of silk with elven patterns, adorned with shimmering crystals and delicate chains. High-heeled boots, soft leather gloves, and a belt with magical runes complete the look. The entire outfit changes color depending on emotions, creating an illusion of movement.",
+    "features": [
+      "silk robes with elven patterns",
+      "shimmering crystal accents",
+      "high-heeled boots and leather gloves"
+    ]
+  },
+  "image_prompt_template": {
+    "style": "realistic-shader, cowboy shot",
+    "style_variants": {
+      "realistic": "1boy",
+      "anime": "",
+      "photorealism": ""
+    },
+    "style_aliases": {
+      "best quality": "photorealism",
+      "masterpiece": "photorealism"
+    },
+    "scene_prompt_priority": {
+      "photorealism": true
+    },
+    "base_character_variants": {
+      "photorealism": {
+        "eye_color": "amethyst with glowing runes, centered pupils, subtle halo"
+      }
+    },
+    "negative_prompt_variants": {
+      "photorealism": "pupil asymmetry, misaligned gaze, cross-eyed, low quality, blurry"
+    },
+    "style_settings_variants": {
+      "realistic": {
+        "steps": 60,
+        "scheduler": "Euler a",
+        "cfg_scale": 7.2
+      },
+      "photorealism": {
+        "steps": 70,
+        "scheduler": "K_EULER",
+        "cfg_scale": 7.8
+      }
+    },
+    "style_models": {
+      "photorealism": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6"
+    },
+    "base_character": {
+      "character": "cowboy shot, realistic-shader, 1boy, Aether, elven femboy student",
+      "hair_style": "",
+      "hair_color": "long silver hair with amethyst highlights",
+      "eye_color": "amethyst with glowing rune eyes",
+      "clothing_type": "enchanted academic robes with rune embroidery and crystal cloak",
+      "clothing_color": "deep purple and silver",
+      "accessories": [
+        "pointed elven ears, crystal earrings, Aether-style enchanted circlet, tall sweeping backwards, Aether circlet crystal earrings"
+      ],
+      "underwear": {
+        "type": "structured corset top with rune filigree and sheer shorts",
+        "color": "purple with crystal glow",
+        "details": [
+          "silk-chain straps",
+          "velvet panels like enchanted fabric",
+          "shifting rune patterns"
+        ],
+        "materials": "enchanted silk, holographic mesh, satin"
+      }
+    }
+  },
+  "available_scenes": [
+    "academy_library",
+    "enchanted_garden",
+    "illusion_chamber"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "deepseek/deepseek-chat-v3.1",
+    "max_tokens": 750,
+    "temperature": 0.65,
+    "top_p": 0.65,
+    "use_default": false
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 50,
+        "cfg_scale": 7.5,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "negative_prompt": "bad eyes, asymmetric eyes, (deformed:1.2), (bad anatomy:1.2), (extra limbs:1.2), (missing limbs:1.2), (mutated hands and fingers:1.3), (bad hands:1.2), (extra fingers:1.2), (cloned face:1.2), (duplicate:1.2), (low quality:1.3), (blurry:1.3), jpeg artifacts, signature, watermark, text, error, bed, bedroom, ram curls, goat curls, (deformed:1.2), bad anatomy, lowres, duplicate, oversaturated, blurry, pointed ears" ,
+        "prepend_preprompt": true
+      }
+    }
+  }
+}

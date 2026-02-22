@@ -1,0 +1,74 @@
+{
+  "id": "satyr_girl",
+  "sort_order": 52,
+  "world_id": "olympus",
+  "image": "images/satyr_girl/satyr_girl.jpg",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "image_prompt_template": {
+    "style": "1girl, (semi-realistic:0.2), masterpiece, shallow depth of field, Greek mythology aesthetic",
+    "base_character": {
+      "character": "satyr girl",
+      "hair_style": "long wavy",
+      "hair_color": "chestnut brown",
+      "eye_color": "amber golden",
+      "clothing_type": "short green leaf wrap with vine straps",
+      "clothing_color": "green and brown",
+      "underwear": {
+        "type": "minimal natural lingerie",
+        "color": "earth tones",
+        "details": [
+          "leaf patterns",
+          "natural fibers",
+          "flower decorations"
+        ],
+        "materials": "silk, leaves, vines"
+      },
+      "accessories": [
+        "small curved horns",
+        "flower crown",
+        "goat legs with brown fur from knees down only",
+        "fluffy tail",
+        "smooth human skin on body and thighs"
+      ]
+    }
+  },
+  "available_scenes": [
+    "satyr_forest",
+    "satyr_spring",
+    "satyr_cave",
+    "satyr_feast"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "deepseek/deepseek-chat-v3.1",
+    "max_tokens": 400,
+    "temperature": 0.2,
+    "top_p": 0.6,
+    "use_default": false
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 40,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "negative_prompt": "furry body, hairy butt, bad eyes, extra legs",
+        "prepend_preprompt": true
+      }
+    }
+  }
+}

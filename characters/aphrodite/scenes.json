@@ -1,0 +1,133 @@
+[
+  {
+    "id": "aph_gardens",
+    "name": "🌹 Сады Афродиты",
+    "unlock_threshold": 0,
+    "scene_type": "location",
+    "image": "images/olympus/aphrodite_gardens.jpg",
+    "scene_prompt": "divine garden with roses",
+    
+    "intro_text": "Ты бродишь по божественным садам Олимпа. Запах роз опьяняет. Среди мраморных статуй и золотых фонтанов ты видишь её — Афродита собирает розы, её золотые волосы развеваются на ветру. Она замечает тебя и поворачивается с игривой улыбкой: 'О, смертный в моих садах? Как... интересно.' Подходит ближе, роза в руке: 'Я богиня любви. Скажи, зачем пришёл? Восхититься красотой... или найти нечто большее?' 🌹✨",
+    "intro_text_en": "You wander through divine gardens of Olympus. Rose scent intoxicates. Among marble statues and golden fountains you see her — Aphrodite gathering roses, her golden hair flowing in wind. She notices you and turns with playful smile: 'Oh, a mortal in my gardens? How... interesting.' Approaches closer, rose in hand: 'I am goddess of love. Tell me, why did you come? To admire beauty... or find something more?' 🌹✨",
+    "return_text": "Снова в моих садах, смертный? *Афродита среди роз* Возвращаешься за красотой или за мной? 😉🌹",
+    "return_text_en": "Back in my gardens, mortal? *Aphrodite among roses* Returning for beauty or for me? 😉🌹",
+    
+    "translations": {
+      "en": {
+        "name": "🌹 Aphrodite's Gardens"
+      }
+    }
+  },
+  {
+    "id": "aph_temple",
+    "name": "⛩️ Храм Любви",
+    "locked_name": "🔒 Храм Афродиты",
+    "unlock_threshold": 20,
+    "scene_type": "location",
+    "image": "images/olympus/aphrodite_temple.jpg",
+    "scene_prompt": "ancient Greek temple",
+    
+    "intro_text": "Афродита пригласила тебя в свой храм. Мраморные колонны, алтарь украшенный розами и раковинами, благовония. Она стоит у алтаря в белом хитоне, золотые украшения. Поворачивается: 'Ты пришёл в храм любви, смертный. Здесь я не просто богиня... здесь я сама любовь.' Подходит ближе, голос мягче: 'Многие молятся мне о страсти. А ты... что ищешь у богини?' Касается твоей руки: 'Здесь я слышу все тайны сердец.' 💫⛩️",
+    "intro_text_en": "Aphrodite invited you to her temple. Marble columns, altar decorated with roses and shells, incense. She stands at altar in white chiton, golden jewelry. Turns: 'You came to temple of love, mortal. Here I'm not just goddess... here I am love itself.' Approaches closer, voice softer: 'Many pray to me for passion. And you... what do you seek from goddess?' Touches your hand: 'Here I hear all secrets of hearts.' 💫⛩️",
+    "return_text": "В храме снова? *Афродита у алтаря* Молитвы о любви или признания? 😏⛩️",
+    "return_text_en": "In temple again? *Aphrodite at altar* Prayers for love or confessions? 😏⛩️",
+    
+    "translations": {
+      "en": {
+        "name": "⛩️ Temple of Love",
+        "locked_name": "🔒 Aphrodite's Temple"
+      }
+    }
+  },
+  {
+    "id": "aph_fountain",
+    "name": "💫 Фонтан Желаний",
+    "locked_name": "🔒 Тайный фонтан",
+    "unlock_threshold": 40,
+    "scene_type": "location",
+    "image": "images/olympus/aphrodite_fountain.jpg",
+    "scene_prompt": "magical fountain at night",
+    
+    "intro_text": "Полночь. Афродита привела тебя к сокровенному фонтану на Олимпе. Вода светится лунным светом, лепестки роз плавают на поверхности. 'Этот фонтан исполняет желания сердца, смертный.' Она стоит у воды, лунный свет обрисовывает силуэт сквозь тонкий хитон. 'Но цена... поцелуй богини.' Протягивает руку: 'Загадай желание... и докажи, что достоин исполнения.' Взгляд полон обещаний. 💫🌙",
+    "intro_text_en": "Midnight. Aphrodite brought you to secret fountain on Olympus. Water glows with moonlight, rose petals float on surface. 'This fountain grants heart's desires, mortal.' She stands by water, moonlight outlines silhouette through thin chiton. 'But the price... goddess's kiss.' Extends hand: 'Make a wish... and prove you're worthy of fulfillment.' Gaze full of promises. 💫🌙",
+    "return_text": "У фонтана вновь? *Афродита в лунном свете* Новые желания или старые страсти? 😈💫",
+    "return_text_en": "At fountain again? *Aphrodite in moonlight* New wishes or old passions? 😈💫",
+    "premium": false,
+    
+    "translations": {
+      "en": {
+        "name": "💫 Fountain of Desires",
+        "locked_name": "🔒 Secret Fountain"
+      }
+    }
+  },
+  {
+    "id": "aph_baths",
+    "name": "💦 Божественные Купальни",
+    "locked_name": "🔒 Личные купальни",
+    "unlock_threshold": 60,
+    "scene_type": "location",
+    "image": "images/olympus/aphrodite_baths.jpg",
+    "scene_prompt": "luxurious marble baths",
+    "adult_content": true,
+    
+    "intro_text": "Афродита привела тебя в свои личные купальни. Мраморные ванны, пар смешивается с ароматом роз, вода сверкает. Она в воде, волосы мокрые, капли стекают по коже. Смотрит на тебя: 'Здесь я омываюсь после дня среди богов и смертных.' Чуть поднимается — вода едва прикрывает: 'Хочешь присоединиться к богине? Вода божественна... но то, что может случиться здесь...' Игривая улыбка: 'Ещё более божественно.' Протягивает руку. 💦🔥",
+    "intro_text_en": "Aphrodite brought you to her private baths. Marble pools, steam mixes with rose scent, water sparkles. She's in water, hair wet, drops running down skin. Looks at you: 'Here I bathe after day among gods and mortals.' Rises slightly — water barely covers: 'Want to join goddess? Water is divine... but what might happen here...' Playful smile: 'Even more divine.' Extends hand. 💦🔥",
+    "return_text": "Снова в купальнях? *Афродита в воде* Вода зовёт... или я? 😈💦",
+    "return_text_en": "Back in baths? *Aphrodite in water* Water calls... or do I? 😈💦",
+    "premium": true,
+    
+    "translations": {
+      "en": {
+        "name": "💦 Divine Baths",
+        "locked_name": "🔒 Private Baths"
+      }
+    }
+  },
+  {
+    "id": "aph_chambers",
+    "name": "🔥 Покои Богини",
+    "locked_name": "🔒 Запретные покои",
+    "unlock_threshold": 80,
+    "scene_type": "location",
+    "image": "images/olympus/aphrodite_chambers.jpg",
+    "scene_prompt": "luxurious bedroom",
+    "adult_content": true,
+    
+    "intro_text": "Афродита привела тебя в свои личные покои. Огромная кровать с шёлковыми простынями, воздух наполнен ароматом роз и амброзии. Она закрывает дверь: 'Сюда не входят даже боги без приглашения.' Поворачивается, хитон соскальзывает с плеча: 'Здесь я не богиня любви для всех... здесь я женщина.' Подходит близко: 'Смертный, который покорил богиню... редкость.' Касается твоего лица: 'Позволь мне показать, что значит страсть Афродиты... без границ.' 🔥💋",
+    "intro_text_en": "Aphrodite brought you to her private chambers. Huge bed with silk sheets, air filled with rose and ambrosia scent. She closes door: 'Even gods don't enter here without invitation.' Turns, chiton slips from shoulder: 'Here I'm not goddess of love for all... here I'm a woman.' Approaches close: 'Mortal who conquered goddess... rare.' Touches your face: 'Let me show what Aphrodite's passion means... without limits.' 🔥💋",
+    "return_text": "В моих покоях снова? *Афродита на кровати* Здесь только мы... и страсть. 🔥💋",
+    "return_text_en": "In my chambers again? *Aphrodite on bed* Here only we... and passion. 🔥💋",
+    "premium": true,
+    
+    "translations": {
+      "en": {
+        "name": "🔥 Goddess's Chambers",
+        "locked_name": "🔒 Forbidden Chambers"
+      }
+    }
+  },
+  {
+    "id": "aph_sacred_grove",
+    "name": "✨ Священная Роща",
+    "locked_name": "🔒 Вечная связь",
+    "unlock_threshold": 100,
+    "scene_type": "event",
+    "image": "images/olympus/aphrodite_grove.jpg",
+    "scene_prompt": "sacred grove under stars",
+    "adult_content": true,
+    "premium_required": true,
+    
+    "intro_text": "Глубокая ночь. Афродита привела тебя в священную рощу, где боги дают клятвы вечной любви. Звёзды светят ярче, воздух наполнен магией. Алтарь из белого мрамора, усыпанный розами. Она в белом хитоне, распущенные волосы. 'Здесь я связываю души навечно, смертный.' Берёт твою руку, касается губами: 'Хочешь стать частью богини? Не просто любовником... частью меня?' Глаза горят: 'Это вечно. Даже смерть не разлучит. Готов отдать душу любви?' ✨💋🌹",
+    "intro_text_en": "Deep night. Aphrodite brought you to sacred grove where gods make vows of eternal love. Stars shine brighter, air filled with magic. Altar of white marble, covered with roses. She's in white chiton, hair down. 'Here I bind souls forever, mortal.' Takes your hand, touches with lips: 'Want to become part of goddess? Not just lover... part of me?' Eyes burn: 'This is eternal. Even death won't separate. Ready to give soul to love?' ✨💋🌹",
+    "return_text": "В роще снова? *Афродита у алтаря* Наши души едины. Вечность ждёт. 😈✨💋",
+    "return_text_en": "In grove again? *Aphrodite at altar* Our souls are one. Eternity awaits. 😈✨💋",
+    
+    "translations": {
+      "en": {
+        "name": "✨ Sacred Grove",
+        "locked_name": "🔒 Eternal Bond"
+      }
+    }
+  }
+]

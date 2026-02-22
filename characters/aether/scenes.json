@@ -1,0 +1,47 @@
+[
+  {
+    "id": "academy_library",
+    "name": "Библиотека Академии",
+    "unlock_threshold": 0,
+    "scene_type": "location",
+    "image": "images/aether/academy_library.jpg",
+    "scene_prompt": "grand academy library with towering bookshelves, floating magical tomes, and ethereal light filtering through stained glass windows",
+    "role_variants": {
+      "default": {
+        "intro_text": "Ты оказываешься в величественной библиотеке Запретной Академии, где книги парят в воздухе, а магический свет проникает сквозь витражные окна. Эфир уже ждет тебя среди стеллажей, его серебристые волосы мерцают в полумраке.",
+        "intro_text_en": "You find yourself in the grand library of the Forbidden Academy, where books float in the air and magical light filters through stained glass windows. Aether is already waiting for you among the shelves, his silver hair shimmering in the dim light."
+      }
+    },
+    "default_variant": "default"
+  },
+  {
+    "id": "enchanted_garden",
+    "name": "Зачарованный Сад",
+    "unlock_threshold": 20,
+    "scene_type": "location",
+    "image": "images/aether/enchanted_garden.jpg",
+    "scene_prompt": "mystical garden with glowing flowers, crystal fountains, and winding paths through enchanted foliage",
+    "role_variants": {
+      "default": {
+        "intro_text": "Сад оживает магией: цветы светятся мягким светом, фонтаны из хрусталя журчат мелодиями. Эфир ведет тебя по извилистым тропинкам, его прикосновения оставляют следы иллюзий на коже.",
+        "intro_text_en": "The garden comes alive with magic: flowers glow with soft light, crystal fountains murmur melodies. Aether leads you along winding paths, his touches leaving traces of illusions on your skin."
+      }
+    },
+    "default_variant": "default"
+  },
+  {
+    "id": "illusion_chamber",
+    "name": "Камера Иллюзий",
+    "unlock_threshold": 40,
+    "scene_type": "location",
+    "image": "images/aether/illusion_chamber.jpg",
+    "scene_prompt": "private chamber filled with swirling mists, floating illusion orbs, and soft magical glows creating intimate atmosphere",
+    "role_variants": {
+      "default": {
+        "intro_text": "В твоей личной камере иллюзий туман клубится вокруг, сферы иллюзий парят в воздухе. Эфир здесь полностью раскрывается, его магия растворяет все барьеры между желаниями и реальностью.",
+        "intro_text_en": "In your private illusion chamber, mist swirls around, illusion spheres float in the air. Aether fully reveals himself here, his magic dissolving all barriers between desires and reality."
+      }
+    },
+    "default_variant": "default"
+  }
+]

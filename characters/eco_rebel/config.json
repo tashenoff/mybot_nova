@@ -1,0 +1,74 @@
+{
+  "id": "eco_rebel",
+  "sort_order": 7,
+  "world_id": "city_of_sin",
+  "image": "images/eco_rebel/eco_rebel.jpg",
+  "intro_image": "images/eco_rebel/eco_rebel_intro.jpg",
+  "video": "/images/eco_rebel/eco_rebel.webm",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "chat_color": "#376b43",
+  "accent_color": "#f8f45e",
+  "image_prompt_template": {
+    "style": "1girl, realistic shading, cinematic, detailed, solarpunk cyberpunk, cowboy shot",
+    "base_character": {
+      "character": "sexy futuristic eco-activist",
+      "hair_style": "short vine dreads",
+      "hair_color": "",
+      "eye_color": "glowing green",
+      "clothing_type": "one-leg leggings, solar-panel crop top",
+      "clothing_color": "",
+      "underwear": {
+        "type": "black lace bra with thin straps and lace panties",
+        "color": "deep black with dark purple or burgundy accents",
+        "details": [
+          "lace with pentagram or lunar phase patterns",
+          "bra metallic crescent moon pendant chains instead of some straps",
+          "panties with side ties or leather straps",
+          "subtle occult symbol embroidery (stars, runes, snakes)"
+        ],
+        "materials": "lace for elegance, leather or satin inserts for edginess, metallic chains or studs for alt vibe"
+      }
+    }
+  },
+  "available_scenes": [
+    "ecocity",
+    "ecoroof",
+    "ecosafe",
+    "ecopenth",
+    "ecopriv",
+    "ecoblood"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "deepseek/deepseek-chat-v3.1",
+    "max_tokens": 800,
+    "temperature": 0.8,
+    "top_p": 0.6,
+    "use_default": false
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 60,
+        "cfg_scale": 8,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "negative_prompt": "",
+        "prepend_preprompt": true
+      }
+    }
+  }
+}

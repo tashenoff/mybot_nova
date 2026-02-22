@@ -1,0 +1,75 @@
+{
+  "id": "yume",
+  "sort_order": 14,
+  "world_id": "city_of_sin",
+  "image": "images/geisha/ggg.jpg",
+  "video": "/images/geisha/ggg.webm",
+  "intro_image": "images/geisha/intro.png",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "chat_color": "#1a1a2e",
+  "accent_color": "#ff69b4",
+  "image_prompt_template": {
+    "style": "1girl, semi-realistic, masterpiece, shallow depth of field",
+    "base_character": {
+      "character": "traditional geisha in modern Tokyo",
+      "hair_style": "traditional geisha updo with ornaments",
+      "hair_color": "silver pink",
+      "eye_color": "violet",
+      "clothing_type": "elegant silk kimono",
+      "clothing_color": "dark navy blue with pink accents and sakura patterns",
+      "underwear": {
+        "type": "traditional silk undergarments",
+        "color": "dark navy blue with pink lace accents",
+        "materials": "silk, lace"
+      }
+    }
+  },
+  "lewdness_variants": {
+    "clothing": {
+      "threshold": 60,
+      "high": "yukata loosely worn, hair down",
+      "description": "При высокой близости снимает гейша-причёску, распускает волосы, носит лёгкую юкату"
+    }
+  },
+  "available_scenes": [
+    "teahouse",
+    "garden",
+    "chamber",
+    "onsen",
+    "bedroom",
+    "vault"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "z-ai/glm-4.5",
+    "max_tokens": 2500,
+    "temperature": 0.9,
+    "top_p": 0.95,
+    "use_default": true
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 40,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "negative_prompt": "",
+        "prepend_preprompt": true
+      }
+    }
+  }
+}

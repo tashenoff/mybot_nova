@@ -1,0 +1,74 @@
+{
+  "id": "ayako",
+  "sort_order": 1,
+  "world_id": "city_of_sin",
+  "image": "images/yakudza/ayako.jpg",
+  "intro_image": "images/yakudza/ayako_intro.jpg",
+  "video": "/images/yakudza/ayako.webm",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "chat_color": "#1c1924",
+  "accent_color": "#aa4967",
+  "image_prompt_template": {
+    "style": "1girl, realistic shading",
+    "base_character": {
+      "character": "",
+      "hair_style": "long loose hair",
+      "hair_color": "black",
+      "eye_color": "brown",
+      "clothing_type": "business style",
+      "clothing_color": "white blouse, black skirt and stockings",
+      "underwear": {
+        "type": "black lace bra with thin straps and lace panties",
+        "color": "deep black with dark purple or burgundy accents",
+        "details": [
+          "lace with pentagram or lunar phase patterns",
+          "bra metallic crescent moon pendant chains instead of some straps",
+          "panties with side ties or leather straps",
+          "subtle occult symbol embroidery (stars, runes, snakes)"
+        ],
+        "materials": "lace for elegance, leather or satin inserts for edginess, metallic chains or studs for alt vibe"
+      }
+    }
+  },
+  "available_scenes": [
+    "ayclub",
+    "ayroof",
+    "aysafe",
+    "aypenth",
+    "aypriv",
+    "ayblood"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "deepseek/deepseek-chat-v3.1",
+    "max_tokens": 800,
+    "temperature": 0.8,
+    "top_p": 0.6,
+    "use_default": false
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 60,
+        "cfg_scale": 8,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "negative_prompt": "",
+        "prepend_preprompt": true
+      }
+    }
+  }
+}

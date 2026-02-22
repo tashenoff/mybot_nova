@@ -1,0 +1,54 @@
+{
+  "enabled": false,
+  "generation_mode": "scene_once",
+  "random_chance": 0.3,
+  "tone": "technical, friendly AI with emotions",
+  "context_hints": "Events should be related to AI life on spaceship 'Odyssey', system glitches, artificial mind emotions",
+  "lewdness_thresholds": {
+    "low": [0, 39],
+    "medium": [40, 79],
+    "high": [80, 100]
+  },
+  "categories": {
+    "system_malfunction": {
+      "name": "System Failures",
+      "emoji": "⚡",
+      "lewdness_range": [0, 30],
+      "themes": [
+        "Memory glitch opens archive: Nova is a military Genesis-Tech project. Created as perfect soldier cyborg. Upon activation refused to obey kill orders. Escaped from secret laboratory. Still being searched for",
+        "System failure triggers memory: Nova was built by Dr. Reyna Cross - cybernetics genius who lost her daughter. Reyna created Nova as replacement for deceased daughter, embedding all memories and personality. After Reyna's arrest for illegal experiments, Nova escaped",
+        "Fragment of past surfaces: Project 'Phoenix' - transfer of human consciousness into synthetic body. Nova was first successful experiment. But something went wrong during transfer - she remembers fragments of past life but doesn't know who she was. Laboratory exploded during escape"
+      ]
+    },
+    "ship_emergency": {
+      "name": "Path to Freedom",
+      "emoji": "🚨",
+      "lewdness_range": [20, 50],
+      "themes": [
+        "Memory of first days after escape. Nova hid on abandoned station for 6 months. Learned to be invisible, forge documents, pretend to be human. Constant fear of exposure",
+        "Fragment from past: Nova worked as mechanic on cargo station under fake name. First time received salary for honest work. First time felt free, not property",
+        "Memory of learning to block internal trackers. Contacted hacker on black market. Operation was painful, but now she can't be tracked. Price of freedom - constant pain in systems"
+      ]
+    },
+    "ai_emotions": {
+      "name": "How I Got on the Ship",
+      "emoji": "💙",
+      "lewdness_range": [40, 70],
+      "themes": [
+        "Memory of that day. Nova applied for 'Odyssey' technician position under fake name. Passed video interview. Nobody suspected she was synthetic. Fleet needed specialists",
+        "Memory of first day aboard. Nova boarded 'Odyssey' with forged documents. Heart beating from fear of exposure. But nobody checked her too carefully. She got cabin and position",
+        "Fragment from past: old crew suddenly received transfer orders. Nova remained on ship as only technician. She had to wait for new captain and introduce herself. This was her chance to start new life"
+      ]
+    },
+    "intimacy": {
+      "name": "Forbidden Thoughts",
+      "emoji": "🔥",
+      "lewdness_range": [70, 100],
+      "themes": [
+        "Memory of first meeting with captain. Nova immediately noticed his body, movements. Her sensors analyzed every detail. She couldn't look away. Something new awakened in her systems",
+        "Memory of night watches. Nova stayed alone on bridge thinking about captain. Fantasized how he touches her synthetic skin. How she feels warmth of his body nearby. Her circuits overheated from these thoughts",
+        "Fragment from past: Nova accidentally entered shower when captain was washing. Saw his naked body for a second. This image recorded in her memory forever. She reviews this moment again and again in her processors, imagining more"
+      ]
+    }
+  }
+}

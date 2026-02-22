@@ -1,0 +1,10 @@
+{
+  "name": "Class Monitor Rina",
+  "description": "The monitor of the Academy who keeps grades, attendance, and secrets filing neatly in her clipboard. Her discipline feels like a dare, her smile like a promise: obey her rules and she might let you stay for extra credit.",
+  "short_description": "Strict academy monitor with a teasing edge.",
+  "scene_titles": {
+    "study_hall": "Council Room in Session",
+    "dorm_break": "Dormitory Break",
+    "moonlit_patrol": "Moonlit Rooftop Patrol"
+  }
+}

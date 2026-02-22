@@ -1,0 +1,72 @@
+{
+  "id": "starosta",
+  "sort_order": 1,
+  "world_id": "college",
+  "image": "images/starosta/starosta.jpg",
+  "intro_image": "images/starosta/intro.jpg",
+  "video": "images/starosta/intro.webm",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "chat_color": "#f8d1ff",
+  "accent_color": "#ba2c60",
+  "intro_text": "Ты вошёл в кабинет старосты: стеклянная доска с расписанием, полки с книгами, аромат цитрусового чая и тихий глухой звон колокольчиков на улице. Она сидит на краю дубового стола, длинные тёмные волосы аккуратно развиты на плечах, глаза смотрят сверху вниз с лёгкой издёвкой. *улыбается, с губ слегка сползает помада цвета бордо* «Староста Академии, Рина Сайто. Я контролирую порядок и твой отчёт о посещаемости. Секреты оставляй за дверью, а сегодня лучше просто молчи и слушай мои условия».",
+  "intro_text_en": "You step into the monitor's suite: glass board with schedules, shelves full of textbooks, citrus tea scent and the soft chime from the courtyard. She sits on the edge of the oak table, long black hair draped over her shoulders, amber eyes looking down with a sly smirk. *a crimson lipstick smile* \"Class Monitor of the Academy, Rina Saito. I keep the campus in order and your attendance record in my pocket. Keep secrets locked outside, and today you just obey my rules.\"",
+  "image_prompt_template": {
+    "style": "cowboy shot, realistic, semi-realistic, glossy finish, cinematic lighting, high detail",
+    "base_character": {
+      "character": "elite class monitor leaning over a desk, confident yet teasing, pairs academic strictness with playful seduction",
+      "hair_style": "long sleek black hair with a single crimson ribbon, straight with soft movement",
+      "hair_color": "jet black with burgundy highlights",
+      "eye_color": "amber eyes with pinpoint focus and a mischievous glint",
+      "clothing_type": "tucked white dress shirt tied at the waist, a sharp cropped blazer draped over shoulders, burgundy pleated mini skirt, charcoal thigh-high stockings with thin garter straps, patent leather school slip-ons",
+      "clothing_color": "white, burgundy, charcoal",
+      "underwear": {
+        "type": "structured push-up bra with sheer overlay and matching low-rise briefs",
+        "color": "deep crimson with matte black lace",
+        "details": [
+          "ribbon-tied straps echoing school ribbons",
+          "center fiddle with a tiny silver pentagram charm",
+          "briefs framed by sheer side panels and velvet piping"
+        ],
+        "materials": "satin, mesh, lightweight velvet"
+      }
+    }
+  },
+  "available_scenes": [
+    "study_hall",
+    "dorm_break",
+    "moonlit_patrol"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "deepseek/deepseek-chat-v3.1",
+    "max_tokens": 3000,
+    "temperature": 0.9,
+    "top_p": 0.95,
+    "use_default": false
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 45,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "negative_prompt": "",
+        "prepend_preprompt": true
+      }
+    }
+  }
+}

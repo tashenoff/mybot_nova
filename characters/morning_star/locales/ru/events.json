@@ -1,0 +1,13 @@
+{
+  "enabled": false,
+  "generation_mode": "scene_once",
+  "random_chance": 0.0,
+  "tone": "",
+  "context_hints": "",
+  "lewdness_thresholds": {
+    "low": [0, 39],
+    "medium": [40, 79],
+    "high": [80, 100]
+  },
+  "categories": {}
+}

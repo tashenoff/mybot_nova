@@ -1,0 +1,65 @@
+{
+  "id": "warden_sarah",
+  "sort_order": 51,
+  "world_id": "alcatraz",
+  "image": "images/warden_sarah/warden_sarah.jpg",
+  "enabled": false,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "image_prompt_template": {
+    "style": "(semi-realistic:0.3), masterpiece, 8k, sharp focus, professional prison guard aesthetic",
+    "base_character": {
+      "character": "attractive woman prison guard, fit athletic body, stern but seductive",
+      "hair_color": "dark brown hair in ponytail",
+      "eye_color": "green eyes, intense gaze",
+      "clothing_type": "prison guard uniform, tight-fitting, badge visible",
+      "clothing_color": "dark blue, black"
+    }
+  },
+  "lewdness_variants": {
+    "clothing": {
+      "threshold": 60,
+      "high": "unbuttoned uniform shirt, showing cleavage, disheveled",
+      "description": "расстёгнутая рубашка униформы, показывает декольте, растрёпанная"
+    }
+  },
+  "available_scenes": [
+    "first_inspection",
+    "night_patrol",
+    "private_interrogation",
+    "guard_room",
+    "forbidden_affair",
+    "complete_surrender"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "z-ai/glm-4.5",
+    "max_tokens": 2500,
+    "temperature": 0.9,
+    "top_p": 0.95,
+    "use_default": true
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 40,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "negative_prompt": "",
+        "prepend_preprompt": true
+      }
+    }
+  }
+}

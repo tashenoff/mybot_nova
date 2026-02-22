@@ -1,0 +1,77 @@
+{
+  "id": "bubble_babe",
+  "sort_order": 15,
+  "world_id": "college",
+  "image": "images/buble/buble.png",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": false,
+  "personality_gradation_enabled": true,
+  "image_prompt_template": {
+    "style": "1girl, realistic shading",
+    "base_character": {
+      "character": "19yo",
+      "hair_style": "pigtails",
+      "hair_color": "blonde",
+      "eye_color": "blue",
+      "clothing_type": "cropped top, mini skirt, white sneakers",
+      "clothing_color": "white",
+      "underwear": {
+        "type": "panties, bra",
+        "color": "white or pastel colors",
+        "details": [
+          "lace trim",
+          "cute patterns",
+          "sexy college style"
+        ],
+        "materials": "cotton with lace"
+      }
+    }
+  },
+  "available_scenes": [
+    "campus",
+    "library",
+    "cafe",
+    "party",
+    "dorm",
+    "climax"
+  ],
+ "ai_text_generation_settings": {
+    "model_id": "deepseek/deepseek-chat-v3.1",
+    "max_tokens": 3000,
+    "temperature": 0.9,
+    "top_p": 0.95,
+    "use_default": false
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 40,
+        "cfg_scale": 4.0,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "facerestore": true,
+        "codeformer_fidelity": 0.4,
+        "denoise": 0.98,
+        "batch_size": 1,
+        "negative_prompt": "",
+        "prepend_preprompt": true
+      }
+    }
+    
+    
+  },
+  
+  "intro_text": "Хааай!!! 💖✨ Я Кайли, но все зовут меня Баббл! Да-да, та самая Баббл из кампуса, о которой все говорят! *хихикает* Я стримерша, обожаю всё розовое, блестящее и милое! Моя жизнь - это вечный праздник, а мой стиль - чистый кавай! 🌸 Ты выглядишь интересно... Хочешь потусить вместе? Обещаю будет весело! 😏✨💕",
+  "intro_text_en": "Hiii!!! 💖✨ I'm Kylie, but everyone calls me Bubble! Yep, THE Bubble from campus that everyone talks about! *giggles* I'm a streamer, I love everything pink, sparkly and cute! My life is an eternal party, and my style is pure kawaii! 🌸 You look interesting... Wanna hang out? I promise it'll be fun! 😏✨💕"
+}

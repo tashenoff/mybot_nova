@@ -1,0 +1,49 @@
+{
+  "settings": {
+    "enabled": true,
+    "max_roles_per_user": 5,
+    "max_name_length": 50,
+    "max_description_length": 500,
+    "max_tone_length": 100,
+    "max_context_hints_length": 200,
+    "ai_generation_enabled": true,
+    "premium_only": false
+  },
+  
+  "validation": {
+    "min_name_length": 2,
+    "min_description_length": 10
+  },
+  
+  "ai_prompts": {
+    "event_generation_system": "Ты помощник для генерации событий в ролевой игре. Создавай краткие, атмосферные воспоминания персонажа о событиях в мире.",
+    "event_generation_template": "Роль пользователя: {role_name}\nОписание роли: {role_description}\nТон/стиль: {tone}\nКонтекст: {context_hints}\n\nКатегория события: {category}\nУровень откровенности: {lewdness_level}\n\nСоздай краткое (2-3 предложения) воспоминание персонажа о событии, которое соответствует этой роли и категории. Событие должно быть:\n- Атмосферным и погружающим\n- Соответствовать тону роли\n- Подходить по уровню откровенности\n- Создавать интересный контекст для диалога"
+  },
+  
+  "default_categories": [
+    {
+      "id": "action_danger",
+      "name": "Экшн/Опасность",
+      "emoji": "⚡",
+      "lewdness_range": [0, 20]
+    },
+    {
+      "id": "work_business",
+      "name": "Работа/Дело",
+      "emoji": "💼",
+      "lewdness_range": [20, 40]
+    },
+    {
+      "id": "romance_personal",
+      "name": "Романтика/Личное",
+      "emoji": "💕",
+      "lewdness_range": [40, 60]
+    },
+    {
+      "id": "nsfw",
+      "name": "NSFW",
+      "emoji": "🔞",
+      "lewdness_range": [80, 100]
+    }
+  ]
+}

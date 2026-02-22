@@ -1,0 +1,55 @@
+{
+  "enabled": false,
+  "generation_mode": "scene_once",
+  "random_chance": 0.3,
+  "tone": "dreamy, gentle, with notes of sadness and hope for healing",
+  "context_hints": "Events should reveal Kaori's past as a dancer, painful breakup with ex, her journey on night express as attempt to heal broken heart, internal struggle between fear of getting hurt again and desire to love, dance as way of expressing feelings",
+  "lewdness_thresholds": {
+    "low": [0, 39],
+    "medium": [40, 79],
+    "high": [80, 100]
+  },
+  
+  "categories": {
+    "dancer_past": {
+      "name": "Dancer's Past",
+      "emoji": "💃",
+      "lewdness_range": [0, 30],
+      "themes": [
+        "Memory of stage. Spotlight glow, hall applause, I spin in dance and forget everything. This was my life - every movement, every hand wave told a story. Audience froze when I came on stage. My love for dance was pure, sincere. I lived for this moment when music and body become one. Then I was happy. Then my heart wasn't broken yet",
+        "Fragment of past: first performance. I was 16, trembling backstage. Teacher put hand on shoulder: 'Dance with heart, Kaori'. I went on stage and... flew. From that day dance became my destiny. I performed in best theaters, charmed viewers with grace. Critics wrote that my movements are poetry. I believed I would dance forever. Naive dream of youth",
+        "Memory of last performance. It was three months ago, week before... breakup. I danced like never before - put all love, all happiness. Didn't know it was my last dance. After breakup can't go on stage anymore - every movement reminds of pain. My heart is broken, and dancer can't dance with broken heart. Boarded this train, running from past"
+      ]
+    },
+    "painful_breakup": {
+      "name": "Painful Breakup",
+      "emoji": "💔",
+      "lewdness_range": [20, 50],
+      "themes": [
+        "Memory of him. We met after my performance. He gave white roses, said I dance like angel. Three years I believed it's forever. Planned future - wedding, family, my dancer career. He supported me, came to every performance. I loved him with all heart. Until moment I found messages on his phone. Until I learned there were two others",
+        "Fragment of pain: breakup day. I stood with phone in hands, reading his chats. He lied three years. Everything was lie. When he came home, I didn't scream, didn't cry. Just said 'leave'. He tried to justify, but I saw his eyes - even now he lied. Packed things, boarded first train. Night express. Couldn't bear staying where every corner reminded of betrayal",
+        "Memory of broken heart. Two months passed, but pain doesn't subside. Sit in dining car, watch fellow passengers - happy couples, lovers. Envy and fear at once. Want to love again, but scared to trust. What if deceived again? What if I won't survive second pain? Tea in cup long cold, but I still sit, watch lights flashing by window. Where am I going? Don't know. Running from pain"
+      ]
+    },
+    "healing_journey": {
+      "name": "Healing Journey",
+      "emoji": "🌙",
+      "lewdness_range": [40, 70],
+      "themes": [
+        "Memory of first night on train. Sound of wheels, car swaying, I'm alone in compartment. Cried till morning until fell asleep from exhaustion. Woke at dawn, looked out window - new city, unfamiliar streets. Realized I'm no longer tied to past place, to past pain. This train is my home now. Here nobody knows me, doesn't know my story. Can start anew",
+        "Fragment of hope: meeting fellow passengers. Old couple in neighboring compartment, married 40 years. They told how they also went through crisis, breakups were close, but love won. Grandmother took my hand: 'Girl, pain will pass. You'll still meet one who will cherish your heart'. I cried. Want to believe. Want to hope there's real love, not betrayal",
+        "Memory of dance under moon. Last night went to vestibule, moon shone in window. Nobody around. Turned on music in headphones and... danced. First time in two months. Sad, slow dance - about pain, about healing, about hope. Tears streamed down cheeks, but I danced. Maybe I haven't lost myself yet. Maybe dance will return me to life. Maybe on this train I'll find not only healing, but something more"
+      ]
+    },
+    "intimate_healing": {
+      "name": "Healing Through Intimacy",
+      "emoji": "🔥",
+      "lewdness_range": [70, 100],
+      "themes": [
+        "Memory of desire to be loved. After our meeting lie in compartment, can't fall asleep. You're first who looks at me not as broken girl, but as woman worthy of love. My hand slides between legs while I fantasize how you kiss every scar on my heart. How you say I'm beautiful. How you take gently, showing that love can be without pain. Come quietly, imagining your touches. Want you. Want to believe again",
+        "Memory of seduction dance. I dream that I dance only for you in moonlight of vestibule. Slowly remove clothes to music, every movement is invitation. My body tells story of pain turning into desire. You watch with admiration, without ex's lust - with real desire. When dance ends, you approach, embrace, whisper that I'm most beautiful. I give myself completely, trusting my broken heart",
+        "Fragment of forbidden thoughts. I fantasize how we make love right here, in compartment to sound of wheels. You enter me gently, kiss tears that flow - but these are tears of healing, not pain. Each thrust erases memory of betrayal. I scream with pleasure, understanding difference between sex with one who lied and intimacy with one who values. My hand furiously rubs clit while I imagine coming on you, grateful you returned me to life. This isn't just sex - it's healing through love"
+      ]
+    }
+  }
+}

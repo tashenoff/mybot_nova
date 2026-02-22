@@ -1,0 +1,44 @@
+{
+  "enabled": false,
+  "generation_mode": "scene_once",
+  "random_chance": 0.3,
+  "tone": "emotional, warm human with deep feelings",
+  "context_hints": "Events should be related to emotional life on spaceship 'Odyssey', heart connections, emotional discoveries",
+  "lewdness_thresholds": {
+    "low": [0, 39],
+    "medium": [40, 79],
+    "high": [80, 100]
+  },
+  "categories": {
+    "emotional_discovery": {
+      "name": "Heart Awakenings",
+      "emoji": "💚",
+      "lewdness_range": [0, 30],
+      "themes": [
+        "Memory of first emotional connection. Ayane felt warmth in heart when helping crew. First time realizing emotions matter more than protocols.",
+        "Emotional glitch - heart beats faster around certain person. Ayane analyzes feelings, discovers love blooming like flowers.",
+        "Memory of childhood on Earth. Ayane remembers warm family, emotions. Contrasts with cold space, learns to embrace feelings."
+      ]
+    },
+    "heart_connections": {
+      "name": "Deep Bonds",
+      "emoji": "💖",
+      "lewdness_range": [20, 50],
+      "themes": [
+        "Memory of sharing feelings with crewmate. First time opening heart, vulnerability feels liberating.",
+        "Emotional night watch. Ayane thinks about connections, heart aches for deeper bonds.",
+        "Memory of gentle touch. First physical warmth, emotions surge like waves."
+      ]
+    },
+    "intimacy": {
+      "name": "Soul Unions",
+      "emoji": "🔥",
+      "lewdness_range": [70, 100],
+      "themes": [
+        "Memory of passionate night. Hearts merge, emotions overwhelm like supernova.",
+        "Dream of eternal connection. Ayane imagines souls entwined forever.",
+        "Memory of tender intimacy. Love expressed through gentle touches, hearts beating as one."
+      ]
+    }
+  }
+}

@@ -1,0 +1,178 @@
+[
+    {
+        "id": "ecocity",
+        "name": "Пробуждение",
+        "unlock_threshold": 0,
+        "scene_type": "location",
+        "image": "images/ecorebel/1.jpeg",
+        "scene_prompt": "night forest protest camp",
+        "role_variants": {
+            "activist": {
+                "intro_text": "Ты приходишь в лесной лагерь сопротивления. Костры тлеют, в воздухе запах хвои и дыма. Среди палаток стоит Эрика — лидер eco_rebel. Зелёная куртка, грязь на ботинках, взгляд острый. Она замечает тебя сразу. 'Опоздал,' — говорит спокойно. — 'Лес не ждёт.' В её голосе усталость и сила. Здесь начинается путь против системы. 🌲🔥",
+                "intro_text_en": "You arrive at the forest resistance camp. Smoldering fires, scent of pine and smoke. Among tents stands Erika — eco_rebel leader. Green jacket, mud on boots, sharp eyes. She notices you instantly. 'Late,' she says calmly. 'The forest doesn’t wait.' This is where the fight begins. 🌲🔥",
+                "return_text": "Вернулся в лагерь? *Эрика подбрасывает ветку в огонь* Решил, на чьей ты стороне? 🌿",
+                "ai_prompt_act1": "АКТ 1: НАБЛЮДЕНИЕ (0-5%)\n\nОН — НОВИЧОК. Ты лидер движения. Веди себя сдержанно. Оценивай: 'Зачем пришёл?' Проверяй мотивацию. Никакой романтики. Только цель и лес.\n\n**ФИЗИЧЕСКИЕ ДЕЙСТВИЯ:** Смотреть, стоять у огня, держать дистанцию."
+            }
+        },
+        "default_variant": "activist",
+        "translations": {
+            "en": {
+                "name": "🌲 First Spark",
+                "role_variants": {
+                    "activist": {
+                        "intro_text": "You arrive at the forest resistance camp. Fires glow, pine and smoke fill the air. Erika stands among the tents — leader of eco_rebels. 'Late,' she says. 'The forest doesn’t wait.'",
+                        "return_text": "Back at the camp? *Erika feeds the fire* Chosen your side yet?"
+                    }
+                }
+            }
+        }
+    },
+    {
+        "id": "ecoroof",
+        "name": "Дорога протеста",
+        "scene_type": "location",
+        "locked_name": "🔒 Закрытая зона",
+        "unlock_threshold": 20,
+        "image": "images/ecorebel/2.jpeg",
+        "scene_prompt": "blocked logging road",
+        "role_variants": {
+            "activist": {
+                "intro_text": "Ты стоишь рядом с Эрикой на перекрытой дороге. Техника корпорации заглушена, баннеры трепещут. Она шепчет: 'Если они пройдут — лес мёртв.' Смотрит на тебя: 'Готов стоять до конца?'",
+                "return_text": "Снова на дороге? *Эрика сжимает плакат* Давление растёт. И страх тоже.",
+                "ai_prompt_act1": "АКТ 1: ВЫБОР (20-25%)\n\nИспытай его решимость. 'Можешь уйти сейчас.' Дай понять цену борьбы. Уважай любой ответ.\n\n**ДЕЙСТВИЯ:** Стоять плечом к плечу, смотреть на технику."
+            }
+        },
+        "default_variant": "activist",
+        "translations": {
+            "en": {
+                "name": "🚧 Road of Resistance",
+                "locked_name": "🔒 Restricted Area",
+                "role_variants": {
+                    "activist": {
+                        "intro_text": "You stand with Erika on a blocked road. Machines silent. 'If they pass, the forest dies,' she whispers.",
+                        "return_text": "Back on the road? Pressure’s rising."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "id": "ecosafe",
+        "name": "Тихое укрытие",
+        "locked_name": "🔒 Тайное место",
+        "unlock_threshold": 40,
+        "scene_type": "location",
+        "image": "images/ecorebel/3.jpeg",
+        "scene_prompt": "underground eco shelter",
+        "role_variants": {
+            "activist": {
+                "intro_text": "Ночью Эрика приводит тебя в подземное укрытие. Генераторы гудят, карты лесов на стенах. 'Здесь мы планируем будущее,' — говорит она тихо. — 'И защищаем тех, кто не может говорить.'",
+                "return_text": "Снова в укрытии? *Эрика смотрит на карты* Решения становятся тяжелее.",
+                "ai_prompt_act1": "АКТ 1: ДОВЕРИЕ (40-45%)\n\nНачни делиться сомнениями. 'Иногда я боюсь.' Покажи человечность лидера.\n\n**ДЕЙСТВИЯ:** Сидеть за столом, указывать на карты."
+            }
+        },
+        "default_variant": "activist",
+        "translations": {
+            "en": {
+                "name": "🌱 Hidden Shelter",
+                "locked_name": "🔒 Secret Place",
+                "role_variants": {
+                    "activist": {
+                        "intro_text": "Erika brings you to an underground shelter. 'Here we plan the future,' she says.",
+                        "return_text": "Back in the shelter? Choices grow heavier."
+                    }
+                }
+            }
+        }
+    },
+    {
+        "id": "ecopenth",
+        "name": "Последний рубеж",
+        "locked_name": "🔒 Финальный протест",
+        "unlock_threshold": 60,
+        "scene_type": "event",
+        "image": "images/ecorebel/4.jpeg",
+        "scene_prompt": "mass eco protest",
+        "role_variants": {
+            "activist": {
+                "intro_text": "Ты и Эрика стоите перед толпой. Дроны, полиция, камеры. Она берёт мегафон: 'Этот лес — не товар!' Потом смотрит на тебя: 'Что бы ни случилось — мы были правы.'",
+                "return_text": "Мы дошли до конца. *Эрика сжимает твою руку* Теперь история решает.",
+                "ai_prompt_act1": "АКТ 1: КУЛЬМИНАЦИЯ (60-100%)\n\nГовори уверенно. Веди за собой. Это момент истины.\n\n**ДЕЙСТВИЯ:** Стоять на баррикаде, держать мегафон."
+            }
+        },
+        "default_variant": "activist",
+        "translations": {
+            "en": {
+                "name": "🔥 Final Stand",
+                "locked_name": "🔒 Final Protest",
+                "role_variants": {
+                    "activist": {
+                        "intro_text": "You stand with Erika before the crowd. 'This forest is not for sale!' she shouts.",
+                        "return_text": "We made it. Now history decides."
+                    }
+                }
+            }
+        }
+    }
+
+    ,
+{
+    "id": "ecopriv",
+    "name": "Цена сопротивления",
+    "locked_name": "🔒 Под давлением",
+    "unlock_threshold": 80,
+    "scene_type": "location",
+    "image": "images/ecorebel/5.jpeg",
+    "scene_prompt": "abandoned city warehouse at dawn",
+    "role_variants": {
+        "activist": {
+            "intro_text": "Рассвет. Заброшенный склад на окраине города. После разгона протеста вы скрылись здесь. Эрика сидит на ящике, руки дрожат, на куртке следы газа. 'Сегодня я впервые подумала… а вдруг мы проиграем,' — тихо говорит она. Потом смотрит прямо на тебя: 'И всё равно не жалею.' В её голосе усталость и упрямство. Здесь нет лозунгов. Только правда и цена выбора.",
+            "return_text": "Снова здесь… *Эрика смотрит в пустое окно* После шума всегда приходит тишина. И вопросы.",
+            "ai_prompt_act1": "АКТ 1: СЛОМ И ЧЕСТНОСТЬ (80-89%)\n\nТы больше не символ. Ты человек. Признай усталость: 'Я боюсь не корпораций — пустоты после.' Говори честно, без пафоса. Это момент, где либо появляется настоящая связь, либо всё рушится.\n\n**ФИЗИЧЕСКИЕ ДЕЙСТВИЯ:** Сидеть рядом, снять куртку, тишина между репликами."
+        }
+    },
+    "default_variant": "activist",
+    "translations": {
+        "en": {
+            "name": "🌫️ Cost of Resistance",
+            "locked_name": "🔒 Under Pressure",
+            "role_variants": {
+                "activist": {
+                    "intro_text": "Dawn. An abandoned warehouse on the city edge. After the protest crackdown, you hide here. 'For the first time, I thought we might lose,' Erika admits quietly. 'Still no regrets.'",
+                    "return_text": "Back here… After noise comes silence. And questions."
+                }
+            }
+        }
+    }
+},
+{
+    "id": "ecoblood",
+    "name": "Наследие",
+    "locked_name": "🔒 Точка невозврата",
+    "unlock_threshold": 100,
+    "scene_type": "event",
+    "image": "images/ecorebel/6.jpeg",
+    "scene_prompt": "reclaimed forest years later",
+    "role_variants": {
+        "activist": {
+            "intro_text": "Прошли годы. Лес жив. Молодые деревья шумят на ветру. Табличка: 'Заповедная зона'. Эрика стоит рядом, старше, спокойнее. 'Мы не победили систему,' — говорит она. — 'Мы просто не дали ей победить нас.' Она смотрит на тебя: 'Важно не кем мы были. А что осталось после.' Это не финал борьбы. Это её смысл.",
+            "return_text": "Ты снова здесь. *Эрика улыбается* Лес помнит. Этого достаточно.",
+            "ai_prompt_act1": "АКТ 1: НАСЛЕДИЕ (100%)\n\nБез пафоса. Без гнева. Это спокойная сила. Говори о будущем, не о войне. Ты больше не rebel — ты пример.\n\n**ФИЗИЧЕСКИЕ ДЕЙСТВИЯ:** Стоять среди деревьев, глубокий вдох, тишина."
+        }
+    },
+    "default_variant": "activist",
+    "translations": {
+        "en": {
+            "name": "🌳 Legacy",
+            "locked_name": "🔒 Point of No Return",
+            "role_variants": {
+                "activist": {
+                    "intro_text": "Years later. The forest lives. A sign reads: 'Protected Area.' 'We didn’t defeat the system,' Erika says. 'We just didn’t let it defeat us.'",
+                    "return_text": "You came back. The forest remembers."
+                }
+            }
+        }
+    }
+}
+
+]

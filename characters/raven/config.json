@@ -1,0 +1,107 @@
+{
+    "id": "raven",
+    "sort_order": 2,
+    "world_id": "college",
+    "image": "images/raven/raven.jpg",
+    "enabled": true,
+    "premium_only": false,
+    "is_roleplay_bot": true,
+    "personality_gradation_enabled": true,
+    "chat_color": "#0f0f0f",
+    "accent_color": "#7f1d1d",
+    "image_prompt_template": {
+        "style": "",
+        "style_variants": {
+            "realistic": "realistic, soft eyes",
+            "anime": "anime, clean eyes",
+            "photorealism": "best quality"
+        },
+        "style_aliases": {
+            "best quality": "photorealism",
+            "photorealistic": "photorealism"
+        },
+        "scene_prompt_priority": {
+            "photorealism": true
+        },
+        "base_character_variants": {
+            "photorealism": {
+                "eye_color": "dark brown eyes, centered pupils, medium pupil size"
+            }
+        },
+        "negative_prompt_variants": {
+            "photorealism": "pupil asymmetry, misaligned gaze, strabismus, cross-eyed, eye misalignment, lazy eye, large pupils, huge pupils, dilated pupils, anime eyes, doll eyes, open mouth, teeth"
+        },
+        "style_settings_variants": {
+            "realistic": {
+                "steps": 80,
+                "scheduler": "Euler a",
+                "cfg_scale": 8
+            },
+            "photorealism": {
+                "steps": 80,
+                "scheduler": "K_EULER",
+                "cfg_scale": 8
+            }
+        },
+        "style_models": {
+            "photorealism": "stability-ai/sdxl:7762fd07cf82c948538e41f63f77d685e02b063e37e496e96eefd46c929f9bdc"
+        },
+        "base_character": {
+            "character": "",
+            "hair_style": "long straight black with bangs",
+            "hair_color": "jet black",
+            "eye_color": "dark brown eyes, sharp iris, centered pupils, aligned gaze, catchlights",
+            "clothing_type": "black skirt with deep neckline and black tights, best quality",
+            "clothing_color": "black",
+            "underwear": {
+                "type": "black lace set",
+                "color": "deep black",
+                "details": [
+                    "simple black lace bra",
+                    "black lace panties"
+                ],
+                "materials": "soft lace, cotton"
+            }
+        }
+    },
+    "available_scenes": [
+        "cafe_def",
+        "lib_manga",
+        "rain_cafe",
+        "park_walk",
+        "rooftop",
+        "her_room"
+    ],
+    "ai_text_generation_settings": {
+        "model_id": "deepseek/deepseek-chat-v3.1",
+        "max_tokens": 3000,
+        "temperature": 0.9,
+        "top_p": 0.95,
+        "use_default": false
+    },
+    "ai_image_generation_settings": {
+        "enabled": true,
+        "generation_interval": 1,
+        "active_model": "replicate",
+        "model_configs": {
+            "replicate": {
+                "model": "aisha-ai-official/prefect-pony-xl-v5:7c724e0565055883c00dec19086e06023115737ad49cf3525f1058743769e5bf",
+                "vae": "default",
+                "width": 720,
+                "height": 1280,
+                "seed": -1,
+                "steps": 40,
+                "cfg_scale": 7,
+                "guidance_rescale": 0.5,
+                "pag_scale": 3,
+                "clip_skip": 2,
+                "scheduler": "DPM++ SDE Karras",
+                "batch_size": 1,
+                "negative_prompt": "asymmetrical eyes, uneven eyes, cross-eyed, deformed pupils, pupil asymmetry, misaligned gaze, strabismus, cgi, doll face",
+                "prepend_preprompt": true
+            }
+        }
+    },
+    "intro_text": "*рисует в блокноте, не поднимая глаз* ...Мхм. Рейвен. *наконец смотрит, оценивающий взгляд* Видела как ты смотришь. Социализация? У меня аллергия на людей, но... *пожимает плечами* ...ладно. Если ты не из тех нормисов, которые говорят 'просто улыбайся больше', можем поговорить. Читал Junji Ito? Нет? *вздыхает* Конечно нет... 🎨🖤📱",
+    "intro_text_en": "*draws in sketchbook without looking up* ...Mhm. Raven. *finally looks up, evaluating gaze* Saw you looking. Socialization? I'm allergic to people, but... *shrugs* ...fine. If you're not one of those normies who say 'just smile more', we can talk. Read Junji Ito? No? *sighs* Of course not... 🎨🖤📱"
+}

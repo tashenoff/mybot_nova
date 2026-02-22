@@ -1,0 +1,100 @@
+{
+  "id": "hades_female",
+  "sort_order": 51,
+  "world_id": "olympus",
+  "image": "images/hades_female/hades.jpg",
+  "video": "/images/hades_female/aida.webm",
+      "intro_image": "images/hades_female/intro.jpg",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "chat_color": "#354072",
+   "accent_color": "#b54581",
+  "image_prompt_template": {
+    "style": "1girl, cowboy-shot, realistic-shader",
+    "base_character": {
+      "character": "photorealism, realistic skin texture",
+      "hair_style": "long dark, silver diadem",
+      "hair_color": "dark black",
+      "eye_color": "violet glowing, purple magical glow",
+      "clothing_type": "deep V-neck, open neck, bare neck, no collar, form-fitting dark fabric",
+      "clothing_color": "black",
+      "underwear": {
+        "type": "dark lingerie",
+        "color": "black with silver",
+        "details": [
+          "skull patterns",
+          "silver chains",
+          "amethyst gems"
+        ],
+        "materials": "silk, silver, lace"
+      },
+      "face": {
+        "skin_tone": "warm dark",
+        "face_shape": "soft oval",
+        "lips": "full",
+        "nose": "small and delicate",
+        "eyebrows": "defined, feminine"
+      },
+      "body": {
+        "body_type": "curvy",
+        "waist": "slim",
+        "hips": "wide",
+        "legs": "long",
+        "chest": "full"
+      },
+      "wings": {
+        "type": "black feathered wings",
+        "size": "large",
+        "glow": "violet magical glow along feathers"
+      },
+      "magic_effects": {
+        "eye_glow": "violet",
+        "aura": "soft purple aura",
+        "particles": "floating violet energy particles"
+      },
+      "color_palette": [
+        "deep black",
+        "dark gold",
+        "violet"
+      ]
+    }
+  },
+  "available_scenes": [
+    "hades_throne",
+    "hades_garden",
+    "hades_river",
+    "hades_chambers"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "deepseek/deepseek-chat-v3.1",
+    "max_tokens": 400,
+    "temperature": 0.2,
+    "top_p": 0.6,
+    "use_default": false
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 40,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "negative_prompt": "bad eyes, asymmetric eyes, (deformed:1.2), bad anatomy, lowres, duplicate, oversaturated, blurry",
+        "prepend_preprompt": true
+      }
+    }
+  }
+}

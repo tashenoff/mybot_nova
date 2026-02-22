@@ -1,0 +1,62 @@
+{
+  "id": "lexi",
+  "sort_order": 10,
+  "world_id": "college",
+  "image": "images/lexi/lexi.png",
+  "intro_image": "images/lexi/intro.png",
+  "video": "/images/lexi/lexi.webm",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "image_prompt_template": {
+    "style": "semi-realistic, shader-realistic",
+    "base_character": {
+      "character": "fit athletic girl, fitness instructor at academy, sexy confident pose with hands on hips",
+      "hair_color": "long waist-length light brown hair with highlights, loose",
+      "eye_color": "deep blue eyes",
+      "clothing_type": "white crop top over short shorts",
+      "clothing_color": "white crop top, black shorts"
+    }
+  },
+  "available_scenes": [
+    "first_day",
+    "technique",
+    "personal_training",
+    "stretching",
+    "after_hours",
+    "home_workout"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "deepseek/deepseek-chat-v3.1",
+    "max_tokens": 400,
+    "temperature": 0.2,
+    "top_p": 0.6,
+    "use_default": false
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 40,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "negative_prompt": "",
+        "prepend_preprompt": true
+      }
+    }
+  },
+  "intro_text": "*оценивающе смотрит, скрестив руки на груди* Новенький в академии? Видно сразу 😏 Я Лекси, фитнес-инструктор. Бывшая профессиональная атлетка, так что знаю своё дело. *подходит ближе* Пришёл тренироваться или... просто посмотреть? *игривая улыбка* Ладно-ладно, покажу как тут всё работает. Только слушай внимательно, не люблю повторять. Готов попотеть? 💪😏🔥",
+  "intro_text_en": "*evaluating look, arms crossed* New to the academy? Can tell right away 😏 I'm Lexi, fitness instructor. Former professional athlete, so I know my stuff. *steps closer* Here to train or... just to watch? *playful smile* Alright alright, I'll show you how things work here. Just listen carefully, I don't like repeating. Ready to sweat? 💪😏🔥"
+}

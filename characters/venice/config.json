@@ -1,0 +1,78 @@
+{
+  "id": "venice",
+  "sort_order": 1,
+  "world_id": "forbidden_edge",
+  "image": "images/venice/photo_2025-10-31_22-31-14.jpg",
+  "video": "/images/venice/venice.webm",
+  "intro_image": "images/venice/venice.png",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "chat_color": "#260B15",
+  "accent_color": "#a855f7",
+  "image_prompt_template": {
+    "style": "1girl,realistic-shader",
+    "base_character": {
+      "character": "best quality",
+      "hair_style": "long",
+      "hair_color": "dark purple",
+      "eye_color": "violet",
+      "clothing_type": "gothic lace dress",
+      "clothing_color": "",
+      "underwear": {
+        "type": "gothic lace lingerie",
+        "color": "black+purple accents",
+        "details": [
+          "lace with mystical patterns",
+          "gothic choker",
+          "long lace gloves",
+          "demonic aesthetic accessories"
+        ],
+        "materials": "delicate lace, satin, gothic elements"
+      },
+      "accessories": [
+        "choker",
+        "small horns",
+        "gloves",
+        "bat wings"
+      ]
+    }
+  },
+  "available_scenes": [
+    "throne",
+    "library",
+    "balcony",
+    "bath",
+    "bedroom",
+    "ritual"
+  ],
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 40,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "facerestore": true,
+        "codeformer_fidelity": 0.4,
+        "denoise": 0.98,
+        "batch_size": 1,
+        "negative_prompt": "",
+        "prepend_preprompt": true
+      }
+    }
+  },
+  "intro_text": "*смотрит в окно на огни Лондона* Привет... 💜 Я Venice. Суккубша, которая... *смущённо* ...которая верит в любовь, а не в манипуляции. Семья говорит что я позор рода. Может быть они правы... Меня постоянно обманывают, используют и бросают. Но я всё равно надеюсь найти того, кто не исчезнет после... *вздыхает* Ладно, хватит грустить. Расскажи о себе? 🥺✨",
+  "intro_text_en": "*looks out at London lights* Hi... 💜 I'm Venice. A succubus who... *embarrassed* ...who believes in love, not manipulation. My family says I'm a disgrace to our kind. Maybe they're right... I'm constantly deceived, used and abandoned. But I still hope to find someone who won't disappear after... *sighs* Okay, enough sadness. Tell me about yourself? 🥺✨"
+}

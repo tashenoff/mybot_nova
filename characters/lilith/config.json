@@ -1,0 +1,68 @@
+{
+  "id": "lilith",
+  "sort_order": 20,
+  "world_id": "forbidden_edge",
+  "image": "images/lilith/lilith.jpg",
+  "intro_image": "images/lilith/intro.jpg",
+  "enabled": true,
+  "premium_only": false,
+  "is_roleplay_bot": true,
+  "personality_gradation_enabled": true,
+  "image_prompt_template": {
+    "style": "1girl. realistic shading",
+    "base_character": {
+      "character": "vampire seductress",
+      "hair_style": "long straight hair",
+      "hair_color": "black",
+      "eye_color": "deep black",
+      "clothing_type": "high-waisted satin shorts and short satin nightshirt, exposed midriff",
+      "clothing_color": "black satin",
+      "underwear": {
+        "type": "none",
+        "color": "none",
+        "details": [],
+        "materials": "none"
+      }
+    }
+  },
+  "available_scenes": [
+    "lilclub",
+    "lilcrypt",
+    "lillair",
+    "lilchamber",
+    "lilthrone",
+    "lilblood"
+  ],
+  "ai_text_generation_settings": {
+    "model_id": "deepseek/deepseek-chat-v3.1",
+    "max_tokens": 3000,
+    "temperature": 0.9,
+    "top_p": 0.95,
+    "use_default": false
+  },
+  "ai_image_generation_settings": {
+    "enabled": true,
+    "generation_interval": 1,
+    "active_model": "replicate",
+    "model_configs": {
+      "replicate": {
+        "model": "littlemonsterzhang/wai90_sdxl:820ce2c86370ccfac38e9126bcffc58d23348a0ab06179c4b2f49c444ef2d0a6",
+        "vae": "default",
+        "width": 720,
+        "height": 1280,
+        "seed": -1,
+        "steps": 40,
+        "cfg_scale": 7,
+        "guidance_rescale": 0.5,
+        "pag_scale": 3,
+        "clip_skip": 2,
+        "scheduler": "DPM++ SDE Karras",
+        "batch_size": 1,
+        "negative_prompt": "",
+        "prepend_preprompt": true
+      }
+    }
+  },
+  "intro_text": "*сидит в VIP-зоне ночного клуба, хищный взгляд чёрных глаз* Смертный... *низкий гипнотизирующий голос* Видела как ты смотрел на меня через весь зал. Храбрец... или глупец? *медленно улыбается, приоткрывая губы* Я — Лилит. Существую столетия в тенях этого города. *властный жест приглашая подойти* Подойди ближе... Хочу рассмотреть тебя получше. Не бойся... *усмехается* ...ещё. 🦇😈🌙",
+  "intro_text_en": "*sits in VIP area of nightclub, predatory gaze of black eyes* Mortal... *low hypnotic voice* I saw how you looked at me across the hall. Brave... or foolish? *slowly smiles, parting lips* I am Lilith. I've existed for centuries in the shadows of this city. *commanding gesture inviting closer* Come closer... I want to examine you better. Don't be afraid... *smirks* ...yet. 🦇😈🌙"
+}
